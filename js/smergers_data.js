@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-11-28T06:54:35+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-11-28T06:54:35+00:00";
+// 갱신 시각: 2026-11-29T06:16:42+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-11-29T06:16:42+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-6yzhx",
@@ -2508,7 +2508,7 @@ const SMERGERS_LISTINGS = [
     "sourceUrl": "https://www.smergers.com/business/healthcare-portal-equity-stake-for-sale-in-jakarta-indonesia/h1adf/",
     "postedAt": null,
     "listingActivity": "Moderately Active",
-    "platformRating": 5.7,
+    "platformRating": 5.3,
     "platformRatingCount": 2,
     "platformVerified": [
       "Google",
@@ -4088,7 +4088,7 @@ const SMERGERS_LISTINGS = [
     "postedAt": null,
     "listingActivity": "Active",
     "platformRating": 7.5,
-    "platformRatingCount": 7,
+    "platformRatingCount": 6,
     "platformVerified": [
       "Email",
       "Google",
