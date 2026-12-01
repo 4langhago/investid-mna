@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-11-30T06:57:21+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-11-30T06:57:21+00:00";
+// 갱신 시각: 2026-12-01T14:59:15+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-01T14:59:15+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-6yzhx",
@@ -1291,7 +1291,7 @@ const SMERGERS_LISTINGS = [
       "연매출 IDR 0.61B",
       "EBITDA 마진 33 %",
       "플랫폼 인증: Email·Google·Phone",
-      "매도인 활동 Moderately Active"
+      "매도인 활동 Active"
     ],
     "whatsapp": null,
     "c2c": false,
@@ -1300,8 +1300,8 @@ const SMERGERS_LISTINGS = [
     "source": "smergers.com",
     "sourceUrl": "https://www.smergers.com/business/profitable-cleaning-business-equity-stake-for-sale-in-jakarta-indonesia/nu7nt/",
     "postedAt": null,
-    "listingActivity": "Moderately Active",
-    "platformRating": 6.0,
+    "listingActivity": "Active",
+    "platformRating": 6.3,
     "platformRatingCount": 3,
     "platformVerified": [
       "Email",
@@ -2432,7 +2432,7 @@ const SMERGERS_LISTINGS = [
     "sourceUrl": "https://www.smergers.com/business/enterprise-software-company-for-sale-in-west-jakarta-indonesia/ov6i5/",
     "postedAt": null,
     "listingActivity": "미표기",
-    "platformRating": 7.6,
+    "platformRating": 7.5,
     "platformRatingCount": 2,
     "platformVerified": [
       "Google",
@@ -2498,7 +2498,7 @@ const SMERGERS_LISTINGS = [
       "연매출 IDR 2.69B",
       "EBITDA 마진 0 - 10 %",
       "플랫폼 인증: Google·Phone",
-      "매도인 활동 Moderately Active"
+      "매도인 활동 Active"
     ],
     "whatsapp": null,
     "c2c": false,
@@ -2507,8 +2507,8 @@ const SMERGERS_LISTINGS = [
     "source": "smergers.com",
     "sourceUrl": "https://www.smergers.com/business/healthcare-portal-equity-stake-for-sale-in-jakarta-indonesia/h1adf/",
     "postedAt": null,
-    "listingActivity": "Moderately Active",
-    "platformRating": 5.3,
+    "listingActivity": "Active",
+    "platformRating": 6.0,
     "platformRatingCount": 2,
     "platformVerified": [
       "Google",
