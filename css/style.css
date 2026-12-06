@@ -1046,3 +1046,41 @@ footer strong { color: var(--white); }
 ::-webkit-scrollbar-track { background: var(--gray-100); }
 ::-webkit-scrollbar-thumb { background: var(--gray-400); border-radius: 3px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--red); }
+
+/* ===== 검색 개선 (2026-12-06) ===== */
+.source-freshness {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  font-size: 12px;
+}
+.source-freshness:empty { display: none; }
+.source-label { color: var(--gray-400); margin-right: 2px; }
+.source-chip {
+  background: var(--gray-100);
+  color: var(--gray-600);
+  border-radius: 999px;
+  padding: 3px 10px;
+  white-space: nowrap;
+}
+.source-chip.stale { background: #fef3c7; color: #92400e; }
+.card-source { font-size: 11px; color: var(--gray-400); margin: -2px 0 6px; }
+.load-more-wrap { grid-column: 1 / -1; text-align: center; padding: 8px 0 4px; }
+.btn-load-more {
+  background: var(--white);
+  color: var(--red);
+  border: 1.5px solid var(--red);
+  border-radius: var(--radius-sm);
+  padding: 10px 28px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+.btn-load-more:hover { background: var(--red); color: var(--white); }
+@media (max-width: 768px) {
+  .source-freshness { padding: 0 16px 10px; }
+}

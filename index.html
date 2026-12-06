@@ -43,7 +43,8 @@
   <p>자카르타 · BSD · 가딩 세르퐁 · 발리 — 영업권·루코·직거래 전문</p>
 
   <div class="search-box">
-    <input type="text" id="searchInput" placeholder="키워드 검색 (카페, 루코, BSD...)">
+    <input type="search" id="searchInput" enterkeyhint="search" autocomplete="off"
+           placeholder="예: 카페 자카르타, laundry">
     <select id="locationSelect">
       <!-- JS로 채워짐 -->
     </select>
@@ -57,12 +58,14 @@
 <!-- ===== STATS BAR ===== -->
 <div class="stats-bar">
   <div class="stats-inner" id="statsBar">
-    <div class="stat-item">총 매물 <strong id="statTotal">105</strong>개</div>
-    <div class="stat-item">M&A 매물 <strong id="statMa">45</strong>개</div>
-    <div class="stat-item">부동산 <strong id="statProp">60</strong>개</div>
-    <div class="stat-item">직거래 <strong id="statC2c">10</strong>개</div>
-    <div class="stat-item">대응 지역 <strong id="statRegion">14</strong>개</div>
+    <div class="stat-item">총 매물 <strong id="statTotal">–</strong>개</div>
+    <div class="stat-item">M&A 매물 <strong id="statMa">–</strong>개</div>
+    <div class="stat-item">부동산 <strong id="statProp">–</strong>개</div>
+    <div class="stat-item">직거래 <strong id="statC2c">–</strong>개</div>
+    <div class="stat-item">대응 지역 <strong id="statRegion">–</strong>개</div>
   </div>
+  <!-- 수집처별 매물 수·마지막 수집일. 수집이 멈춘 소스는 ⚠ 로 표시된다(app.js renderSourceFreshness) -->
+  <div class="source-freshness" id="sourceFreshness"></div>
 </div>
 
 <!-- ===== DIRECT TRADE WARNING BANNER ===== -->
@@ -151,7 +154,7 @@
       <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
         <span class="result-count" id="resultCount">총 <strong>0</strong>개 매물</span>
         <select class="sort-select" id="sortSelect">
-          <option value="latest">최신순</option>
+          <option value="latest">최신순 (게시일)</option>
           <option value="price-asc">가격 낮은순</option>
           <option value="price-desc">가격 높은순</option>
           <option value="revenue">월매출 높은순</option>
@@ -307,6 +310,7 @@
 <script src="js/community_data.js"></script>
 <script src="js/smergers_data.js"></script>
 <script src="js/db.js"></script>
+<script src="js/search.js"></script>
 <script src="js/app.js"></script>
 <script>
 if ('serviceWorker' in navigator) {

@@ -51,8 +51,8 @@ CREATE POLICY "관리자 삭제" ON listings FOR DELETE TO authenticated USING (
 -- 샘플 데이터 예시 (기존 data.js 기반)
 INSERT INTO listings (title, category, transaction_type, price, monthly_revenue, profit_margin, location, location_ko, lat, lng, business_type, description, contact_wa, is_direct)
 VALUES
-  ('스페셜티 카페 - 가딩 세르퐁', 'bisnis', 'akuisisi', 500000000, 80000000, 22, 'Gading Serpong', '가딩 세르퐁', -6.2311, 106.6200, '카페 & 레스토랑', '스페셜티 커피 카페. 좌석 40석.', '+6281234567001', false),
-  ('루코 3층 - BSD 시티', 'ruko', 'jual', 4500000000, null, null, 'BSD', 'BSD', -6.3016, 106.6538, '루코', 'BSD 시티 핵심 상권 루코.', '+6281234567002', false);
+  ('스페셜티 카페 - 가딩 세르퐁', 'bisnis', 'akuisisi', 500000000, 80000000, 22, 'Gading Serpong', '가딩 세르퐁', -6.2311, 106.6200, '카페 & 레스토랑', '스페셜티 커피 카페. 좌석 40석.', null, false),
+  ('루코 3층 - BSD 시티', 'ruko', 'jual', 4500000000, null, null, 'BSD', 'BSD', -6.3016, 106.6538, '루코', 'BSD 시티 핵심 상권 루코.', null, false);
 */
 
 let supabaseClient = null;
@@ -67,7 +67,11 @@ const LS_KEY = 'mna_listings_v1';
   try {
     const raw = localStorage.getItem(LS_KEY);
     if (!raw) return;
-    const arr = JSON.parse(raw);
+    // 예전 버전은 data.js 의 데모 매물(id 1~105, 원문 링크 없음)까지 함께 저장했다.
+    // 데모 매물을 지운 뒤에도 그 브라우저에서는 되살아나므로 읽을 때 걸러 낸다.
+    // 관리자가 등록한 매물의 id 는 Date.now() 라 이 범위와 겹치지 않는다.
+    const arr = (JSON.parse(raw) || []).filter(l =>
+      l && !(typeof l.id === 'number' && l.id <= 1000 && !l.sourceUrl));
     if (Array.isArray(arr) && arr.length) {
       LISTINGS.length = 0;
       Array.prototype.push.apply(LISTINGS, arr);
@@ -79,8 +83,8 @@ const LS_KEY = 'mna_listings_v1';
 
 function persistLocalListings() {
   try {
-    // 자동 수집 매물(live-/biz-/olx-/iw-)은 스크래퍼가 관리하므로 저장 대상에서 제외
-    const own = LISTINGS.filter(l => !/^(live-|biz-|olx-|iw-)/.test(String(l.id)));
+    // 자동 수집 매물(live-/biz-/olx-/iw-/smg-)은 스크래퍼가 관리하므로 저장 대상에서 제외
+    const own = LISTINGS.filter(l => !/^(live-|biz-|olx-|iw-|smg-)/.test(String(l.id)));
     localStorage.setItem(LS_KEY, JSON.stringify(own));
   } catch (e) {
     console.warn('로컬 매물 데이터 저장 실패:', e);

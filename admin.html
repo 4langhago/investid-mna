@@ -222,6 +222,7 @@
 <script src="js/business_data.js"></script>
 <script src="js/olx_data.js"></script>
 <script src="js/community_data.js"></script>
+<script src="js/smergers_data.js"></script>
 <script src="js/db.js"></script>
 <script>
 var adminMap = null;
@@ -340,8 +341,11 @@ function renderListings() {
     var l = LISTINGS[i];
     var tagClass = l.type === 'bisnis' ? 'tag-bisnis' : (l.c2c ? 'tag-c2c' : 'tag-ruko');
     var tagLabel = l.type === 'bisnis' ? 'M&A' : (l.c2c ? 'C2C' : (l.type === 'properti' ? '부동산' : '루코'));
-    html += '<div class="listing-row" id="row-' + l.id + '">';
-    html += '<div class="listing-row-info" onclick="editListing(' + l.id + ')">';
+    // id 는 'olx-123'·'smg-18jxy' 같은 문자열도 있다. 따옴표 없이 넣으면 onclick 이 ReferenceError·
+    // SyntaxError 로 깨져 수집 매물의 수정·삭제 버튼이 동작하지 않았다. 안전한 문자만 남겨 따옴표로 감싼다.
+    var sid = String(l.id).replace(/[^\w-]/g, '');
+    html += '<div class="listing-row" id="row-' + sid + '">';
+    html += '<div class="listing-row-info" onclick="editListing(\'' + sid + '\')">';
     html += '<div class="listing-row-title">' + escapeHtml(l.title) + '</div>';
     html += '<div class="listing-row-meta">';
     html += '<span class="tag ' + tagClass + '">' + tagLabel + '</span>';
@@ -349,8 +353,8 @@ function renderListings() {
     html += '<span>' + escapeHtml(l.price || '-') + '</span>';
     html += '</div></div>';
     html += '<div class="listing-row-actions">';
-    html += '<button class="btn-edit" onclick="editListing(' + l.id + ')">수정</button>';
-    html += '<button class="btn-delete" onclick="confirmDelete(' + l.id + ')">삭제</button>';
+    html += '<button class="btn-edit" onclick="editListing(\'' + sid + '\')">수정</button>';
+    html += '<button class="btn-delete" onclick="confirmDelete(\'' + sid + '\')">삭제</button>';
     html += '</div></div>';
   }
   body.innerHTML = html;

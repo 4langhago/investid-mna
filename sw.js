@@ -1,5 +1,5 @@
 // 캐시 이름을 올리면 activate 단계에서 예전 캐시가 지워진다.
-const CACHE_NAME = "investid-v2";
+const CACHE_NAME = "investid-v3";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
@@ -8,6 +8,7 @@ const SHELL_ASSETS = [
   "./css/admin.css",
   "./js/app.js",
   "./js/db.js",
+  "./js/search.js",
   "./manifest.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png"
@@ -38,8 +39,14 @@ self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET") return;
 
-  const sameOrigin = new URL(request.url).origin === self.location.origin;
-  const isNetworkFirst = sameOrigin && NETWORK_FIRST_PATTERNS.some((re) => re.test(request.url));
+  const url = new URL(request.url);
+  const sameOrigin = url.origin === self.location.origin;
+  // 페이지 이동은 검색 조건(?q=…&region=…)이 붙어도 네트워크 우선이다. 예전 패턴('/$')은 쿼리가
+  // 붙으면 맞지 않아, 검색 결과 주소를 새로고침하면 처음 저장된 HTML 이 계속 나왔다.
+  const isNavigate = request.mode === "navigate";
+  const isNetworkFirst = sameOrigin && (isNavigate || NETWORK_FIRST_PATTERNS.some((re) => re.test(request.url)));
+  // 검색 조건마다 캐시 항목이 쌓이지 않도록 페이지는 쿼리를 뗀 주소로 저장·조회한다.
+  const cacheKey = isNavigate ? url.origin + url.pathname : request;
 
   if (isNetworkFirst) {
     // 브라우저 HTTP 캐시도 건너뛰고 서버에 재검증(ETag)한다. 네트워크 우선이어도 HTTP 캐시가
@@ -51,11 +58,13 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(
       fresh
         .then((response) => {
-          const clone = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          if (response.ok) {
+            const clone = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(cacheKey, clone));
+          }
           return response;
         })
-        .catch(() => caches.match(request))
+        .catch(() => caches.match(cacheKey))
     );
     return;
   }
