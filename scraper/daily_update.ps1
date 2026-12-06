@@ -22,6 +22,11 @@ function Log($msg) { $msg | Tee-Object -FilePath $logFile -Append }
 $env:PYTHONIOENCODING = "utf-8"
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 
+# 파이프로 받는 파이썬 출력은 블록 단위로 버퍼링돼, 실행이 중간에 끊기면 그때까지의 진행이
+# 로그에 한 줄도 남지 않았다(2026-12-01~06 로그가 '-- 99.co 수집 --' 에서 끝난 원인 추적이
+# 막혔던 이유). 한 줄씩 바로 내보내게 한다.
+$env:PYTHONUNBUFFERED = "1"
+
 # git 은 진행 메시지("From ...", "To ...")를 stderr 로 내보낸다. 2>&1 로 받으면 5.1 이
 # 정상 메시지까지 NativeCommandError(빨간 오류)로 감싸 로그에 실패처럼 남는다.
 # 오류 레코드를 문자열로 풀어서 기록하고, 성공 여부는 종료 코드로만 판단한다.

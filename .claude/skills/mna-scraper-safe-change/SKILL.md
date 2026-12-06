@@ -16,7 +16,7 @@ description: investid-mna(PUBLIC 저장소, GitHub Actions 매일 자동 수집�
 
 - `scrape_99co.py`: `REQUEST_DELAY_SEC = 15`, `RETRY_BACKOFF_SEC = 45` (429 시 1회 재시도). 2.5초에서 429 확인된 값이다. 다른 스크래퍼의 `REQUEST_DELAY_SEC` 도 낮추지 않는다.
 - **수집 0건이면 기존 데이터 파일을 덮어쓰지 않고 종료**하는 분기 유지(scrape_99co / scrape_business / scrape_indoweb 의 "0건 - 덮어쓰지 않고 종료").
-- OLX 는 차단 상태 — 프록시·UA 위장·우회 시도 금지. 99.co·tempat-usaha.com 은 데이터센터 IP 차단이라 로컬 `scraper/daily_update.ps1` 이 수집한다(Actions 에서 0건이어도 정상).
+- 차단된 소스는 프록시·UA 위장·쿠키 위조 등 우회 시도 금지. OLX 는 2026-11-20 부터 Actions 에서 정상 수집. indoweb.org 는 2026-11-10 부터 JS 쿠키 챌린지(403)로 0건. 99.co·tempat-usaha.com 은 데이터센터 IP 차단이라 로컬 `scraper/daily_update.ps1` 이 수집한다(Actions 에서 0건이어도 정상).
 - 워크플로의 소스별 `continue-on-error: true` 유지 — 한 소스 실패가 잡 전체를 멈추면 텔레그램 추천까지 한 달간 멈춘 전례(2026-08-15)가 있다.
 - `business_gate.py` 의 "기준 미달이면 0건이 정상" 원칙: 추천 수를 늘리려고 기준을 느슨하게 하지 않는다. 기준 변경은 사용자 결정.
 

@@ -44,10 +44,10 @@ jobs:
         continue-on-error: true
         run: python scraper/scrape_99co.py
 
-      # OLX 는 GitHub 러너뿐 아니라 국내 가정용 회선에서도 연결이 끊기거나 타임아웃돼
-      # (2026-09-15 로컬 재현 확인) 로컬 우회로도 해결되지 않는다. 원인 불명의 광범위한
-      # 차단 — 현재는 소스가 복구될 때까지 실패를 기록만 하고 다음 소스로 넘어간다.
-      - name: 사업체 인수 매물 수집 (OLX — 주력, 현재 차단됨)
+      # OLX 는 2026-09-15 ~ 11-19 동안 GitHub 러너·가정용 회선 모두에서 연결이 끊겼다.
+      # 2026-11-20 부터 러너에서 다시 매일 수집된다(우회 없이 자연 복구). 다시 막혀도
+      # 실패를 기록만 하고 다음 소스로 넘어가도록 continue-on-error 는 유지한다.
+      - name: 사업체 인수 매물 수집 (OLX — 주력)
         if: ${{ !inputs.telegram_only }}
         id: olx
         continue-on-error: true
@@ -79,8 +79,11 @@ jobs:
             else
               echo "❌ $name: 실패 (아래는 마지막으로 성공했을 때 저장된 데이터)"
             fi
+            # checkout 이 얕은 복제(depth 1)라 git log 는 모든 파일에 같은 최신 커밋 시각을 돌려준다.
+            # 스크래퍼가 파일에 적어 둔 수집 시각(*_UPDATED_AT)을 읽는다.
             if [ -f "$file" ]; then
-              echo "   $file 마지막 갱신: $(git log -1 --format=%cI -- "$file" 2>/dev/null || echo 알수없음)"
+              updated=$(grep -o -m1 '_UPDATED_AT = "[^"]*"' "$file" | cut -d'"' -f2)
+              echo "   $file 수집 시각: ${updated:-알수없음}"
             fi
           }
           summarize "99.co" "${{ steps.co99.outcome }}" js/live_data.js
@@ -90,6 +93,9 @@ jobs:
 
       # 한인 커뮤니티는 추천 1순위 소스다(한국인이 실제로 인수·운영하는 매물).
       # 다만 인도웹은 요청을 조여 실패가 잦으므로 워크플로를 중단시키지는 않는다.
+      # 2026-11-10 부터 indoweb.org 가 JS 쿠키 챌린지(403 + 'Loading...' 페이지)를 걸어
+      # 러너·가정용 회선 모두 0건이다. 의도된 봇 차단이므로 우회하지 않는다 — 0건이면 기존
+      # community_data.js 를 그대로 두고, 사이트는 이 소스를 '갱신 지연'으로 표시한다.
       # 요청 간 12초 딜레이 + 상세 페이지 수집이라 시간이 걸린다(아래 timeout 참고).
       - name: 한인 커뮤니티 매물 수집 (indoweb.org — 1순위)
         if: ${{ !inputs.telegram_only }}
