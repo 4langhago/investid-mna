@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-07T06:56:52+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-07T06:56:52+00:00";
+// 갱신 시각: 2026-12-08T10:17:17+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-08T10:17:17+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-6yzhx",
@@ -183,7 +183,7 @@ const SMERGERS_LISTINGS = [
     "postedAt": null,
     "listingActivity": "Active",
     "platformRating": 9.6,
-    "platformRatingCount": 9,
+    "platformRatingCount": 10,
     "platformVerified": [
       "Google",
       "Phone"
@@ -1064,7 +1064,7 @@ const SMERGERS_LISTINGS = [
       "SMERGERS 소수지분",
       "연매출 IDR 0.31B",
       "플랫폼 인증: Google·Phone",
-      "매도인 활동 Moderately Active"
+      "매도인 활동 Active"
     ],
     "whatsapp": null,
     "c2c": false,
@@ -1073,8 +1073,8 @@ const SMERGERS_LISTINGS = [
     "source": "smergers.com",
     "sourceUrl": "https://www.smergers.com/business/small-social-network-website-equity-stake-for-sale-in-jakarta-indonesia/zdfu6/",
     "postedAt": null,
-    "listingActivity": "Moderately Active",
-    "platformRating": 6.3,
+    "listingActivity": "Active",
+    "platformRating": 6.9,
     "platformRatingCount": 2,
     "platformVerified": [
       "Google",
@@ -1535,7 +1535,7 @@ const SMERGERS_LISTINGS = [
     "postedAt": null,
     "listingActivity": "Active",
     "platformRating": 7.5,
-    "platformRatingCount": 4,
+    "platformRatingCount": 5,
     "platformVerified": [
       "Phone"
     ],
@@ -2422,7 +2422,8 @@ const SMERGERS_LISTINGS = [
       "SMERGERS 자산양수",
       "연매출 IDR 1.25B",
       "EBITDA 마진 18 %",
-      "플랫폼 인증: Google·Phone"
+      "플랫폼 인증: Google·Phone",
+      "매도인 활동 Active"
     ],
     "whatsapp": null,
     "c2c": false,
@@ -2431,8 +2432,8 @@ const SMERGERS_LISTINGS = [
     "source": "smergers.com",
     "sourceUrl": "https://www.smergers.com/business/enterprise-software-company-for-sale-in-west-jakarta-indonesia/ov6i5/",
     "postedAt": null,
-    "listingActivity": "미표기",
-    "platformRating": 7.5,
+    "listingActivity": "Active",
+    "platformRating": 7.8,
     "platformRatingCount": 3,
     "platformVerified": [
       "Google",
@@ -2658,7 +2659,7 @@ const SMERGERS_LISTINGS = [
     "postedAt": null,
     "listingActivity": "Active",
     "platformRating": 9.2,
-    "platformRatingCount": 10,
+    "platformRatingCount": 11,
     "platformVerified": [
       "Google",
       "Phone"
