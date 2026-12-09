@@ -1,7 +1,662 @@
 // 자동 생성 파일 — scraper/scrape_olx.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-08T10:16:17+00:00
-const OLX_LISTINGS_UPDATED_AT = "2026-12-08T10:16:17+00:00";
+// 갱신 시각: 2026-12-09T10:17:02+00:00
+const OLX_LISTINGS_UPDATED_AT = "2026-12-09T10:17:02+00:00";
 const OLX_LISTINGS = [
+  {
+    "id": "olx-946984006",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Take Over Warteg Lokasi Strategis Depan Jambu Dua Bogor Bisnis Sudah Jalan",
+    "category": "카페 & 레스토랑",
+    "location": "Bogor Kota",
+    "locationKo": "보고르",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 45.000.000",
+    "priceNum": 45000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "TAKE OVER WARTEG BISNIS SUDAH JALAN * Investasi Hanya Rp150.000.000 / Lokasi * Sudah termasuk sewa tempat sampai September 2027 * Usaha sudah berjalan ±3 tahun * Tinggal lanjut operasional dan kembangkan bisnis Ingin memiliki usaha kuliner tanpa harus memulai dari NOL? Saat ini banyak franchise wart...",
+    "facilities": [
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": false,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "완전인수",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/take-over-warteg-lokasi-strategis-depan-jambu-dua-bogor-bisnis-sudah-jalan-iid-946984006",
+    "postedAt": "2026-12-09T17:14:38+07:00",
+    "lat": -6.617,
+    "lng": 106.82,
+    "summaryKo": [
+      "업종/용도: 카페 · 음식점",
+      "현재 영업 중",
+      "요지 입지(매도인 주장)",
+      "임차 조건 포함 - 계약 잔여기간 확인 필요"
+    ],
+    "foreignStatus": "불가",
+    "foreignReason": "노점·소형 식당은 UMKM 유보 업종으로 외국인 투자가 허용되지 않음",
+    "foreignSteps": [],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "임차 잔여 기간이 명시됨",
+      "최근 게시(0일 전)"
+    ],
+    "operabilityTodos": [
+      "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": false
+  },
+  {
+    "id": "olx-946960599",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Over Sewa Sekaligus Bisa Lanjut Usaha Warteg Franchise Kekinian Lokasi Strategis di Perempatan Lampu Merah Kota Bogor",
+    "category": "카페 & 레스토랑",
+    "location": "Bogor Kota",
+    "locationKo": "보고르",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 45.000.000",
+    "priceNum": 45000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "TAKE OVER WARTEG SIAP OPERASIONAL HANYA 150 JUTA Lokasi di Perempatan Lampu Merah Warung Jambu ( di Sebrang Plaza Jambu Dua Bogor ) Mau punya usaha warteg tetapi tidak ingin mulai dari nol? Saat ini banyak franchise warteg baru menawarkan paket usaha sekitar Rp150 juta - Rp200 juta hanya untuk lisen...",
+    "facilities": [
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": false,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "완전인수",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/over-sewa-sekaligus-bisa-lanjut-usaha-warteg-franchise-kekinian-lokasi-strategis-iid-946960599",
+    "postedAt": "2026-12-09T17:10:47+07:00",
+    "lat": -6.593,
+    "lng": 106.786,
+    "summaryKo": [
+      "업종/용도: 음식점 · 카페",
+      "즉시 운영 가능",
+      "요지 입지(매도인 주장)",
+      "임차 조건 포함 - 계약 잔여기간 확인 필요"
+    ],
+    "foreignStatus": "불가",
+    "foreignReason": "노점·소형 식당은 UMKM 유보 업종으로 외국인 투자가 허용되지 않음",
+    "foreignSteps": [],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "임차 잔여 기간이 명시됨",
+      "최근 게시(0일 전)"
+    ],
+    "operabilityTodos": [
+      "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": false
+  },
+  {
+    "id": "olx-946988941",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Take Over Warteg Bisnis Sudah Jalan dan Menghasilkan Lokasi Strategis",
+    "category": "카페 & 레스토랑",
+    "location": "Bogor Kab.",
+    "locationKo": "Bogor Kab.",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 45.000.000",
+    "priceNum": 45000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "TAKE OVER WARTEG BISNIS SUDAH JALAN * Investasi Hanya Rp150.000.000 / Lokasi * Sudah termasuk sewa tempat sampai September 2027 * Usaha sudah berjalan ±3 tahun * Tinggal lanjut operasional dan kembangkan bisnis Ingin memiliki usaha kuliner tanpa harus memulai dari NOL? Saat ini banyak franchise wart...",
+    "facilities": [
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": false,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "완전인수",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/take-over-warteg-bisnis-sudah-jalan-dan-menghasilkan-lokasi-strategis-iid-946988941",
+    "postedAt": "2026-12-09T17:10:36+07:00",
+    "lat": -6.485,
+    "lng": 106.838,
+    "summaryKo": [
+      "업종/용도: 카페 · 음식점",
+      "현재 영업 중",
+      "요지 입지(매도인 주장)",
+      "임차 조건 포함 - 계약 잔여기간 확인 필요"
+    ],
+    "foreignStatus": "불가",
+    "foreignReason": "노점·소형 식당은 UMKM 유보 업종으로 외국인 투자가 허용되지 않음",
+    "foreignSteps": [],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "임차 잔여 기간이 명시됨",
+      "최근 게시(0일 전)"
+    ],
+    "operabilityTodos": [
+      "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": false
+  },
+  {
+    "id": "olx-946960572",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Take Over Usaha Sekaligus Sisa Sewa Warteg Super Strategi di Perempatan Lampu Merah Plaza Jambu Dua Bogor",
+    "category": "카페 & 레스토랑",
+    "location": "Bogor Kota",
+    "locationKo": "보고르",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 45.000.000",
+    "priceNum": 45000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "TAKE OVER WARTEG BISNIS SUDAH JALAN * Investasi Hanya Rp150.000.000 / Lokasi * Sudah termasuk sewa tempat sampai September 2027 * Usaha sudah berjalan ±3 tahun * Tinggal lanjut operasional dan kembangkan bisnis Ingin memiliki usaha kuliner tanpa harus memulai dari NOL? Saat ini banyak franchise wart...",
+    "facilities": [
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": false,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "완전인수",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/take-over-usaha-sekaligus-sisa-sewa-warteg-super-strategi-di-perempatan-lampu-me-iid-946960572",
+    "postedAt": "2026-12-09T17:10:31+07:00",
+    "lat": -6.569,
+    "lng": 106.808,
+    "summaryKo": [
+      "업종/용도: 카페 · 음식점",
+      "현재 영업 중",
+      "임차 조건 포함 - 계약 잔여기간 확인 필요"
+    ],
+    "foreignStatus": "불가",
+    "foreignReason": "노점·소형 식당은 UMKM 유보 업종으로 외국인 투자가 허용되지 않음",
+    "foreignSteps": [],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "임차 잔여 기간이 명시됨",
+      "최근 게시(0일 전)"
+    ],
+    "operabilityTodos": [
+      "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": false
+  },
+  {
+    "id": "olx-946983973",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Kios Strategis Perempatan Lampu Merah Jambu Dua Over Sewa Termasuk Usaha Warteg Sudah Jalan!",
+    "category": "카페 & 레스토랑",
+    "location": "Bogor Kota",
+    "locationKo": "보고르",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 45.000.000",
+    "priceNum": 45000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "TAKE OVER WARTEG BISNIS SUDAH JALAN * Investasi Hanya Rp150.000.000 / Lokasi * Sudah termasuk sewa tempat sampai September 2027 * Usaha sudah berjalan ±3 tahun * Tinggal lanjut operasional dan kembangkan bisnis Ingin memiliki usaha kuliner tanpa harus memulai dari NOL? Saat ini banyak franchise wart...",
+    "facilities": [
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": false,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "완전인수",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/kios-strategis-perempatan-lampu-merah-jambu-dua-over-sewa-termasuk-usaha-warteg--iid-946983973",
+    "postedAt": "2026-12-09T16:48:31+07:00",
+    "lat": -6.563,
+    "lng": 106.763,
+    "summaryKo": [
+      "업종/용도: 카페 · 음식점",
+      "현재 영업 중",
+      "요지 입지(매도인 주장)",
+      "임차 조건 포함 - 계약 잔여기간 확인 필요"
+    ],
+    "foreignStatus": "불가",
+    "foreignReason": "노점·소형 식당은 UMKM 유보 업종으로 외국인 투자가 허용되지 않음",
+    "foreignSteps": [],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "임차 잔여 기간이 명시됨",
+      "최근 게시(0일 전)"
+    ],
+    "operabilityTodos": [
+      "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": false
+  },
+  {
+    "id": "olx-943355887",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Rumah tempat usaha masih berjalan di lokasi strategis mainroad Antapani",
+    "category": "기타 사업",
+    "location": "Bandung Kota",
+    "locationKo": "반둥",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 2.550.000.000",
+    "priceNum": 2550000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Dijual Rumah / tempat usaha masih berjalan di lokasi strategis mainroad Antapani Bandung Spesifikasi : > Jumlah Lantai : 2 > Luas Tanah : 160 > Luas Bangunan : 250 > Orientasi Hadap : timur > Kamar Tidur : 3 > Kamar Mandi : 3 > Pasokan Listrik : 5500 watt > Sumber Air : PDAM > Garasi : - > Carport :...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/rumah-tempat-usaha-masih-berjalan-di-lokasi-strategis-mainroad-antapani-iid-943355887",
+    "postedAt": "2026-12-09T15:01:27+07:00",
+    "lat": -6.913,
+    "lng": 107.659,
+    "summaryKo": [
+      "업종/용도: 기타 사업",
+      "침실 3개",
+      "욕실 3개",
+      "전기 용량 5500W급",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "인수가 Rp 2.5십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것",
+      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(0일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "olx-944994407",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Strategis Jual Ruko 3 Lantai Unfurnished di Jalan Pluit Sakti Pluit Jakarta Utara Cocok Untuk Usaha Akses ke Pusat Kuliner & Bisnis Muara Karang & Tol",
+    "category": "카페 & 레스토랑",
+    "location": "Jakarta Utara",
+    "locationKo": "자카르타 북부",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 5.000.000.000",
+    "priceNum": 5000000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "DIJUAL RUKO 3 LANTAI – LOKASI STRATEGIS Kesempatan emas untuk Anda yang sedang mencari properti usaha di lokasi premium! siap pakai di kawasan Jalan Pluit Sakti Blok C. Properti ini sangat cocok untuk berbagai jenis usaha maupun kantor karena berada di area yang ramai dan strategis. Spesifikasi: * B...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/strategis-jual-ruko-3-lantai-unfurnished-di-jalan-pluit-sakti-pluit-jakarta-utar-iid-944994407",
+    "postedAt": "2026-12-09T10:31:33+07:00",
+    "lat": -6.122,
+    "lng": 106.789,
+    "summaryKo": [
+      "업종/용도: 카페 · 음식점",
+      "3층",
+      "즉시 운영 가능",
+      "요지 입지(매도인 주장)",
+      "유동인구·배후세대가 많은 곳(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "인수가 Rp 5.0십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것",
+      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(0일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "olx-947079370",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "DIJUAL BORONGAN RUMAH USAHA & HUNIAN PREMIUM DI JOYO AGUNG MALANG | 2 USAHA AKTIF + RUMAH VILLA | SIAP LANJUTKAN BISNIS",
+    "category": "카페 & 레스토랑",
+    "location": "Malang Kota",
+    "locationKo": "Malang Kota",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 2.850.000.000",
+    "priceNum": 2850000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "DIJUAL BORONGAN RUMAH USAHA & HUNIAN PREMIUM Joyo Agung, Merjosari – Lowokwaru, Kota Malang Kesempatan emas memiliki hunian mewah sekaligus bisnis yang sudah berjalan dalam satu lokasi strategis. Seluruh aset dijual borongan, termasuk perlengkapan usaha, stok barang, dan berbagai fasilitas rumah seh...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/dijual-borongan-rumah-usaha-hunian-premium-di-joyo-agung-malang-2-usaha-aktif-ru-iid-947079370",
+    "postedAt": "2026-12-09T09:45:48+07:00",
+    "lat": -7.938,
+    "lng": 112.588,
+    "summaryKo": [
+      "업종/용도: 숙박업 · 카페 · 음식점",
+      "현재 영업 중",
+      "요지 입지(매도인 주장)",
+      "재고·비품 인계 포함"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "인수가 Rp 2.9십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것",
+      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(0일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "olx-949924792",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Take over usaha laundry",
+    "category": "세탁",
+    "location": "Tangerang Selatan Kota",
+    "locationKo": "탕그랑 남부",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 40.000.000",
+    "priceNum": 40000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Dijual usaha laundry sudah jalan 1,5 thn. Sewa sampai April 2027",
+    "facilities": [
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": false,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "완전인수",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/take-over-usaha-laundry-iid-949924792",
+    "postedAt": "2026-12-09T08:08:43+07:00",
+    "lat": -6.284,
+    "lng": 106.697,
+    "summaryKo": [
+      "업종/용도: 세탁소",
+      "임차 조건 포함 - 계약 잔여기간 확인 필요"
+    ],
+    "foreignStatus": "불가",
+    "foreignReason": "세탁업(KBLI 96200)은 UMKM·협동조합 유보 업종으로 외국인 투자 불가",
+    "foreignSteps": [],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "임차 잔여 기간이 명시됨",
+      "최근 게시(0일 전)"
+    ],
+    "operabilityTodos": [
+      "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": false
+  },
+  {
+    "id": "olx-948660838",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "TAKE OVER LAUNDRY berjalan di bandung!",
+    "category": "세탁",
+    "location": "Bandung Kota",
+    "locationKo": "반둥",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 490.000.000",
+    "priceNum": 490000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "TAKE OVER : Usaha Laundry Sudah Berjalan, Tinggal Melanjutkan & Langsung Terima Omset! Lokasi Bandung! Kesempatan emas untuk Anda yang ingin punya bisnis tanpa harus merintis dari nol. Bisnis masih berjalan aktif dengan manajemen dan konsumen yang sudah terbentuk rapi. *Pasar sudah terbentuk dan ban...",
+    "facilities": [
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": false,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "완전인수",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/take-over-laundry-berjalan-di-bandung-iid-948660838",
+    "postedAt": "2026-12-09T00:42:16+07:00",
+    "lat": -6.917,
+    "lng": 107.621,
+    "summaryKo": [
+      "업종/용도: 세탁소",
+      "현재 영업 중"
+    ],
+    "foreignStatus": "불가",
+    "foreignReason": "세탁업(KBLI 96200)은 UMKM·협동조합 유보 업종으로 외국인 투자 불가",
+    "foreignSteps": [],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "매출·수익 수치가 제시됨",
+      "최근 게시(1일 전)"
+    ],
+    "operabilityTodos": [
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": false
+  },
+  {
+    "id": "olx-948091216",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "DIJUAL TANAH DAN BANGUNAN USAHA AKTIF di ZONA MIXED USED - JALAN UTAMA KARAWANG BARAT, JAWA BARAT",
+    "category": "숙박",
+    "location": "Karawang Kab.",
+    "locationKo": "Karawang Kab.",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 108.000.000.000",
+    "priceNum": 108000000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "DIJUAL CEPAT !! TANAH PREMIUM DAN RUANG USAHA AKTIF Karawang Barat - Jawa Barat Spec : • LT : 12.000 M² (1.2 Ha) • ⁠LB : +/- 6000 M² • ⁠SHM • ⁠STRATEGIS & Jalan Utama • ⁠Berada di Pusat Bisnis Kantor, Pusat Pendidikan, Rumah Sakit & Perumahan • ⁠Zonasi Mixed Use • Harga di Bawah Pasar (RH.C.H) Selli...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/dijual-tanah-dan-bangunan-usaha-aktif-di-zona-mixed-used-jalan-utama-karawang-ba-iid-948091216",
+    "postedAt": "2026-12-08T22:47:54+07:00",
+    "lat": -6.301,
+    "lng": 107.296,
+    "summaryKo": [
+      "업종/용도: 숙박",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 12,000m²",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능 - 투자 규모는 최소 요건 충족",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(1일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "olx-949738684",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Take over usaha Laundry",
+    "category": "세탁",
+    "location": "Bogor Kab.",
+    "locationKo": "Bogor Kab.",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 16.000.000",
+    "priceNum": 16000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Dijual toko laundry dengan perlengkapan - mesin cuci aqua 7 kg - pengering galanz 10 kg - pengering galanz 10 kg - meja setrika + setrika - toren air 510 L - listrik 2.200 watt - pengering helm dan sepatu - meja kasir dan rak baju full set - Daftar dan no hp pelanggan aktif - review google maps bint...",
+    "facilities": [
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": false,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "완전인수",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/take-over-usaha-laundry-iid-949738684",
+    "postedAt": "2026-12-08T21:54:24+07:00",
+    "lat": -6.49,
+    "lng": 106.83,
+    "summaryKo": [
+      "업종/용도: 세탁소",
+      "전기 용량 2,200W급"
+    ],
+    "foreignStatus": "불가",
+    "foreignReason": "세탁업(KBLI 96200)은 UMKM·협동조합 유보 업종으로 외국인 투자 불가",
+    "foreignSteps": [],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "설비·집기 인계 범위가 언급됨",
+      "최근 게시(1일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": false
+  },
   {
     "id": "olx-949841820",
     "type": "bisnis",
@@ -45,13 +700,74 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(0일 전)"
+      "최근 게시(1일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": false
+  },
+  {
+    "id": "olx-947062089",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "FORSALE TEMPAT USAHA AKTIF STRATEGIS GUNUNGANYAR SURABAYA KOTA AJS 03",
+    "category": "기타 사업",
+    "location": "Sidoarjo  Kab.",
+    "locationKo": "Sidoarjo  Kab.",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 4.000.000.000",
+    "priceNum": 4000000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "AJS 03 *DIJUAL TEMPAT USAHA AKTIF* Lokasi: Nol Jalan Raya Wiguna Timur Gunung Anyar, Surabaya Timur • Luas tanah: 400m² • Lebar Depan: 20 meter • Hadap : Barat • Legalitas : SHM On Hand • ROW -+ 10 meter • -+ 5 Menit Raya Merr • -+ 6 Menit Politeknik Pelayaran, UPN dan UINSA Kampus 2 • -+ 2,6 Km Ger...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/forsale-tempat-usaha-aktif-strategis-gununganyar-surabaya-kota-ajs-03-iid-947062089",
+    "postedAt": "2026-12-08T02:45:35+07:00",
+    "lat": -7.338,
+    "lng": 112.768,
+    "summaryKo": [
+      "업종/용도: 기타 사업",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 400m²",
+      "욕실 6개",
+      "요지 입지(매도인 주장)",
+      "간선도로변"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "인수가 Rp 4.0십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것",
+      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "사업자 등록·인허가 관련 언급이 있음",
+      "최근 게시(2일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
   },
   {
     "id": "olx-949744970",
@@ -95,7 +811,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(1일 전)"
+      "최근 게시(2일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -144,7 +860,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(1일 전)"
+      "최근 게시(2일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -194,7 +910,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(1일 전)"
+      "최근 게시(2일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -250,7 +966,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(1일 전)"
+      "최근 게시(2일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -302,7 +1018,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(1일 전)"
+      "최근 게시(2일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -355,7 +1071,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(1일 전)"
+      "최근 게시(2일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -407,7 +1123,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(1일 전)"
+      "최근 게시(2일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -458,7 +1174,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(1일 전)"
+      "최근 게시(2일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -508,7 +1224,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(1일 전)"
+      "최근 게시(2일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -557,7 +1273,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(1일 전)"
+      "최근 게시(2일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -611,7 +1327,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "인계 대상 직원이 있음",
-      "최근 게시(2일 전)"
+      "최근 게시(3일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -662,7 +1378,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(2일 전)"
+      "최근 게시(3일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -715,7 +1431,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(2일 전)"
+      "최근 게시(3일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -770,7 +1486,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "인계 대상 직원이 있음",
-      "최근 게시(2일 전)"
+      "최근 게시(3일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -823,64 +1539,13 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(2일 전)"
+      "최근 게시(3일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": true
-  },
-  {
-    "id": "olx-949738684",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "Take over usaha Laundry",
-    "category": "세탁",
-    "location": "Bogor Kab.",
-    "locationKo": "Bogor Kab.",
-    "address": null,
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 17.000.000",
-    "priceNum": 17000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "Dijual toko laundry dengan perlengkapan - mesin cuci aqua 7 kg - pengering galanz 10 kg - pengering galanz 10 kg - meja setrika + setrika - toren air 510 L - listrik 2.200 watt - pengering helm dan sepatu - meja kasir dan rak baju full set - Daftar dan no hp pelanggan aktif - review google maps bint...",
-    "facilities": [
-      "운영 중 사업체",
-      "OLX 실시간"
-    ],
-    "propertyIncluded": false,
-    "whatsapp": null,
-    "c2c": true,
-    "images": "🏪",
-    "badge": "완전인수",
-    "source": "olx.co.id",
-    "sourceUrl": "https://www.olx.co.id/item/take-over-usaha-laundry-iid-949738684",
-    "postedAt": "2026-12-06T09:04:04+07:00",
-    "lat": -6.49,
-    "lng": 106.83,
-    "summaryKo": [
-      "업종/용도: 세탁소",
-      "전기 용량 2,200W급"
-    ],
-    "foreignStatus": "불가",
-    "foreignReason": "세탁업(KBLI 96200)은 UMKM·협동조합 유보 업종으로 외국인 투자 불가",
-    "foreignSteps": [],
-    "operability": "확인필요",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
-      "설비·집기 인계 범위가 언급됨",
-      "최근 게시(2일 전)"
-    ],
-    "operabilityTodos": [
-      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": false
   },
   {
     "id": "olx-949259002",
@@ -923,7 +1588,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(2일 전)"
+      "최근 게시(3일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -977,13 +1642,75 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "인계 대상 직원이 있음",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(3일 전)"
+      "최근 게시(4일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": false
+  },
+  {
+    "id": "olx-945534540",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Rumah Usaha Aktif Strategis Harga Miring di Kepanjen Malang",
+    "category": "카페 & 레스토랑",
+    "location": "Malang Kab.",
+    "locationKo": "Malang Kab.",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 5.900.000.000",
+    "priceNum": 5900000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Jual Murah & Turun Harga Dijual Rumah Usaha, Toko, Ruang Usaha Aktif di Kepanjen Kota, Kabupaten Malang Parkiran luas Ruang atas bisa untuk kafe indoor dan outdoor Luas tanah 884 m² Lebar depan 12m, belakang 16m Luas bangunan 700 m² Ada ruang untuk mess Kamar mandi 3 Listrik 10.000 Watt Air PDAM Had...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/rumah-usaha-aktif-strategis-harga-miring-di-kepanjen-malang-iid-945534540",
+    "postedAt": "2026-12-05T14:35:24+07:00",
+    "lat": -8.131,
+    "lng": 112.569,
+    "summaryKo": [
+      "업종/용도: 카페 · 음식점",
+      "토지 면적 884m²",
+      "건물 면적 700m²",
+      "욕실 3개",
+      "전기 용량 10,000W급",
+      "요지 입지(매도인 주장)",
+      "가격 인하됨",
+      "주차 공간 있음"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "인수가 Rp 5.9십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것",
+      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(4일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
   },
   {
     "id": "olx-949568278",
@@ -1078,7 +1805,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "인계 대상 직원이 있음",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(4일 전)"
+      "최근 게시(5일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -1086,6 +1813,69 @@ const OLX_LISTINGS = [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": false
+  },
+  {
+    "id": "olx-942357079",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Rumah 4 Lantai Rumah Induk + Usaha Laundry Aktif di Pondok Kelapa – SHM, Lokasi Pinggir Jalan S689",
+    "category": "카페 & 레스토랑",
+    "location": "Jakarta Timur",
+    "locationKo": "자카르타 동부",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 2.800.000.000",
+    "priceNum": 2800000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Rumah 4 lantai lokasi pinggir jalan bisa untuk usaha di Pondok Kelapa Duren Sawit Jakarta Timur HARGA 2,7 M NEGO SHM, IMB LT 101 m2 LB 180 m2 KT 3 KM 5 Listrik 6600 Hadap utara Bangunan 2017 Lantai dasar : usaha laundry dan kamar mandi Lantai 2 : ruang tamu dan satu kamar makan ,1 kamar mandi Lantai...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/rumah-4-lantai-rumah-induk-usaha-laundry-aktif-di-pondok-kelapa-shm-lokasi-pingg-iid-942357079",
+    "postedAt": "2026-12-04T12:43:37+07:00",
+    "lat": -6.239,
+    "lng": 106.934,
+    "summaryKo": [
+      "업종/용도: 세탁소 · 카페 · 음식점",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 101m²",
+      "건물 면적 180m²",
+      "침실 3개",
+      "욕실 5개",
+      "4층",
+      "간선도로변",
+      "가격 협의 가능",
+      "건축허가(PBG/IMB) 언급 있음"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "건물만 취득 검토 가능 - 세탁업(KBLI 96200)은 UMKM·협동조합 유보 업종으로 외국인 투자 불가",
+    "foreignSteps": [
+      "해당 업종 영업·권리금은 인수 대상에서 제외하고 건물(부동산)만 매매",
+      "PT PMA 명의 HGB 로 취득 - SHM 이면 매도인의 HGB 전환 필요",
+      "건물 용도(PBG/SLF)가 인수 후 운영할 업종과 맞는지 확인"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(5일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
   },
   {
     "id": "olx-949583552",
@@ -1129,7 +1919,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(4일 전)"
+      "최근 게시(5일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -1189,7 +1979,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(4일 전)"
+      "최근 게시(5일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -1239,13 +2029,126 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(5일 전)"
+      "최근 게시(6일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": false
+  },
+  {
+    "id": "olx-945935693",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Lahan usaha aktif luas 72 m2 harga 1,2 Milyar di Kolonel Sugiono, Waru, Sidoarjo",
+    "category": "카페 & 레스토랑",
+    "location": "Sidoarjo  Kab.",
+    "locationKo": "Sidoarjo  Kab.",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 1.200.000.000",
+    "priceNum": 1200000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Lahan usaha aktif luas 72 m2 harga 1,2 Milyar di Kolonel Sugiono, Waru, Sidoarjo Lokasi : Jalan Kolonel Sugiono Kecamatan : Waru Kabupaten : Sidoarjo Selling point lahan usaha aktif ini antara lain : Luas tanah : 71,5 m2 (Ukuran : 5,5 meter x 13 meter) Luas bangunan : 143 m2 Bangunan : 2 lantai Leba...",
+    "facilities": [
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": false,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "완전인수",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/lahan-usaha-aktif-luas-72-m2-harga-1-2-milyar-di-kolonel-sugiono-waru-sidoarjo-iid-945935693",
+    "postedAt": "2026-12-03T13:31:42+07:00",
+    "lat": -7.354,
+    "lng": 112.742,
+    "summaryKo": [
+      "업종/용도: 카페 · 음식점",
+      "토지 면적 71.5m²",
+      "건물 면적 143m²",
+      "2층"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "자산 양도 Rp 1.2십억 - PT PMA 설립 시 인수 가능하나 납입자본(Rp 25억)이 인수가보다 크므로 총 현금 ₩2.2억 이상 필요",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "총 현금 약 Rp 25억(≈₩2.2억) 필요 - 납입자본을 입금한 뒤 인수가 Rp 1.2십억 와 운전자금을 그 안에서 지출(입금 후 12개월 인출 제한)",
+      "투자계획 Rp 100억(≈₩8.6억, 3년·설비·운전자금 포함) 제출과 이행 보고(LKPM) 필요 - 이 규모 매장 하나로는 계획이 과도하므로 증설 계획을 함께 설계할 것",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(6일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "olx-945794612",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Ruang Usaha Aktif dan Gudang plus Rumah Mewah Sangat Strategis",
+    "category": "소매점",
+    "location": "Karanganyar Kab.",
+    "locationKo": "Karanganyar Kab.",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 49.600.000.000",
+    "priceNum": 49600000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Ruang Usaha Aktif, ada Gudang dan Hunian Rumah Mewah Kokoh Strategis Akses Jalan Raya Kode MA: TF 019206 Type Listing: Jual Cepat Type Property: Ruang Usaha Aktif, ada Gudang dan Hunian Rumah Mewah Lokasi: Colomadu Karanganyar Spesifikasi: Luas Tanah: ±2760m² Luas Bangunan: ±1000m² Lebar Depan: ±40m...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/ruang-usaha-aktif-dan-gudang-plus-rumah-mewah-sangat-strategis-iid-945794612",
+    "postedAt": "2026-12-03T10:00:41+07:00",
+    "lat": -7.542,
+    "lng": 110.768,
+    "summaryKo": [
+      "업종/용도: 창고",
+      "요지 입지(매도인 주장)",
+      "간선도로변"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능 - 투자 규모는 최소 요건 충족",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(6일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
   },
   {
     "id": "olx-927610802",
@@ -1293,7 +2196,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "인계 대상 직원이 있음",
-      "최근 게시(5일 전)"
+      "최근 게시(6일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -1343,7 +2246,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(6일 전)"
+      "최근 게시(7일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -1392,13 +2295,126 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(6일 전)"
+      "최근 게시(7일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": false
+  },
+  {
+    "id": "olx-940016522",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "DI JUAL PABRIK USAHA AIR MINUM, RUMAH PRODUKTIF GUDANG USAHA AKTIF MANADO",
+    "category": "피트니스",
+    "location": "Manado Kota",
+    "locationKo": "Manado Kota",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 8.800.000.000",
+    "priceNum": 8800000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Di Jual Pabrik usaha Air Minum Beli rumah dapat Usaha Rumah Gudang dan Usaha aktif. Document : - Sertifikat Hak Milik (SHM) - Surat Ijin Mendirikan Bangunan (IMB) Deskripsi Usaha : - Agent AHS AQUA (3000 galon/Agent Kelas Diamond) - Pangkalan gas LPG Bersubsidi, Agent gas LPG Non subsidi - Customer ...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/di-jual-pabrik-usaha-air-minum-rumah-produktif-gudang-usaha-aktif-manado-iid-940016522",
+    "postedAt": "2026-12-02T18:45:22+07:00",
+    "lat": 1.446,
+    "lng": 124.83,
+    "summaryKo": [
+      "업종/용도: 공장·제조 · 창고",
+      "권리 형태: SHM(소유권)",
+      "건축허가(PBG/IMB) 언급 있음"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "건물만 취득 검토 가능 - LPG·연료 소매 유통은 외국인 투자 제한 업종",
+    "foreignSteps": [
+      "해당 업종 영업·권리금은 인수 대상에서 제외하고 건물(부동산)만 매매",
+      "PT PMA 명의 HGB 로 취득 - SHM 이면 매도인의 HGB 전환 필요",
+      "건물 용도(PBG/SLF)가 인수 후 운영할 업종과 맞는지 확인"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(7일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "olx-948899432",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Dijual Tanah Premium dan Ruang Usaha Aktif di Karawang",
+    "category": "숙박",
+    "location": "Karawang Kab.",
+    "locationKo": "Karawang Kab.",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 108.000.000.000",
+    "priceNum": 108000000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "*DIJUAL TANAH PREMIUM DAN RUANG USAHA AKTIF DI KARAWANG* Lokasi : Karawang Barat - Jawa Barat Spec : • Luas Tanah 12.000 m² || 1,2 Ha • ⁠Luas Bangunan +/- 6000 meter • ⁠SHM • ⁠STRATEGIS & Jalan Utama • ⁠Berada di Pusat Bisnis Kantor, Pusat Pendidikan, Rumah Sakit & Perumahan • ⁠Zonasi Mixed Use • Ha...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/dijual-tanah-premium-dan-ruang-usaha-aktif-di-karawang-iid-948899432",
+    "postedAt": "2026-12-02T18:09:56+07:00",
+    "lat": -6.301,
+    "lng": 107.296,
+    "summaryKo": [
+      "업종/용도: 숙박",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 12,000m²",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능 - 투자 규모는 최소 요건 충족",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(7일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
   },
   {
     "id": "olx-949803069",
@@ -1443,13 +2459,196 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(6일 전)"
+      "최근 게시(7일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": false
+  },
+  {
+    "id": "olx-948897650",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Dijual Rumah Usaha + Resto Aktif di Jalan Raya Bogor–Sukabumi",
+    "category": "카페 & 레스토랑",
+    "location": "Sukabumi Kab.",
+    "locationKo": "Sukabumi Kab.",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 3.000.000.000",
+    "priceNum": 3000000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "*DIJUAL RUMAH USAHA RESTO – LOKASI STRATEGIS!* *Jalur Utama Sukabumi–Bogor!* *LOKASI PREMIUM* Berada tepat di pinggir jalan raya Sukabumi–Bogor, dengan akses strategis dan dekat: Kawasan Ekonomi Khusus MNC Lido City BNN Lido Akses dekat Tol Bocimi *SPESIFIKASI PROPERTI* Rumah 2 lantai (Lantai 1 Rest...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/dijual-rumah-usaha-resto-aktif-di-jalan-raya-bogor-sukabumi-iid-948897650",
+    "postedAt": "2026-12-02T16:57:27+07:00",
+    "lat": -6.894,
+    "lng": 106.788,
+    "summaryKo": [
+      "업종/용도: 음식점 · 카페",
+      "2층",
+      "요지 입지(매도인 주장)",
+      "간선도로변",
+      "주변에 대학·학교·시장·몰·역·톨게이트 등 집객 시설"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "인수가 Rp 3.0십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것",
+      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(7일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "olx-944520966",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Tempat Usaha Showroom Mubil + Cafe Aktif Pinggir Jalan Tunggul Wulung",
+    "category": "카페 & 레스토랑",
+    "location": "Malang Kota",
+    "locationKo": "Malang Kota",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 6.500.000.000",
+    "priceNum": 6500000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Dijual Cepat Tempat Usaha Showrom mubil Dan Cafe Aktif Lokasi Strategis Padat penduduk Alamat Property : Pinggir Jalan Tasik Madu Tunggul wulung HARGA 7 MILLIYAR NEGO LANGSUNG PEMILIK Spesifikasi : • Luas Tanah 1.200m • ⁠Luas Bangunan 400m • ⁠Kamar Tidur 2 • ⁠Kamar mandi 3 • Musolla • Dapur • Sertif...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/tempat-usaha-showroom-mubil-cafe-aktif-pinggir-jalan-tunggul-wulung-iid-944520966",
+    "postedAt": "2026-12-02T14:36:33+07:00",
+    "lat": -7.943,
+    "lng": 112.61,
+    "summaryKo": [
+      "업종/용도: 카페 · 음식점",
+      "토지 면적 1,200m²",
+      "건물 면적 400m²",
+      "침실 2개",
+      "욕실 3개",
+      "요지 입지(매도인 주장)",
+      "간선도로변",
+      "가격 협의 가능",
+      "유동인구·배후세대가 많은 곳(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "인수가 Rp 6.5십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것",
+      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(7일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "olx-947952827",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Dijual Gudang + Ruang Usaha Aktif di Raya Candi Tidar Malang",
+    "category": "기타 사업",
+    "location": "Malang Kota",
+    "locationKo": "Malang Kota",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 8.000.000.000",
+    "priceNum": 8000000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Spesifikasi: (BP) Ada usaha lapangan Badminton dan aktif Bagian depan sudah di dakcor, siap di bangun lantai atas Akses jalan masuk lebar 4 meter Luas tanah 1061 m² Luas bangunan 1050 m² Luas gudang belakang 800 m² (23 x 35 m) Kamar tidur 4 Kamar mandi 2 SHM Listrik 33.000 Watt Air sumur Hadap selat...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/dijual-gudang-ruang-usaha-aktif-di-raya-candi-tidar-malang-iid-947952827",
+    "postedAt": "2026-12-02T11:51:44+07:00",
+    "lat": -7.966,
+    "lng": 112.609,
+    "summaryKo": [
+      "업종/용도: 창고",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 1061m²",
+      "건물 면적 1050m²",
+      "침실 4개",
+      "욕실 2개",
+      "전기 용량 33,000W급"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "인수가 Rp 8.0십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것",
+      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(7일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
   },
   {
     "id": "olx-949792756",
@@ -1494,7 +2693,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(6일 전)"
+      "최근 게시(7일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -1550,7 +2749,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(6일 전)"
+      "최근 게시(7일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -1602,7 +2801,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(6일 전)"
+      "최근 게시(7일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -1653,13 +2852,71 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(7일 전)"
+      "최근 게시(8일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": false
+  },
+  {
+    "id": "olx-947305469",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Dijual Ruang Usaha Aktif Kawasan Ramai di Jl Puntodewo Malang",
+    "category": "뷰티 & 살롱",
+    "location": "Malang Kota",
+    "locationKo": "Malang Kota",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 3.000.000.000",
+    "priceNum": 3000000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Spesifikasi: SALON KECANTIKAN AKTIF ( TERMASUK PERALATAN & BISNISNYA - TINGGAL MELANJUTKAN ) Lokasi : Jl.Puntodewo - Malang - Berada di Area Ramai ( Pinggir Jalan ) - Peralatan Salon dan Treatment Lengkap - Karyawati Berpengalaman + Dokter Kecantikan Luas Tanah : 120m2 Lebar Depan : 6,5m Luas Bangun...",
+    "facilities": [
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": false,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "완전인수",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/dijual-ruang-usaha-aktif-kawasan-ramai-di-jl-puntodewo-malang-iid-947305469",
+    "postedAt": "2026-12-01T15:07:55+07:00",
+    "lat": -7.991,
+    "lng": 112.643,
+    "summaryKo": [
+      "업종/용도: 미용실·이발소 · 미용실·살롱",
+      "토지 면적 120m²",
+      "간선도로변",
+      "설비 일체 포함",
+      "유동인구·배후세대가 많은 곳(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "인수가 Rp 3.0십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "설비·집기 인계 범위가 언급됨",
+      "최근 게시(8일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
   },
   {
     "id": "olx-946463892",
@@ -1705,13 +2962,126 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "인계 대상 직원이 있음",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(7일 전)"
+      "최근 게시(8일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": false
+  },
+  {
+    "id": "olx-948871440",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Ruang Usaha dan Kos Aktif di Diponegoro Salatiga",
+    "category": "카페 & 레스토랑",
+    "location": "Salatiga Kota",
+    "locationKo": "Salatiga Kota",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 75.000.000.000",
+    "priceNum": 75000000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Ruang usaha dan kos aktif Lokasi sangat strategis pinggir jalan raya yang ramai Ruang usaha merupakan income-generating asset yang saat ini masih tersewa aktif oleh tenant ternama Rumah kos aktif dan masih bisa dikembangkan dengan 3 gedung dan halaman parkir yang luas Selling point: - lokasi pinggir...",
+    "facilities": [
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": false,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "완전인수",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/ruang-usaha-dan-kos-aktif-di-diponegoro-salatiga-iid-948871440",
+    "postedAt": "2026-12-01T12:39:40+07:00",
+    "lat": -7.33,
+    "lng": 110.508,
+    "summaryKo": [
+      "업종/용도: 카페 · 음식점",
+      "요지 입지(매도인 주장)",
+      "간선도로변",
+      "주차 공간 있음",
+      "유동인구·배후세대가 많은 곳(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능 - 투자 규모는 최소 요건 충족",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "최근 게시(8일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "olx-944951686",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Tempat usaha aktif luas 3580 m2 harga 19 Milyar di 8 menit dari gerbang tol Nganjuk",
+    "category": "뷰티 & 살롱",
+    "location": "Nganjuk Kab.",
+    "locationKo": "Nganjuk Kab.",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 19.000.000.000",
+    "priceNum": 19000000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Tempat usaha aktif luas 3580 m2 harga 19 Milyar di 8 menit dari gerbang tol Nganjuk Tempat usaha ini komplit, ada garasi bus, bengkel mobil, cuci mobil, dan toko penjualan spare part mobil. Tempat usaha ini mempunyai luas tanah 3580 m2. Tempat usaha ini masih aktif. Tempat usaha ini terdiri dari tem...",
+    "facilities": [
+      "부동산 포함 매각",
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": true,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "부동산+사업체",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/tempat-usaha-aktif-luas-3580-m2-harga-19-milyar-di-8-menit-dari-gerbang-tol-ngan-iid-944951686",
+    "postedAt": "2026-12-01T12:00:13+07:00",
+    "lat": -7.599,
+    "lng": 111.911,
+    "summaryKo": [
+      "업종/용도: 정비소 · 세차장 · 미용실·살롱",
+      "토지 면적 3580m²",
+      "설비 일체 포함"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능 - 투자 규모는 최소 요건 충족",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "설비·집기 인계 범위가 언급됨",
+      "최근 게시(8일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
   },
   {
     "id": "olx-949769857",
@@ -1813,7 +3183,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(7일 전)"
+      "최근 게시(8일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -1875,7 +3245,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(8일 전)"
+      "최근 게시(9일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -1925,7 +3295,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(8일 전)"
+      "최근 게시(9일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -1979,7 +3349,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(8일 전)"
+      "최근 게시(9일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -2077,7 +3447,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(8일 전)"
+      "최근 게시(9일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -2175,7 +3545,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(8일 전)"
+      "최근 게시(9일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -2227,7 +3597,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(9일 전)"
+      "최근 게시(10일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -2282,6 +3652,62 @@ const OLX_LISTINGS = [
     "koreanEligible": false
   },
   {
+    "id": "olx-948845347",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Ruang Usaha Resto Aktif Luas dan Di Jalan Raya Karanganyar",
+    "category": "카페 & 레스토랑",
+    "location": "Karanganyar Kab.",
+    "locationKo": "Karanganyar Kab.",
+    "address": null,
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 25.000.000.000",
+    "priceNum": 25000000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "HOT LIST !! RESTO AKTIF LUAS & STRATEGIS DIJUAL SEKALIGUS PERALATAN DAN MANAJEMEN USAHA TEPI JALAN RAYA ASRI Kode : DR EL 020962 Type : DIJUAL CEPAT Type : Usaha Resto Aktif Strategis Lokasi : Jalan Raya Karanganyar Kota Kab: Karanganyar Spesifikasi Bangunan : Luas Tanah : 1.905m² luas Bangunan : ±8...",
+    "facilities": [
+      "운영 중 사업체",
+      "OLX 실시간"
+    ],
+    "propertyIncluded": false,
+    "whatsapp": null,
+    "c2c": true,
+    "images": "🏪",
+    "badge": "완전인수",
+    "source": "olx.co.id",
+    "sourceUrl": "https://www.olx.co.id/item/ruang-usaha-resto-aktif-luas-dan-di-jalan-raya-karanganyar-iid-948845347",
+    "postedAt": "2026-11-29T22:49:36+07:00",
+    "lat": -7.594,
+    "lng": 110.937,
+    "summaryKo": [
+      "업종/용도: 음식점 · 카페",
+      "토지 면적 1,905m²",
+      "요지 입지(매도인 주장)",
+      "간선도로변"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능 - 투자 규모는 최소 요건 충족",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인"
+    ],
+    "operability": "확인필요",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "설비·집기 인계 범위가 언급됨",
+      "최근 게시(10일 전)"
+    ],
+    "operabilityTodos": [
+      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true
+  },
+  {
     "id": "olx-949741959",
     "type": "bisnis",
     "subtype": "akuisisi",
@@ -2324,7 +3750,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(9일 전)"
+      "최근 게시(10일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -2377,7 +3803,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(9일 전)"
+      "최근 게시(10일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -2429,7 +3855,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(9일 전)"
+      "최근 게시(10일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -2484,7 +3910,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "영업 기간(업력)이 제시됨",
-      "최근 게시(9일 전)"
+      "최근 게시(10일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -2534,7 +3960,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(10일 전)"
+      "최근 게시(11일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -2584,7 +4010,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(10일 전)"
+      "최근 게시(11일 전)"
     ],
     "operabilityTodos": [
       "상세 내용을 공개하지 않고 연락만 유도함",
@@ -2637,7 +4063,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -2693,7 +4119,7 @@ const OLX_LISTINGS = [
       "인계 대상 직원이 있음",
       "설비·집기 인계 범위가 언급됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -2744,7 +4170,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -2798,7 +4224,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -2851,7 +4277,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -2904,7 +4330,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -2957,7 +4383,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -3010,7 +4436,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -3063,7 +4489,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -3116,7 +4542,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -3169,7 +4595,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -3222,7 +4648,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -3275,7 +4701,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(11일 전)"
+      "최근 게시(12일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -3327,7 +4753,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
       "고정 고객 기반이 언급됨",
-      "최근 게시(12일 전)"
+      "최근 게시(13일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -3383,7 +4809,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "인계 대상 직원이 있음",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(12일 전)"
+      "최근 게시(13일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -3436,7 +4862,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(12일 전)"
+      "최근 게시(13일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -3490,7 +4916,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(13일 전)"
+      "최근 게시(14일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -3590,7 +5016,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(14일 전)"
+      "최근 게시(15일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -3648,7 +5074,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(14일 전)"
+      "최근 게시(15일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -3699,7 +5125,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(14일 전)"
+      "최근 게시(15일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -3751,7 +5177,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(14일 전)"
+      "최근 게시(15일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -3803,7 +5229,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(15일 전)"
+      "최근 게시(16일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -3861,7 +5287,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
       "사업자 등록·인허가 관련 언급이 있음",
-      "최근 게시(15일 전)"
+      "최근 게시(16일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -3911,7 +5337,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(15일 전)"
+      "최근 게시(16일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -3961,7 +5387,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(16일 전)"
+      "최근 게시(17일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -4017,7 +5443,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(16일 전)"
+      "최근 게시(17일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -4076,7 +5502,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(17일 전)"
+      "최근 게시(18일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -4139,7 +5565,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(18일 전)"
+      "최근 게시(19일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -4192,7 +5618,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(18일 전)"
+      "최근 게시(19일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -4245,7 +5671,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(18일 전)"
+      "최근 게시(19일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -4297,7 +5723,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(20일 전)"
+      "최근 게시(21일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -4349,7 +5775,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(20일 전)"
+      "최근 게시(21일 전)"
     ],
     "operabilityTodos": [
       "상세 내용을 공개하지 않고 연락만 유도함",
@@ -4399,7 +5825,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(21일 전)"
+      "최근 게시(22일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -4452,7 +5878,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(21일 전)"
+      "최근 게시(22일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -4512,7 +5938,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(22일 전)"
+      "최근 게시(23일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -4563,7 +5989,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(23일 전)"
+      "최근 게시(24일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -4618,7 +6044,7 @@ const OLX_LISTINGS = [
       "인계 대상 직원이 있음",
       "설비·집기 인계 범위가 언급됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(23일 전)"
+      "최근 게시(24일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -4669,72 +6095,13 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(23일 전)"
+      "최근 게시(24일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": false
-  },
-  {
-    "id": "olx-943355887",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "Rumah tempat usaha masih berjalan di lokasi strategis mainroad Antapani",
-    "category": "기타 사업",
-    "location": "Bandung Kota",
-    "locationKo": "반둥",
-    "address": null,
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 2.550.000.000",
-    "priceNum": 2550000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "Dijual Rumah / tempat usaha masih berjalan di lokasi strategis mainroad Antapani Bandung Spesifikasi : > Jumlah Lantai : 2 > Luas Tanah : 160 > Luas Bangunan : 250 > Orientasi Hadap : timur > Kamar Tidur : 3 > Kamar Mandi : 3 > Pasokan Listrik : 5500 watt > Sumber Air : PDAM > Garasi : - > Carport :...",
-    "facilities": [
-      "부동산 포함 매각",
-      "운영 중 사업체",
-      "OLX 실시간"
-    ],
-    "propertyIncluded": true,
-    "whatsapp": null,
-    "c2c": true,
-    "images": "🏪",
-    "badge": "부동산+사업체",
-    "source": "olx.co.id",
-    "sourceUrl": "https://www.olx.co.id/item/rumah-tempat-usaha-masih-berjalan-di-lokasi-strategis-mainroad-antapani-iid-943355887",
-    "postedAt": "2026-11-15T14:31:51+07:00",
-    "lat": -6.913,
-    "lng": 107.659,
-    "summaryKo": [
-      "업종/용도: 기타 사업",
-      "침실 3개",
-      "욕실 3개",
-      "전기 용량 5500W급",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
-    "foreignSteps": [
-      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
-      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
-      "인수가 Rp 2.5십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것",
-      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
-    ],
-    "operability": "확인필요",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
-      "최근 게시(23일 전)"
-    ],
-    "operabilityTodos": [
-      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": true
   },
   {
     "id": "olx-949444555",
@@ -4785,7 +6152,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "인계 대상 직원이 있음",
-      "최근 게시(24일 전)"
+      "최근 게시(25일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -4840,7 +6207,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
-      "최근 게시(24일 전)"
+      "최근 게시(25일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -4896,62 +6263,12 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
       "인계 대상 직원이 있음",
-      "최근 게시(24일 전)"
+      "최근 게시(25일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": true
-  },
-  {
-    "id": "olx-949302993",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "TAKE OVER WARKOP",
-    "category": "기타 사업",
-    "location": "Jakarta Timur",
-    "locationKo": "자카르타 동부",
-    "address": null,
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 10.000.000",
-    "priceNum": 10000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "Take Over Usaha Warmindo Siap Dagang dan Siap Jalan Tanpa Repot Karena mau Fokus Kerjaan Utama di Jakarta pusat jadi ga bisa bolak balik ke Jaktim Kawasan : Munjul, Jakarta Timur Kondisi : Pinggir Jalan Utama Raya Munjul Fasilitas : - Meja Dagang 2 - Meja Pelanggan 5 & Bangku-Bangku - Etalase - Piri...",
-    "facilities": [
-      "운영 중 사업체",
-      "OLX 실시간"
-    ],
-    "propertyIncluded": false,
-    "whatsapp": null,
-    "c2c": true,
-    "images": "🏪",
-    "badge": "완전인수",
-    "source": "olx.co.id",
-    "sourceUrl": "https://www.olx.co.id/item/take-over-warkop-iid-949302993",
-    "postedAt": "2026-11-14T01:48:40+07:00",
-    "lat": -6.349,
-    "lng": 106.896,
-    "summaryKo": [
-      "업종/용도: 기타 사업",
-      "간선도로변"
-    ],
-    "foreignStatus": "불가",
-    "foreignReason": "인수가 Rp 10백만 - 법인 설립·인허가 비용에도 못 미치는 규모로 외국인 인수 구조가 성립하지 않음(임차권 양도 수준)",
-    "foreignSteps": [],
-    "operability": "확인필요",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
-      "최근 게시(25일 전)"
-    ],
-    "operabilityTodos": [
-      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": false
   },
   {
     "id": "olx-937497350",
@@ -5000,7 +6317,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(25일 전)"
+      "최근 게시(26일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -5053,7 +6370,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(25일 전)"
+      "최근 게시(26일 전)"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
@@ -5104,7 +6421,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "임차 잔여 기간이 명시됨",
-      "최근 게시(25일 전)"
+      "최근 게시(26일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -5156,7 +6473,7 @@ const OLX_LISTINGS = [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
       "고정 고객 기반이 언급됨",
-      "최근 게시(25일 전)"
+      "최근 게시(26일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -5205,7 +6522,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(27일 전)"
+      "최근 게시(28일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -5264,7 +6581,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(27일 전)"
+      "최근 게시(28일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -5317,7 +6634,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
-      "최근 게시(27일 전)"
+      "최근 게시(28일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -5369,7 +6686,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
-      "최근 게시(27일 전)"
+      "최근 게시(28일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -5421,7 +6738,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
-      "최근 게시(27일 전)"
+      "최근 게시(28일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -5473,7 +6790,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
-      "최근 게시(27일 전)"
+      "최근 게시(28일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -5525,7 +6842,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "매출·수익 수치가 제시됨",
-      "최근 게시(27일 전)"
+      "최근 게시(28일 전)"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -5579,7 +6896,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "고정 고객 기반이 언급됨",
-      "최근 게시(28일 전)"
+      "최근 게시(29일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -5631,7 +6948,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "고정 고객 기반이 언급됨",
-      "최근 게시(28일 전)"
+      "최근 게시(29일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -5683,7 +7000,7 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "최근 게시(28일 전)"
+      "최근 게시(29일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -5734,7 +7051,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(29일 전)"
+      "최근 게시(30일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -5785,7 +7102,7 @@ const OLX_LISTINGS = [
     "operability": "확인필요",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "최근 게시(29일 전)"
+      "최근 게시(30일 전)"
     ],
     "operabilityTodos": [
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
@@ -5837,8 +7154,7 @@ const OLX_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨",
-      "최근 게시(29일 전)"
+      "매출·수익 수치가 제시됨"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -5889,8 +7205,7 @@ const OLX_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨",
-      "최근 게시(29일 전)"
+      "매출·수익 수치가 제시됨"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -5941,8 +7256,7 @@ const OLX_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨",
-      "최근 게시(29일 전)"
+      "매출·수익 수치가 제시됨"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -5993,8 +7307,7 @@ const OLX_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨",
-      "최근 게시(29일 전)"
+      "매출·수익 수치가 제시됨"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -6045,8 +7358,7 @@ const OLX_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨",
-      "최근 게시(29일 전)"
+      "매출·수익 수치가 제시됨"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -6097,8 +7409,7 @@ const OLX_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨",
-      "최근 게시(29일 전)"
+      "매출·수익 수치가 제시됨"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -6149,8 +7460,7 @@ const OLX_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨",
-      "최근 게시(29일 전)"
+      "매출·수익 수치가 제시됨"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -6201,8 +7511,7 @@ const OLX_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨",
-      "최근 게시(29일 전)"
+      "매출·수익 수치가 제시됨"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -6253,8 +7562,7 @@ const OLX_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨",
-      "최근 게시(29일 전)"
+      "매출·수익 수치가 제시됨"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -6305,8 +7613,7 @@ const OLX_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨",
-      "최근 게시(29일 전)"
+      "매출·수익 수치가 제시됨"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -6357,8 +7664,7 @@ const OLX_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨",
-      "최근 게시(29일 전)"
+      "매출·수익 수치가 제시됨"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -6409,8 +7715,7 @@ const OLX_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨",
-      "최근 게시(29일 전)"
+      "매출·수익 수치가 제시됨"
     ],
     "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
@@ -6462,111 +7767,11 @@ const OLX_LISTINGS = [
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
-      "임차 잔여 기간이 명시됨",
-      "최근 게시(29일 전)"
+      "임차 잔여 기간이 명시됨"
     ],
     "operabilityTodos": [
       "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
       "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": false
-  },
-  {
-    "id": "olx-949307768",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "Over usaha laundry kiloan dan satuan",
-    "category": "세탁",
-    "location": "Bekasi Kota",
-    "locationKo": "브카시",
-    "address": null,
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 35.000.000",
-    "priceNum": 35000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "Over alih usaha laundry sudah berjalan 2 tahun lebih Lokasi d Bekasi timur regensi 1 Sisa kios 4 bulanan Kios pertahun10 JT Bisa bayar per 6 BLN 1 mesin cuci lg 8kg pintu depan 1 mesin cuci Samsung pintu atas 9kg 1 mesin pengering Mabe15 kg 1unit setrika uap 15 ltr Tinggal nerusin aja sudah banyak p...",
-    "facilities": [
-      "운영 중 사업체",
-      "OLX 실시간"
-    ],
-    "propertyIncluded": false,
-    "whatsapp": null,
-    "c2c": true,
-    "images": "🏪",
-    "badge": "완전인수",
-    "source": "olx.co.id",
-    "sourceUrl": "https://www.olx.co.id/item/over-usaha-laundry-kiloan-dan-satuan-iid-949307768",
-    "postedAt": "2026-11-08T11:31:03+07:00",
-    "lat": -6.236,
-    "lng": 107.024,
-    "summaryKo": [
-      "업종/용도: 세탁소",
-      "현재 영업 중"
-    ],
-    "foreignStatus": "불가",
-    "foreignReason": "세탁업(KBLI 96200)은 UMKM·협동조합 유보 업종으로 외국인 투자 불가",
-    "foreignSteps": [],
-    "operability": "확인필요",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
-      "설비·집기 인계 범위가 언급됨"
-    ],
-    "operabilityTodos": [
-      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": false
-  },
-  {
-    "id": "olx-948660838",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "TAKE OVER LAUNDRY berjalan di bandung!",
-    "category": "세탁",
-    "location": "Bandung Kota",
-    "locationKo": "반둥",
-    "address": null,
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 500.000.000",
-    "priceNum": 500000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "TAKE OVER : Usaha Laundry Sudah Berjalan, Tinggal Melanjutkan & Langsung Terima Omset! Lokasi Bandung! Kesempatan emas untuk Anda yang ingin punya bisnis tanpa harus merintis dari nol. Bisnis masih berjalan aktif dengan manajemen dan konsumen yang sudah terbentuk rapi. *Pasar sudah terbentuk dan ban...",
-    "facilities": [
-      "운영 중 사업체",
-      "OLX 실시간"
-    ],
-    "propertyIncluded": false,
-    "whatsapp": null,
-    "c2c": true,
-    "images": "🏪",
-    "badge": "완전인수",
-    "source": "olx.co.id",
-    "sourceUrl": "https://www.olx.co.id/item/take-over-laundry-berjalan-di-bandung-iid-948660838",
-    "postedAt": "2026-11-08T08:27:58+07:00",
-    "lat": -6.917,
-    "lng": 107.621,
-    "summaryKo": [
-      "업종/용도: 세탁소",
-      "현재 영업 중"
-    ],
-    "foreignStatus": "불가",
-    "foreignReason": "세탁업(KBLI 96200)은 UMKM·협동조합 유보 업종으로 외국인 투자 불가",
-    "foreignSteps": [],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
-      "매출·수익 수치가 제시됨"
-    ],
-    "operabilityTodos": [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": false
@@ -7228,270 +8433,6 @@ const OLX_LISTINGS = [
     "koreanEligible": true
   },
   {
-    "id": "olx-946960599",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "Over Sewa Sekaligus Bisa Lanjut Usaha Warteg Franchise Kekinian Lokasi Strategis di Perempatan Lampu Merah Kota Bogor",
-    "category": "카페 & 레스토랑",
-    "location": "Bogor Kota",
-    "locationKo": "보고르",
-    "address": null,
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 45.000.000",
-    "priceNum": 45000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "TAKE OVER WARTEG SIAP OPERASIONAL HANYA 150 JUTA Lokasi di Perempatan Lampu Merah Warung Jambu ( di Sebrang Plaza Jambu Dua Bogor ) Mau punya usaha warteg tetapi tidak ingin mulai dari nol? Saat ini banyak franchise warteg baru menawarkan paket usaha sekitar Rp150 juta - Rp200 juta hanya untuk lisen...",
-    "facilities": [
-      "운영 중 사업체",
-      "OLX 실시간"
-    ],
-    "propertyIncluded": false,
-    "whatsapp": null,
-    "c2c": true,
-    "images": "🏪",
-    "badge": "완전인수",
-    "source": "olx.co.id",
-    "sourceUrl": "https://www.olx.co.id/item/over-sewa-sekaligus-bisa-lanjut-usaha-warteg-franchise-kekinian-lokasi-strategis-iid-946960599",
-    "postedAt": "2026-10-26T16:05:45+07:00",
-    "lat": -6.593,
-    "lng": 106.786,
-    "summaryKo": [
-      "업종/용도: 음식점 · 카페",
-      "즉시 운영 가능",
-      "요지 입지(매도인 주장)",
-      "임차 조건 포함 - 계약 잔여기간 확인 필요"
-    ],
-    "foreignStatus": "불가",
-    "foreignReason": "노점·소형 식당은 UMKM 유보 업종으로 외국인 투자가 허용되지 않음",
-    "foreignSteps": [],
-    "operability": "확인필요",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
-      "임차 잔여 기간이 명시됨"
-    ],
-    "operabilityTodos": [
-      "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
-      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": false
-  },
-  {
-    "id": "olx-946960572",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "Take Over Usaha Sekaligus Sisa Sewa Warteg Super Strategi di Perempatan Lampu Merah Plaza Jambu Dua Bogor",
-    "category": "카페 & 레스토랑",
-    "location": "Bogor Kota",
-    "locationKo": "보고르",
-    "address": null,
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 45.000.000",
-    "priceNum": 45000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "TAKE OVER WARTEG BISNIS SUDAH JALAN * Investasi Hanya Rp150.000.000 / Lokasi * Sudah termasuk sewa tempat sampai September 2027 * Usaha sudah berjalan ±3 tahun * Tinggal lanjut operasional dan kembangkan bisnis Ingin memiliki usaha kuliner tanpa harus memulai dari NOL? Saat ini banyak franchise wart...",
-    "facilities": [
-      "운영 중 사업체",
-      "OLX 실시간"
-    ],
-    "propertyIncluded": false,
-    "whatsapp": null,
-    "c2c": true,
-    "images": "🏪",
-    "badge": "완전인수",
-    "source": "olx.co.id",
-    "sourceUrl": "https://www.olx.co.id/item/take-over-usaha-sekaligus-sisa-sewa-warteg-super-strategi-di-perempatan-lampu-me-iid-946960572",
-    "postedAt": "2026-10-26T16:05:44+07:00",
-    "lat": -6.569,
-    "lng": 106.808,
-    "summaryKo": [
-      "업종/용도: 카페 · 음식점",
-      "현재 영업 중",
-      "임차 조건 포함 - 계약 잔여기간 확인 필요"
-    ],
-    "foreignStatus": "불가",
-    "foreignReason": "노점·소형 식당은 UMKM 유보 업종으로 외국인 투자가 허용되지 않음",
-    "foreignSteps": [],
-    "operability": "확인필요",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
-      "임차 잔여 기간이 명시됨"
-    ],
-    "operabilityTodos": [
-      "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
-      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": false
-  },
-  {
-    "id": "olx-946983973",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "Kios Strategis Perempatan Lampu Merah Jambu Dua Over Sewa Termasuk Usaha Warteg Sudah Jalan!",
-    "category": "카페 & 레스토랑",
-    "location": "Bogor Kota",
-    "locationKo": "보고르",
-    "address": null,
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 45.000.000",
-    "priceNum": 45000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "TAKE OVER WARTEG BISNIS SUDAH JALAN * Investasi Hanya Rp150.000.000 / Lokasi * Sudah termasuk sewa tempat sampai September 2027 * Usaha sudah berjalan ±3 tahun * Tinggal lanjut operasional dan kembangkan bisnis Ingin memiliki usaha kuliner tanpa harus memulai dari NOL? Saat ini banyak franchise wart...",
-    "facilities": [
-      "운영 중 사업체",
-      "OLX 실시간"
-    ],
-    "propertyIncluded": false,
-    "whatsapp": null,
-    "c2c": true,
-    "images": "🏪",
-    "badge": "완전인수",
-    "source": "olx.co.id",
-    "sourceUrl": "https://www.olx.co.id/item/kios-strategis-perempatan-lampu-merah-jambu-dua-over-sewa-termasuk-usaha-warteg--iid-946983973",
-    "postedAt": "2026-10-26T16:05:42+07:00",
-    "lat": -6.563,
-    "lng": 106.763,
-    "summaryKo": [
-      "업종/용도: 카페 · 음식점",
-      "현재 영업 중",
-      "요지 입지(매도인 주장)",
-      "임차 조건 포함 - 계약 잔여기간 확인 필요"
-    ],
-    "foreignStatus": "불가",
-    "foreignReason": "노점·소형 식당은 UMKM 유보 업종으로 외국인 투자가 허용되지 않음",
-    "foreignSteps": [],
-    "operability": "확인필요",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
-      "임차 잔여 기간이 명시됨"
-    ],
-    "operabilityTodos": [
-      "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
-      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": false
-  },
-  {
-    "id": "olx-946988941",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "Take Over Warteg Bisnis Sudah Jalan dan Menghasilkan Lokasi Strategis",
-    "category": "카페 & 레스토랑",
-    "location": "Bogor Kab.",
-    "locationKo": "Bogor Kab.",
-    "address": null,
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 45.000.000",
-    "priceNum": 45000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "TAKE OVER WARTEG BISNIS SUDAH JALAN * Investasi Hanya Rp150.000.000 / Lokasi * Sudah termasuk sewa tempat sampai September 2027 * Usaha sudah berjalan ±3 tahun * Tinggal lanjut operasional dan kembangkan bisnis Ingin memiliki usaha kuliner tanpa harus memulai dari NOL? Saat ini banyak franchise wart...",
-    "facilities": [
-      "운영 중 사업체",
-      "OLX 실시간"
-    ],
-    "propertyIncluded": false,
-    "whatsapp": null,
-    "c2c": true,
-    "images": "🏪",
-    "badge": "완전인수",
-    "source": "olx.co.id",
-    "sourceUrl": "https://www.olx.co.id/item/take-over-warteg-bisnis-sudah-jalan-dan-menghasilkan-lokasi-strategis-iid-946988941",
-    "postedAt": "2026-10-26T16:05:35+07:00",
-    "lat": -6.485,
-    "lng": 106.838,
-    "summaryKo": [
-      "업종/용도: 카페 · 음식점",
-      "현재 영업 중",
-      "요지 입지(매도인 주장)",
-      "임차 조건 포함 - 계약 잔여기간 확인 필요"
-    ],
-    "foreignStatus": "불가",
-    "foreignReason": "노점·소형 식당은 UMKM 유보 업종으로 외국인 투자가 허용되지 않음",
-    "foreignSteps": [],
-    "operability": "확인필요",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
-      "임차 잔여 기간이 명시됨"
-    ],
-    "operabilityTodos": [
-      "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
-      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": false
-  },
-  {
-    "id": "olx-946984006",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "Take Over Warteg Lokasi Strategis Depan Jambu Dua Bogor Bisnis Sudah Jalan",
-    "category": "카페 & 레스토랑",
-    "location": "Bogor Kota",
-    "locationKo": "보고르",
-    "address": null,
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 45.000.000",
-    "priceNum": 45000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "TAKE OVER WARTEG BISNIS SUDAH JALAN * Investasi Hanya Rp150.000.000 / Lokasi * Sudah termasuk sewa tempat sampai September 2027 * Usaha sudah berjalan ±3 tahun * Tinggal lanjut operasional dan kembangkan bisnis Ingin memiliki usaha kuliner tanpa harus memulai dari NOL? Saat ini banyak franchise wart...",
-    "facilities": [
-      "운영 중 사업체",
-      "OLX 실시간"
-    ],
-    "propertyIncluded": false,
-    "whatsapp": null,
-    "c2c": true,
-    "images": "🏪",
-    "badge": "완전인수",
-    "source": "olx.co.id",
-    "sourceUrl": "https://www.olx.co.id/item/take-over-warteg-lokasi-strategis-depan-jambu-dua-bogor-bisnis-sudah-jalan-iid-946984006",
-    "postedAt": "2026-10-26T16:05:28+07:00",
-    "lat": -6.617,
-    "lng": 106.82,
-    "summaryKo": [
-      "업종/용도: 카페 · 음식점",
-      "현재 영업 중",
-      "요지 입지(매도인 주장)",
-      "임차 조건 포함 - 계약 잔여기간 확인 필요"
-    ],
-    "foreignStatus": "불가",
-    "foreignReason": "노점·소형 식당은 UMKM 유보 업종으로 외국인 투자가 허용되지 않음",
-    "foreignSteps": [],
-    "operability": "확인필요",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
-      "임차 잔여 기간이 명시됨"
-    ],
-    "operabilityTodos": [
-      "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
-      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": false
-  },
-  {
     "id": "olx-946960645",
     "type": "bisnis",
     "subtype": "akuisisi",
@@ -7543,63 +8484,5 @@ const OLX_LISTINGS = [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": false
-  },
-  {
-    "id": "olx-944994407",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "Strategis Jual Ruko 3 Lantai Unfurnished di Jalan Pluit Sakti Pluit Jakarta Utara Cocok Untuk Usaha Akses ke Pusat Kuliner & Bisnis Muara Karang & Tol",
-    "category": "카페 & 레스토랑",
-    "location": "Jakarta Utara",
-    "locationKo": "자카르타 북부",
-    "address": null,
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 5.000.000.000",
-    "priceNum": 5000000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "DIJUAL RUKO 3 LANTAI – LOKASI STRATEGIS Kesempatan emas untuk Anda yang sedang mencari properti usaha di lokasi premium! siap pakai di kawasan Jalan Pluit Sakti Blok C. Properti ini sangat cocok untuk berbagai jenis usaha maupun kantor karena berada di area yang ramai dan strategis. Spesifikasi: * B...",
-    "facilities": [
-      "부동산 포함 매각",
-      "운영 중 사업체",
-      "OLX 실시간"
-    ],
-    "propertyIncluded": true,
-    "whatsapp": null,
-    "c2c": true,
-    "images": "🏪",
-    "badge": "부동산+사업체",
-    "source": "olx.co.id",
-    "sourceUrl": "https://www.olx.co.id/item/strategis-jual-ruko-3-lantai-unfurnished-di-jalan-pluit-sakti-pluit-jakarta-utar-iid-944994407",
-    "postedAt": "2026-10-26T08:43:35+07:00",
-    "lat": -6.122,
-    "lng": 106.789,
-    "summaryKo": [
-      "업종/용도: 카페 · 음식점",
-      "3층",
-      "즉시 운영 가능",
-      "요지 입지(매도인 주장)",
-      "유동인구·배후세대가 많은 곳(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
-    "foreignSteps": [
-      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
-      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
-      "인수가 Rp 5.0십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것",
-      "부동산이 포함된 경우 SHM 은 PT PMA 명의로 이전 불가 - HGB 전환 또는 부동산 임차 구조로 분리 필요"
-    ],
-    "operability": "확인필요",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨"
-    ],
-    "operabilityTodos": [
-      "매출·순익 미공개 - 최근 12개월 장부와 세금계산서 요구",
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": true
   }
 ];
