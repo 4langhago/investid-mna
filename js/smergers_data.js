@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-09T10:18:00+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-09T10:18:00+00:00";
+// 갱신 시각: 2026-12-10T13:38:26+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-10T13:38:26+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-6yzhx",
@@ -662,80 +662,6 @@ const SMERGERS_LISTINGS = [
     "_tierNote5": "인수가 ≈₩0.74억 · PMA 투자계획 Rp 100억(≈₩8.6억) 미달 - 단독 인수로는 합법 구조 불성립. 동일 KBLI PT PMA 보유자의 자산 인수 또는 복수 매물 묶음(롤업)만 가능",
     "_dealStructure": "소수지분",
     "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
-  },
-  {
-    "id": "smg-t5jjd",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "Custom Application Development Company for Sale in South Jakarta, Indonesia",
-    "category": "IT·소프트웨어",
-    "location": "South Jakarta",
-    "locationKo": "자카르타 남부",
-    "address": "South Jakarta, Special Capital Region of Jakarta, Indonesia",
-    "monthlyRevenue": "IDR 43 jt/월",
-    "monthlyRevenueNum": 43466666,
-    "profit": null,
-    "price": "IDR 864 jt",
-    "priceNum": 864000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "IIBS solutions provider and FTTH infrastructure business for sale, ready for new growth opportunities. Established IT company specialising in software development, IIBS (Integrated Insurance Broker System), and FTTH/FWA telecommunications infrastructure.\r\n- Offers IIBS software solutions, custom software development, and fibre-to-the-home (FTTH) and fixed wireless access (FWA) infrastructure services.\r\n- Caters to insurance brokerage companies, telecommunications providers, and businesses seeking customised technology solutions.\r\n- Has established business relationships with industry partners and serves over 10 customers.\r\n- Generates revenue through software licensing, system implementation, project-based software development, and telecommunications infrastructure deployment.\r\n- Led by an experienced technology entrepreneur with expertise in IT and telecommunications.\r\n- Is open to strategic investment through a company takeover (Company TO), offering investors an opportunity to participate in its software and telecommunications business.\r\n- Holds an NIB licence.\r\n- Offers scope for expansion through strategic partnerships, technology projects, and telecommunications infrastructure development. 매각 사유: The owner is seeking a strategic exit to pursue new business opportunities and allow the company to grow under new ownership with stronger capital and resources.",
-    "facilities": [
-      "SMERGERS 자산양수",
-      "연매출 IDR 0.52B",
-      "EBITDA 마진 30 - 40 %",
-      "플랫폼 인증: Google·Phone",
-      "매도인 활동 Active"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "📊",
-    "badge": "M&A 플랫폼",
-    "source": "smergers.com",
-    "sourceUrl": "https://www.smergers.com/business/custom-application-development-company-for-sale-in-south-jakarta-indonesia/t5jjd/",
-    "postedAt": null,
-    "listingActivity": "Active",
-    "platformRating": 7.4,
-    "platformRatingCount": 2,
-    "platformVerified": [
-      "Google",
-      "Phone"
-    ],
-    "dealStructure": "자산양수",
-    "dealLabel": "Business for Sale",
-    "stakePercent": null,
-    "ebitdaMargin": "30 - 40 %",
-    "annualRevenueNum": 521600000,
-    "sellReason": "The owner is seeking a strategic exit to pursue new business opportunities and allow the company to grow under new ownership with stronger capital and resources.",
-    "regionPriority": 1,
-    "lat": null,
-    "lng": null,
-    "summaryKo": [
-      "업종/용도: IT·소프트웨어",
-      "사업자 등록번호(NIB/SIUP/NPWP) 언급 있음"
-    ],
-    "foreignStatus": "불가",
-    "foreignReason": "자산 양도 Rp 864백만(≈₩0.74억) - 신규 PT PMA 납입자본(Rp 25억)·투자계획(Rp 100억)에 견줘 규모가 너무 작아 적법한 인수 구조가 성립하지 않음(현지인 명의 대여는 무효)",
-    "foreignSteps": [
-      "이미 같은 업종(KBLI)의 PT PMA 를 보유한 경우에만 그 법인 명의로 검토 가능"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매출·수익 수치가 제시됨",
-      "사업자 등록·인허가 관련 언급이 있음",
-      "매출·EBITDA 가 공개됨",
-      "연매출·EBITDA 마진이 수치로 제시됨"
-    ],
-    "operabilityTodos": [
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": false,
-    "_tierIndex": 1,
-    "_tierLabel": "1단계 ₩1억 이하",
-    "_tierNote5": "인수가 ≈₩0.74억 · PMA 투자계획 Rp 100억(≈₩8.6억) 미달 - 단독 인수로는 합법 구조 불성립. 동일 KBLI PT PMA 보유자의 자산 인수 또는 복수 매물 묶음(롤업)만 가능",
-    "_dealStructure": "자산양수",
-    "_dealStructureNote": "인허가 비승계 - 인도네시아는 NIB·업종허가의 법인 간 이전 제도가 없어, 자산 양수 시 신설 PT PMA 가 전부 새로 발급받아야 한다(그 사이 영업 공백 발생). 매도인에게 '주식 양수 구조가 가능한지' 먼저 확인할 것"
   },
   {
     "id": "smg-5z7ta",
@@ -1801,6 +1727,81 @@ const SMERGERS_LISTINGS = [
     "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
   },
   {
+    "id": "smg-t53yn",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Newly Established Waste Management Company Equity Stake For Sale in Jakarta, Indonesia",
+    "category": "피트니스",
+    "location": "Jakarta",
+    "locationKo": "자카르타",
+    "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
+    "monthlyRevenue": "IDR 87 jt/월",
+    "monthlyRevenueNum": 86666666,
+    "profit": null,
+    "price": "IDR 3.20 M",
+    "priceNum": 3200000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Integrated industrial waste management company for hazardous/non-hazardous waste, seeks investment to expand capacity and clientele. Located in Jakarta, Indonesia, our company specializes in integrated waste management for hazardous (B3) and non-hazardous (non-B3) industrial waste.\r\n- We commenced operations as a hazardous waste transportation service last year and expanded into full-scale waste management, treatment and recycling this year.\r\n- We have an annual processing capacity of 150,000 tonnes, comprising 100,000 tonnes of Alternative Raw Materials (ARM) and 50,000 tonnes of Alternative Fuels (AF).\r\n- We currently serve 18 clients and aim to onboard 255 active industrial clients from the KBN industrial estate once we secure the required investment.\r\n- Last year, we generated revenue of IDR 1.4 billion (approximately USD 76,000). Revenue has declined slightly this year as we shifted our focus towards establishing our waste treatment and recycling operations.\r\n- With the proposed investment and business expansion, we expect to achieve annual revenue of approximately USD 1.2 million next year.\r\n- We follow a dual-revenue model, generating income through recurring waste management services and the sale of recovered and processed materials.\r\n- Our revenue streams include on-site waste handling and transportation charges, and the sale of alternative raw materials, alternative fuels, recovered metals and catalysts to industrial customers.\r\n- The company holds a Business Identification Number (NIB) and the necessary hazardous waste transportation permits. It is currently awaiting the final Operational Feasibility Certificate (SLO) approval for its waste treatment facility. 매각 사유: Seeking investment to expand operations, strengthen working capital, increase processing capacity, and broaden clientele by onboarding more industrial customers.",
+    "facilities": [
+      "SMERGERS 소수지분",
+      "연매출 IDR 1.04B",
+      "플랫폼 인증: LinkedIn·Phone",
+      "매도인 활동 Active"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "📊",
+    "badge": "M&A 플랫폼",
+    "source": "smergers.com",
+    "sourceUrl": "https://www.smergers.com/business/newly-established-waste-management-company-equity-stake-for-sale-in-jakarta-indonesia/t53yn/",
+    "postedAt": null,
+    "listingActivity": "Active",
+    "platformRating": 7.4,
+    "platformRatingCount": 1,
+    "platformVerified": [
+      "LinkedIn",
+      "Phone"
+    ],
+    "dealStructure": "소수지분",
+    "dealLabel": "Partial Stake Sale",
+    "stakePercent": 23.0,
+    "ebitdaMargin": "Nil",
+    "annualRevenueNum": 1040000000,
+    "sellReason": "Seeking investment to expand operations, strengthen working capital, increase processing capacity, and broaden clientele by onboarding more industrial customers.",
+    "regionPriority": 1,
+    "lat": null,
+    "lng": null,
+    "summaryKo": [
+      "업종/용도: 피트니스",
+      "사업자 등록번호(NIB/SIUP/NPWP) 언급 있음"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "인수가 Rp 3.2십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매출·수익 수치가 제시됨",
+      "사업자 등록·인허가 관련 언급이 있음",
+      "매출·EBITDA 가 공개됨",
+      "연매출·EBITDA 마진이 수치로 제시됨"
+    ],
+    "operabilityTodos": [
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true,
+    "_tierIndex": 2,
+    "_tierLabel": "2단계 ₩1~3억",
+    "_tierNote5": "인수가 ≈₩2.76억 · PMA 투자계획 미달 + 납입자본 Rp 25억(≈₩2.2억)이 인수가를 넘거나 비슷함 - 총 소요 현금이 인수가보다 커진다",
+    "_dealStructure": "소수지분",
+    "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
+  },
+  {
     "id": "smg-t56x5",
     "type": "bisnis",
     "subtype": "akuisisi",
@@ -2401,82 +2402,6 @@ const SMERGERS_LISTINGS = [
     "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
   },
   {
-    "id": "smg-ov6i5",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "Enterprise Software Company for Sale in West Jakarta, Indonesia",
-    "category": "IT·소프트웨어",
-    "location": "West Jakarta",
-    "locationKo": "자카르타 서부",
-    "address": "West Jakarta, Special Capital Region of Jakarta, Indonesia",
-    "monthlyRevenue": "IDR 104 jt/월",
-    "monthlyRevenueNum": 104000000,
-    "profit": null,
-    "price": "IDR 4.32 M",
-    "priceNum": 4320000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "Enterprise software business for sale with 28 years of market expertise and stable revenue streams. The business has been operating since 28 years with deep domain expertise in enterprise software development.\r\n- It has an experienced leadership team and a stable software engineering workforce.\r\n- The business follows a diversified revenue model comprising software licensing fees, implementation and customisation services, and recurring annual maintenance and support contracts.\r\n- It serves long-standing enterprise clients through ongoing software solutions and technical support.\r\n- Monthly sales have declined slightly due to a minor slowdown in business activity and seasonal fluctuations.\r\n- Its integrated HRIS and payroll platforms help businesses streamline workforce management and administrative operations.\r\n- The business currently employs 7 people.\r\n- It holds a business registration certificate. 매각 사유: The founding owner is planning for retirement and is seeking a strategic transition for the business. The business has a strong market position supported by long-standing enterprise clients, stable recurring revenue streams, and specialised software products with proven market demand. The owners are looking for a capable buyer or technology partner who can take over operations and leverage the existing foundation to drive further growth and expansion.",
-    "facilities": [
-      "SMERGERS 자산양수",
-      "연매출 IDR 1.25B",
-      "EBITDA 마진 18 %",
-      "플랫폼 인증: Google·Phone",
-      "매도인 활동 Active"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "📊",
-    "badge": "M&A 플랫폼",
-    "source": "smergers.com",
-    "sourceUrl": "https://www.smergers.com/business/enterprise-software-company-for-sale-in-west-jakarta-indonesia/ov6i5/",
-    "postedAt": null,
-    "listingActivity": "Active",
-    "platformRating": 7.8,
-    "platformRatingCount": 3,
-    "platformVerified": [
-      "Google",
-      "Phone"
-    ],
-    "dealStructure": "자산양수",
-    "dealLabel": "Business for Sale",
-    "stakePercent": null,
-    "ebitdaMargin": "18 %",
-    "annualRevenueNum": 1248000000,
-    "sellReason": "The founding owner is planning for retirement and is seeking a strategic transition for the business. The business has a strong market position supported by long-standing enterprise clients, stable recurring revenue streams, and specialised software products with proven market demand. The owners are looking for a capable buyer or technology partner who can take over operations and leverage the existing foundation to drive further growth and expansion.",
-    "regionPriority": 1,
-    "lat": null,
-    "lng": null,
-    "summaryKo": [
-      "업종/용도: IT·소프트웨어"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
-    "foreignSteps": [
-      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
-      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
-      "인수가 Rp 4.3십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매출·수익 수치가 제시됨",
-      "매출·EBITDA 가 공개됨",
-      "영업 기간(업력)이 제시됨",
-      "고정 고객·거래처 기반이 언급됨",
-      "연매출·EBITDA 마진이 수치로 제시됨"
-    ],
-    "operabilityTodos": [
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": true,
-    "_tierIndex": 3,
-    "_tierLabel": "3단계 ₩3~5억",
-    "_tierNote5": "인수가 ≈₩3.72억 · PMA 투자계획 미달 - 복수 매물 묶음 또는 기존 PMA 활용 전제",
-    "_dealStructure": "자산양수",
-    "_dealStructureNote": "인허가 비승계 - 인도네시아는 NIB·업종허가의 법인 간 이전 제도가 없어, 자산 양수 시 신설 PT PMA 가 전부 새로 발급받아야 한다(그 사이 영업 공백 발생). 매도인에게 '주식 양수 구조가 가능한지' 먼저 확인할 것"
-  },
-  {
     "id": "smg-h1adf",
     "type": "bisnis",
     "subtype": "akuisisi",
@@ -3037,7 +2962,7 @@ const SMERGERS_LISTINGS = [
     "postedAt": null,
     "listingActivity": "Active",
     "platformRating": 6.2,
-    "platformRatingCount": 2,
+    "platformRatingCount": 1,
     "platformVerified": [
       "Email",
       "Google",
@@ -3144,6 +3069,83 @@ const SMERGERS_LISTINGS = [
       "매출·수익 수치가 제시됨",
       "매출·EBITDA 가 공개됨",
       "인계 대상 직원이 있음",
+      "연매출·EBITDA 마진이 수치로 제시됨"
+    ],
+    "operabilityTodos": [
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true,
+    "_tierIndex": 5,
+    "_tierLabel": "5단계 ₩7~10억",
+    "_tierNote5": "인수가 ≈₩7.45억 · PMA 투자계획 Rp 100억을 단독으로 충족할 수 있는 구간",
+    "_dealStructure": "소수지분",
+    "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
+  },
+  {
+    "id": "smg-3ri3n",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Personal Care Products Company Equity Stake For Sale in South Jakarta, Indonesia",
+    "category": "광고·마케팅",
+    "location": "South Jakarta",
+    "locationKo": "자카르타 남부",
+    "address": "South Jakarta, Special Capital Region of Jakarta, Indonesia",
+    "monthlyRevenue": "IDR 173 jt/월",
+    "monthlyRevenueNum": 173333333,
+    "profit": null,
+    "price": "IDR 8.64 M",
+    "priceNum": 8640000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Indonesian skincare brand offering proprietary formulations, with multichannel distribution and strong growth potential, seeks investment. Indonesian skincare and body care company aiming to scale operations and capture a larger share of the growing skincare market in Indonesia.\r\n- Last year, the business generated sales of IDR 2 billion, reflecting market demand and growth potential.\r\n- We own our brand identity and product formulations, while manufacturing is outsourced to contract manufacturers.\r\n- Our products are distributed through partners in West Sumatra, supplying modern retail markets and establishing an offline presence.\r\n- We also sell through social media platforms, particularly TikTok, to reach a wider customer base.\r\n- We currently sell approximately 100 units per day, with the potential to scale up to 10,000 units daily with adequate funding.\r\n- We plan to leverage influencer partnerships to expand brand visibility, reach more customers, and drive sales growth.\r\n- The business holds a valid NIB (Business Identification Number) registration. 매각 사유: Seeking investment to expand distribution, strengthen marketing, and increase sales through influencer partnerships and digital channels.The valuation expectations are based on the potential to increase daily sales from 100 to 10,000 units, representing a 100-fold growth opportunity.",
+    "facilities": [
+      "SMERGERS 소수지분",
+      "연매출 IDR 2.08B",
+      "EBITDA 마진 10 - 20 %",
+      "플랫폼 인증: Email·Google·Phone",
+      "매도인 활동 Active"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "📊",
+    "badge": "M&A 플랫폼",
+    "source": "smergers.com",
+    "sourceUrl": "https://www.smergers.com/business/personal-care-products-company-equity-stake-for-sale-in-south-jakarta-indonesia/3ri3n/",
+    "postedAt": null,
+    "listingActivity": "Active",
+    "platformRating": 7.1,
+    "platformRatingCount": 1,
+    "platformVerified": [
+      "Email",
+      "Google",
+      "Phone"
+    ],
+    "dealStructure": "소수지분",
+    "dealLabel": "Partial Stake Sale",
+    "stakePercent": 50.0,
+    "ebitdaMargin": "10 - 20 %",
+    "annualRevenueNum": 2080000000,
+    "sellReason": "Seeking investment to expand distribution, strengthen marketing, and increase sales through influencer partnerships and digital channels.The valuation expectations are based on the potential to increase daily sales from 100 to 10,000 units, representing a 100-fold growth opportunity.",
+    "regionPriority": 1,
+    "lat": null,
+    "lng": null,
+    "summaryKo": [
+      "업종/용도: 광고·마케팅",
+      "사업자 등록번호(NIB/SIUP/NPWP) 언급 있음"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "인수가 Rp 8.6십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매출·수익 수치가 제시됨",
+      "사업자 등록·인허가 관련 언급이 있음",
+      "매출·EBITDA 가 공개됨",
       "연매출·EBITDA 마진이 수치로 제시됨"
     ],
     "operabilityTodos": [
