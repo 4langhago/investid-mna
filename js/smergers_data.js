@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-10T13:38:26+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-10T13:38:26+00:00";
+// 갱신 시각: 2026-12-11T14:08:41+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-11T14:08:41+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-6yzhx",
@@ -14,8 +14,8 @@ const SMERGERS_LISTINGS = [
     "monthlyRevenue": "IDR 43 jt/월",
     "monthlyRevenueNum": 43466666,
     "profit": null,
-    "price": "IDR 130 jt",
-    "priceNum": 129600000,
+    "price": "IDR 131 jt",
+    "priceNum": 131200000,
     "established": null,
     "area": null,
     "floors": null,
@@ -54,7 +54,7 @@ const SMERGERS_LISTINGS = [
       "업종/용도: 숙박업"
     ],
     "foreignStatus": "불가",
-    "foreignReason": "자산 양도 Rp 130백만(≈₩0.11억) - 신규 PT PMA 납입자본(Rp 25억)·투자계획(Rp 100억)에 견줘 규모가 너무 작아 적법한 인수 구조가 성립하지 않음(현지인 명의 대여는 무효)",
+    "foreignReason": "자산 양도 Rp 131백만(≈₩0.11억) - 신규 PT PMA 납입자본(Rp 25억)·투자계획(Rp 100억)에 견줘 규모가 너무 작아 적법한 인수 구조가 성립하지 않음(현지인 명의 대여는 무효)",
     "foreignSteps": [
       "이미 같은 업종(KBLI)의 PT PMA 를 보유한 경우에만 그 법인 명의로 검토 가능"
     ],
@@ -234,8 +234,8 @@ const SMERGERS_LISTINGS = [
     "monthlyRevenue": "IDR 16 jt/월",
     "monthlyRevenueNum": 15600000,
     "profit": null,
-    "price": "IDR 347 jt",
-    "priceNum": 347200000,
+    "price": "IDR 352 jt",
+    "priceNum": 352000000,
     "established": null,
     "area": null,
     "floors": null,
@@ -276,7 +276,7 @@ const SMERGERS_LISTINGS = [
       "사업자 등록번호(NIB/SIUP/NPWP) 언급 있음"
     ],
     "foreignStatus": "불가",
-    "foreignReason": "자산 양도 Rp 347백만(≈₩0.30억) - 신규 PT PMA 납입자본(Rp 25억)·투자계획(Rp 100억)에 견줘 규모가 너무 작아 적법한 인수 구조가 성립하지 않음(현지인 명의 대여는 무효)",
+    "foreignReason": "자산 양도 Rp 352백만(≈₩0.30억) - 신규 PT PMA 납입자본(Rp 25억)·투자계획(Rp 100억)에 견줘 규모가 너무 작아 적법한 인수 구조가 성립하지 않음(현지인 명의 대여는 무효)",
     "foreignSteps": [
       "이미 같은 업종(KBLI)의 PT PMA 를 보유한 경우에만 그 법인 명의로 검토 가능"
     ],
@@ -675,8 +675,8 @@ const SMERGERS_LISTINGS = [
     "monthlyRevenue": "IDR 787 jt/월",
     "monthlyRevenueNum": 786666666,
     "profit": null,
-    "price": "IDR 1.30 M",
-    "priceNum": 1296000000,
+    "price": "IDR 1.31 M",
+    "priceNum": 1312000000,
     "established": null,
     "area": null,
     "floors": null,
@@ -736,7 +736,7 @@ const SMERGERS_LISTINGS = [
     "koreanEligible": true,
     "_tierIndex": 2,
     "_tierLabel": "2단계 ₩1~3억",
-    "_tierNote5": "인수가 ≈₩1.12억 · PMA 투자계획 미달 + 납입자본 Rp 25억(≈₩2.2억)이 인수가를 넘거나 비슷함 - 총 소요 현금이 인수가보다 커진다",
+    "_tierNote5": "인수가 ≈₩1.13억 · PMA 투자계획 미달 + 납입자본 Rp 25억(≈₩2.2억)이 인수가를 넘거나 비슷함 - 총 소요 현금이 인수가보다 커진다",
     "_dealStructure": "소수지분",
     "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
   },
@@ -752,8 +752,8 @@ const SMERGERS_LISTINGS = [
     "monthlyRevenue": "IDR 347 jt/월",
     "monthlyRevenueNum": 346666666,
     "profit": null,
-    "price": "IDR 1.30 M",
-    "priceNum": 1296000000,
+    "price": "IDR 1.31 M",
+    "priceNum": 1312000000,
     "established": null,
     "area": null,
     "floors": null,
@@ -815,7 +815,7 @@ const SMERGERS_LISTINGS = [
     "koreanEligible": true,
     "_tierIndex": 2,
     "_tierLabel": "2단계 ₩1~3억",
-    "_tierNote5": "인수가 ≈₩1.12억 · PMA 투자계획 미달 + 납입자본 Rp 25억(≈₩2.2억)이 인수가를 넘거나 비슷함 - 총 소요 현금이 인수가보다 커진다",
+    "_tierNote5": "인수가 ≈₩1.13억 · PMA 투자계획 미달 + 납입자본 Rp 25억(≈₩2.2억)이 인수가를 넘거나 비슷함 - 총 소요 현금이 인수가보다 커진다",
     "_dealStructure": "소수지분",
     "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
   },
@@ -831,8 +831,8 @@ const SMERGERS_LISTINGS = [
     "monthlyRevenue": "IDR 261 jt/월",
     "monthlyRevenueNum": 261333333,
     "profit": null,
-    "price": "IDR 1.30 M",
-    "priceNum": 1296000000,
+    "price": "IDR 1.31 M",
+    "priceNum": 1312000000,
     "established": null,
     "area": null,
     "floors": null,
@@ -889,7 +889,7 @@ const SMERGERS_LISTINGS = [
     "koreanEligible": true,
     "_tierIndex": 2,
     "_tierLabel": "2단계 ₩1~3억",
-    "_tierNote5": "인수가 ≈₩1.12억 · PMA 투자계획 미달 + 납입자본 Rp 25억(≈₩2.2억)이 인수가를 넘거나 비슷함 - 총 소요 현금이 인수가보다 커진다",
+    "_tierNote5": "인수가 ≈₩1.13억 · PMA 투자계획 미달 + 납입자본 Rp 25억(≈₩2.2억)이 인수가를 넘거나 비슷함 - 총 소요 현금이 인수가보다 커진다",
     "_dealStructure": "소수지분",
     "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
   },
@@ -905,8 +905,8 @@ const SMERGERS_LISTINGS = [
     "monthlyRevenue": "IDR 72 jt/월",
     "monthlyRevenueNum": 72000000,
     "profit": null,
-    "price": "IDR 1.30 M",
-    "priceNum": 1296000000,
+    "price": "IDR 1.31 M",
+    "priceNum": 1312000000,
     "established": null,
     "area": null,
     "floors": null,
@@ -964,7 +964,7 @@ const SMERGERS_LISTINGS = [
     "koreanEligible": true,
     "_tierIndex": 2,
     "_tierLabel": "2단계 ₩1~3억",
-    "_tierNote5": "인수가 ≈₩1.12억 · PMA 투자계획 미달 + 납입자본 Rp 25억(≈₩2.2억)이 인수가를 넘거나 비슷함 - 총 소요 현금이 인수가보다 커진다",
+    "_tierNote5": "인수가 ≈₩1.13억 · PMA 투자계획 미달 + 납입자본 Rp 25억(≈₩2.2억)이 인수가를 넘거나 비슷함 - 총 소요 현금이 인수가보다 커진다",
     "_dealStructure": "지분양수",
     "_dealStructureNote": "법인 주식을 인수하면 NIB·업종허가·거래처 계약이 함께 넘어온다. 대신 과거 세무·노무 우발부채도 함께 인수하므로 3개년 재무·세무 실사가 필수"
   },
@@ -1759,7 +1759,7 @@ const SMERGERS_LISTINGS = [
     "postedAt": null,
     "listingActivity": "Active",
     "platformRating": 7.4,
-    "platformRatingCount": 1,
+    "platformRatingCount": 2,
     "platformVerified": [
       "LinkedIn",
       "Phone"
@@ -1834,7 +1834,7 @@ const SMERGERS_LISTINGS = [
     "sourceUrl": "https://www.smergers.com/business/hr-consulting-business-equity-stake-for-sale-in-jakarta-indonesia/t56x5/",
     "postedAt": null,
     "listingActivity": "Active",
-    "platformRating": 6.9,
+    "platformRating": 6.8,
     "platformRatingCount": 3,
     "platformVerified": [
       "Google",
@@ -1965,8 +1965,8 @@ const SMERGERS_LISTINGS = [
     "monthlyRevenue": "IDR 347 jt/월",
     "monthlyRevenueNum": 346666666,
     "profit": null,
-    "price": "IDR 3.47 M",
-    "priceNum": 3472000000,
+    "price": "IDR 3.49 M",
+    "priceNum": 3488000000,
     "established": null,
     "area": null,
     "floors": null,
@@ -2025,9 +2025,9 @@ const SMERGERS_LISTINGS = [
       "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
     ],
     "koreanEligible": true,
-    "_tierIndex": 2,
-    "_tierLabel": "2단계 ₩1~3억",
-    "_tierNote5": "인수가 ≈₩2.99억 · PMA 투자계획 미달 + 납입자본 Rp 25억(≈₩2.2억)이 인수가를 넘거나 비슷함 - 총 소요 현금이 인수가보다 커진다",
+    "_tierIndex": 3,
+    "_tierLabel": "3단계 ₩3~5억",
+    "_tierNote5": "인수가 ≈₩3.01억 · PMA 투자계획 미달 - 복수 매물 묶음 또는 기존 PMA 활용 전제",
     "_dealStructure": "소수지분",
     "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
   },
@@ -2724,7 +2724,8 @@ const SMERGERS_LISTINGS = [
       "SMERGERS 자산양수",
       "연매출 IDR 10.40B",
       "EBITDA 마진 10 - 20 %",
-      "플랫폼 인증: Google·Phone"
+      "플랫폼 인증: Google·Phone",
+      "매도인 활동 Moderately Active"
     ],
     "whatsapp": null,
     "c2c": false,
@@ -2733,8 +2734,8 @@ const SMERGERS_LISTINGS = [
     "source": "smergers.com",
     "sourceUrl": "https://www.smergers.com/business/warehousing-company-for-sale-in-jakarta-indonesia/5rpov/",
     "postedAt": null,
-    "listingActivity": "미표기",
-    "platformRating": 6.5,
+    "listingActivity": "Moderately Active",
+    "platformRating": 6.2,
     "platformRatingCount": 1,
     "platformVerified": [
       "Google",
@@ -3315,8 +3316,8 @@ const SMERGERS_LISTINGS = [
     "location": "Jakarta",
     "locationKo": "자카르타",
     "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
-    "monthlyRevenue": "IDR 2760 jt/월",
-    "monthlyRevenueNum": 2759999999,
+    "monthlyRevenue": "IDR 2773 jt/월",
+    "monthlyRevenueNum": 2773333333,
     "profit": null,
     "price": "IDR 10.40 M",
     "priceNum": 10400000000,
@@ -3326,7 +3327,7 @@ const SMERGERS_LISTINGS = [
     "description": "Indonesian startup with clinic, laboratory & pharmacy under one roof in Jakarta seeking partnership investment. Indonesian business with a clinic, laboratory and pharmacy based in Jakarta that offers a diagnostic and wellness center providing segmented products for outpatients in clinical care, pharmacies, homecare, and medical check-ups for corporations and walk-in customers.\r\nJourneying through the pandemic we are involved in efforts to assist the government and the ranks of the Covid-19 Handling Task Force in accelerating the process of screening, testing, and tracing of COVID-19 started 3 years ago to date.\r\nWe hire or consult additional doctors and staff based on bookings and demand.\r\nOur diagnostic & wellness center focuses on several customer segments based on yearly revenue contribution.\r\n1. Walks in customers 18%\r\n2. Doctor referrals 27%\r\n3. External referrals 12%\r\n4. Corporate clients 43%\r\nThe definition, walk-in customers:\r\nPrior to visiting the company’s clinical laboratory, the walk-in customer segment must consult with a doctor in the customer service unit to obtain an examination form.\r\nThe definition, doctor referral:\r\nCustomers who request healthcare services from the company through examination forms of reference from doctors at clinics or hospitals.\r\nThe definition, third party reference:\r\nConsists of laboratories, hospitals, and other clinics that refer it’s clinical laboratory testing to the company. They refer their testing to the company for some specific testing.\r\nThe Definition, Corporate clients:\r\nFull-service medical diagnostic company identifying disease states in patients through bloodwork and other laboratory processes. 매각 사유: To add more services, add more rooms and hire staff.",
     "facilities": [
       "SMERGERS 소수지분",
-      "연매출 IDR 33.12B",
+      "연매출 IDR 33.28B",
       "EBITDA 마진 10 %",
       "플랫폼 인증: Google·Phone",
       "매도인 활동 Active"
@@ -3349,7 +3350,7 @@ const SMERGERS_LISTINGS = [
     "dealLabel": "Partial Stake Sale",
     "stakePercent": 50.0,
     "ebitdaMargin": "10 %",
-    "annualRevenueNum": 33119999999,
+    "annualRevenueNum": 33280000000,
     "sellReason": "To add more services, add more rooms and hire staff.",
     "regionPriority": 1,
     "lat": null,
@@ -3468,8 +3469,8 @@ const SMERGERS_LISTINGS = [
     "monthlyRevenue": "IDR 435 jt/월",
     "monthlyRevenueNum": 434666666,
     "profit": null,
-    "price": "IDR 12.96 M",
-    "priceNum": 12960000000,
+    "price": "IDR 13.12 M",
+    "priceNum": 13120000000,
     "established": null,
     "area": null,
     "floors": null,
@@ -3528,7 +3529,7 @@ const SMERGERS_LISTINGS = [
     "koreanEligible": true,
     "_tierIndex": 9,
     "_tierLabel": "구간 밖",
-    "_tierNote5": "인수가 ≈₩11.2억 - ₩10억 초과",
+    "_tierNote5": "인수가 ≈₩11.3억 - ₩10억 초과",
     "_dealStructure": "자산양수",
     "_dealStructureNote": "인허가 비승계 - 인도네시아는 NIB·업종허가의 법인 간 이전 제도가 없어, 자산 양수 시 신설 PT PMA 가 전부 새로 발급받아야 한다(그 사이 영업 공백 발생). 매도인에게 '주식 양수 구조가 가능한지' 먼저 확인할 것"
   },
@@ -3544,8 +3545,8 @@ const SMERGERS_LISTINGS = [
     "monthlyRevenue": "IDR 10400 jt/월",
     "monthlyRevenueNum": 10400000000,
     "profit": null,
-    "price": "IDR 12.96 M",
-    "priceNum": 12960000000,
+    "price": "IDR 13.12 M",
+    "priceNum": 13120000000,
     "established": null,
     "area": null,
     "floors": null,
@@ -3604,7 +3605,7 @@ const SMERGERS_LISTINGS = [
     "koreanEligible": true,
     "_tierIndex": 9,
     "_tierLabel": "구간 밖",
-    "_tierNote5": "인수가 ≈₩11.2억 - ₩10억 초과",
+    "_tierNote5": "인수가 ≈₩11.3억 - ₩10억 초과",
     "_dealStructure": "소수지분",
     "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
   },
@@ -3620,8 +3621,8 @@ const SMERGERS_LISTINGS = [
     "monthlyRevenue": "IDR 867 jt/월",
     "monthlyRevenueNum": 866666666,
     "profit": null,
-    "price": "IDR 12.96 M",
-    "priceNum": 12960000000,
+    "price": "IDR 13.12 M",
+    "priceNum": 13120000000,
     "established": null,
     "area": null,
     "floors": null,
@@ -3676,7 +3677,7 @@ const SMERGERS_LISTINGS = [
     "koreanEligible": true,
     "_tierIndex": 9,
     "_tierLabel": "구간 밖",
-    "_tierNote5": "인수가 ≈₩11.2억 - ₩10억 초과",
+    "_tierNote5": "인수가 ≈₩11.3억 - ₩10억 초과",
     "_dealStructure": "소수지분",
     "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
   },
@@ -3763,8 +3764,8 @@ const SMERGERS_LISTINGS = [
     "location": "Jakarta",
     "locationKo": "자카르타",
     "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
-    "monthlyRevenue": "IDR 191 jt/월",
-    "monthlyRevenueNum": 190666666,
+    "monthlyRevenue": "IDR 192 jt/월",
+    "monthlyRevenueNum": 192000000,
     "profit": null,
     "price": "IDR 26.08 M",
     "priceNum": 26080000000,
@@ -3774,7 +3775,7 @@ const SMERGERS_LISTINGS = [
     "description": "Indonesia-based online marketplace for mobile accessories with a collective shipping system seeks investment. Have GMV +10% every month without any marketing like an advertisement.\r\n- We are integrated with all logistics, and suppliers and recently introduced collective shipping which is the first in Indonesia.\r\n- We receive around 200 orders monthly.\r\n- Have catered to over 1,000 customers to date.\r\n- Currently have 20-30 suppliers who sell their products on our platform. 매각 사유: Need funds to expand the business and for product development.- The valuation is based on future projected sales.",
     "facilities": [
       "SMERGERS 소수지분",
-      "연매출 IDR 2.29B",
+      "연매출 IDR 2.30B",
       "EBITDA 마진 0 - 10 %",
       "플랫폼 인증: Google·Phone",
       "매도인 활동 Moderately Active"
@@ -3797,7 +3798,7 @@ const SMERGERS_LISTINGS = [
     "dealLabel": "Partial Stake Sale",
     "stakePercent": 50.0,
     "ebitdaMargin": "0 - 10 %",
-    "annualRevenueNum": 2288000000,
+    "annualRevenueNum": 2304000000,
     "sellReason": "Need funds to expand the business and for product development.- The valuation is based on future projected sales.",
     "regionPriority": 1,
     "lat": null,
