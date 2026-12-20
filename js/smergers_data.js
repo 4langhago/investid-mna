@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-19T04:25:11+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-19T04:25:11+00:00";
+// 갱신 시각: 2026-12-20T04:05:55+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-20T04:05:55+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-uhuh3",
@@ -4162,7 +4162,7 @@ const SMERGERS_LISTINGS = [
     "sourceUrl": "https://www.smergers.com/business/cosmetics-company-for-sale-in-jakarta-indonesia/ivn5r/",
     "postedAt": null,
     "listingActivity": "Active",
-    "platformRating": 7.4,
+    "platformRating": 7.3,
     "platformRatingCount": 3,
     "platformVerified": [
       "Google",
