@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_99co.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-20T08:08:40+07:00
-const LIVE_LISTINGS_UPDATED_AT = "2026-12-20T08:08:40+07:00";
+// 갱신 시각: 2026-12-21T20:28:24+07:00
+const LIVE_LISTINGS_UPDATED_AT = "2026-12-21T20:28:24+07:00";
 const LIVE_LISTINGS = [
   {
     "id": "live-1013711745",
@@ -3043,22 +3043,22 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
-    "id": "live-1013747737",
+    "id": "live-1014710628",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Dijual 2 Ruko Malibu 3 Lantai di City Resort Cengkareng - Jakarta Barat",
+    "title": "Dijual /Wts di Cengkareng Ruko Sedayu Square",
     "category": "루코",
     "location": "Jakarta Barat",
     "locationKo": "자카르타 서부",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
-    "price": "Rp 3,5 Miliar",
-    "priceNum": 3500000000,
+    "price": "Rp 3,6 Miliar",
+    "priceNum": 3600000000,
     "established": null,
-    "area": 180.0,
+    "area": 200.0,
     "floors": 3,
-    "description": "DIJUAL CEPAT! Dijual 2 Ruko Malibu 3 Lantai di City Resort Cengkareng - Jakarta Barat Lokasi: - Kecamatan: Cengkareng - Kota: Jakarta Barat Spesifikasi: - LT 67m2 - LB 180m2 Lokasi prime area. 1 menit ke Halte Pabrik Glass, 1 menit ke Halte Dispenda Samsat Barat Arah Grogol, 1 menit ke Halte Pulo...",
+    "description": "Ruko komersial dijual di kawasan Cengkareng, Jakarta Barat. Spesifikasi: Luas tanah 67m2 dan bangunan 200m2. Area strategis! 1 menit ke Halte Pabrik Glass, 1 menit ke Halte Dispenda Samsat Barat Arah Grogol, 1 menit ke Halte Pulo Nangka Harga Rp 3,6 Miliar ----------------------------------------...",
     "facilities": [
       "토지 67m²",
       "3층",
@@ -3069,14 +3069,13 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-cengkareng-cp-1013747737",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-cengkareng-cp-1014710628",
     "lat": -6.15224905,
     "lng": 106.7362572,
     "summaryKo": [
       "업종/용도: 공장·제조 · 상가·점포",
       "토지 면적 67m²",
-      "건물 면적 180m²",
-      "3층"
+      "요지 입지(매도인 주장)"
     ],
     "foreignStatus": "조건부",
     "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
@@ -3098,82 +3097,24 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
-    "id": "live-1015085811",
+    "id": "live-1012020040",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Dijual/Disewa Ruko 4 LT SHM Timur Tanjung Duren",
+    "title": "Jual/ Wts Ruko Jakarta Barat",
     "category": "루코",
     "location": "Jakarta Barat",
     "locationKo": "자카르타 서부",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
-    "price": "Rp 5,95 Miliar",
-    "priceNum": 5950000000,
+    "price": "Rp 5,75 Miliar",
+    "priceNum": 5750000000,
     "established": null,
-    "area": 221.0,
-    "floors": 4,
-    "description": "Dijual Ruko di Jakarta Barat, DKI Jakarta Area paling strategis untuk bangun bisnis 3 menit ke Halte Ja Connexion Mta Bandara, 3 menit ke Cititrans Central Park, 3 menit ke Halte Ukrida Ruko ini memiliki LT 114m2, LB 221m2. Harga Rp 5,95 Miliar ----------------------------------------------------...",
-    "facilities": [
-      "토지 114m²",
-      "shm 증서",
-      "4층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-5miliar-tanjung-duren-cp-1015085811",
-    "lat": -6.18036,
-    "lng": 106.783691,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 114m²",
-      "건물 면적 221m²",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1015146158",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Dijual Ruko 3 Lantai SHM Barat Kelapa Dua Kembangan",
-    "category": "루코",
-    "location": "Jakarta Barat",
-    "locationKo": "자카르타 서부",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 7 Miliar",
-    "priceNum": 7000000000,
-    "established": null,
-    "area": 300.0,
+    "area": 170.0,
     "floors": 3,
-    "description": "Unit Ruko di Kembangan, Jakarta Barat, DKI Jakarta dijual dengan harga Rp 7 Miliar. LT 200m2 / LB 300m2. Pastikan Anda memilih Ruko yang punya potensi bisnis besar. Harga jual Rp 7 Miliar ------------------------------------------------------------ DIJUAL RUKO 3 Lantai di Srengseng Raya Kembangan...",
+    "description": "Unit komersial di Jakarta Barat dijual dengan LT 353m2, LB 170m2 Kawasan sangat strategis, cocok untuk bisnis Lokasi di area ramai. 2 menit ke Halte Busway Jl. Bambu I Srengseng, 5 menit ke Halte Universitas Mercubuana, 5 menit ke Halte Sipil Mercu Harga Rp 5,75 Miliar ---------------------------...",
     "facilities": [
-      "토지 200m²",
+      "토지 353m²",
       "shm 증서",
       "3층",
       "99.co 실시간"
@@ -3183,131 +3124,15 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-7miliar-kembangan-cp-1015146158",
-    "lat": -6.19840588,
-    "lng": 106.7417649,
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-5miliar-srengseng-cp-1012020040",
+    "lat": -6.204273,
+    "lng": 106.752953,
     "summaryKo": [
       "업종/용도: 상가·점포",
       "권리 형태: SHM(소유권)",
-      "토지 면적 200m²",
-      "건물 면적 300m²",
-      "3층"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1015145591",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Dijual 2 Ruko Gandeng 3 LT SHM Tenggara Meruya",
-    "category": "루코",
-    "location": "Jakarta Barat",
-    "locationKo": "자카르타 서부",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 6,5 Miliar",
-    "priceNum": 6500000000,
-    "established": null,
-    "area": 200.0,
-    "floors": 3,
-    "description": "Dijual Ruko di Meruya. Memiliki luas tanah 222m2 dan bangunan 200m2, Ruko ini cocok dijadikan aset investasi Anda. Harga penawaran hanya Rp 6,5 Miliar! ------------------------------------------------------------ DIJUAL/DISEWA RUKO GANDENG 3 Lantai di Meruya Utara Kembangan - Jakarta Barat Luas T...",
-    "facilities": [
-      "토지 222m²",
-      "shm 증서",
-      "3층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-6miliar-meruya-cp-1015145591",
-    "lat": -6.19665,
-    "lng": 106.731857,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 222m²",
-      "3층"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1012893218",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Dijual Ruko 3¹/4 Lantai di Tanah Serealtambora - Jakarta Barat",
-    "category": "루코",
-    "location": "Jakarta Barat",
-    "locationKo": "자카르타 서부",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 4,5 Miliar",
-    "priceNum": 4500000000,
-    "established": null,
-    "area": 360.0,
-    "floors": 4,
-    "description": "Ruko dijual di Tambora, Jakarta Barat LT 100m2, LB 360m2. Harga dibuka di Rp 4,5 Miliar (negotiable) Kawasan ramai, cocok untuk bisnis Anda! ------------------------------------------------------------ DIJUAL RUKO 3¹/4 Lantai di Tanah Sereal Tambora - Jakarta Barat Luas Tanah 100 m² Luas Bangunan...",
-    "facilities": [
-      "토지 100m²",
-      "shm 증서",
-      "4층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-4miliar-tambora-cp-1012893218",
-    "lat": -6.144,
-    "lng": 106.812477,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 100m²",
-      "건물 면적 360m²",
-      "4층",
-      "가격 협의 가능",
+      "토지 면적 353m²",
+      "건물 면적 170m²",
+      "요지 입지(매도인 주장)",
       "유동인구·배후세대가 많은 곳(매도인 주장)"
     ],
     "foreignStatus": "조건부",
@@ -3331,24 +3156,25 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
-    "id": "live-1013423942",
+    "id": "live-1011610776",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Dijual Ruko 3 Lantai di City Resort Cengkareng - Jakarta Barat",
+    "title": "Wts / Jual Ruko Di Jembatan Tiga ",
     "category": "루코",
     "location": "Jakarta Barat",
     "locationKo": "자카르타 서부",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
-    "price": "Rp 2,95 Miliar",
-    "priceNum": 2950000000,
+    "price": "Rp 2,9 Miliar",
+    "priceNum": 2900000000,
     "established": null,
-    "area": 204.0,
+    "area": 96.0,
     "floors": 3,
-    "description": "Ruko komersial dijual di kawasan Cengkareng, Jakarta Barat. Spesifikasi: Luas tanah 68m2 dan bangunan 204m2. Area strategis! 1 menit ke Halte Pabrik Glass, 1 menit ke Halte Dispenda Samsat Barat Arah Grogol, 1 menit ke Halte Pulo Nangka Harga Rp 2,95 Miliar ---------------------------------------...",
+    "description": "Ruko dijual di pusat bisnis Jakarta Barat. Memiliki luas bangunan 96m2 dan tanah 96m2. Harga Rp 2,9 Miliar bisa nego Lokasi paling dicari. 2 menit ke Halte Jembatan Dua, 3 menit ke Halte Bus Transjakarta Penjaringan, 3 menit ke Halte Busway Penjaringan --------------------------------------------...",
     "facilities": [
-      "토지 68m²",
+      "토지 96m²",
+      "shm 증서",
       "3층",
       "99.co 실시간"
     ],
@@ -3357,127 +3183,14 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-cengkareng-cp-1013423942",
-    "lat": -6.15224905,
-    "lng": 106.7362572,
-    "summaryKo": [
-      "업종/용도: 공장·제조 · 상가·점포",
-      "토지 면적 68m²",
-      "3층",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
-    "foreignSteps": [
-      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
-      "SHM 이면 PT PMA + HGB 전환이 전제됨"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨"
-    ],
-    "operabilityTodos": [
-      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1013832538",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Dijual Ruko 4 Lantai (Hoek) di Taman Aries Meruya - Jakarta Barat",
-    "category": "루코",
-    "location": "Jakarta Barat",
-    "locationKo": "자카르타 서부",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 7 Miliar",
-    "priceNum": 7000000000,
-    "established": null,
-    "area": 280.0,
-    "floors": 4,
-    "description": "Ruko dijual di Kembangan, Jakarta Barat! Punya LT 145m2, LB 280m2. Harga: Rp 7 Miliar. Potensi investasi Ruko ini sangat tinggi. Lokasinya strategis. 4 menit ke Halte Universitas Mercubuana, 4 menit ke Halte Sipil Mercu, 4 menit ke Halte Kejaksaan Negeri Jakbar -----------------------------------...",
-    "facilities": [
-      "토지 145m²",
-      "4층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-7miliar-kembangan-cp-1013832538",
-    "lat": -6.19840588,
-    "lng": 106.7417649,
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-jembatan-tiga-cp-1011610776",
+    "lat": -6.13654,
+    "lng": 106.792969,
     "summaryKo": [
       "업종/용도: 상가·점포",
-      "토지 면적 145m²",
-      "건물 면적 280m²",
-      "4층",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
-    "foreignSteps": [
-      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
-      "SHM 이면 PT PMA + HGB 전환이 전제됨"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨"
-    ],
-    "operabilityTodos": [
-      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1012539078",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Dijual Ruko 4 Lantai di Malibu SHM Cengkareng - Jakarta Barat",
-    "category": "루코",
-    "location": "Jakarta Barat",
-    "locationKo": "자카르타 서부",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 3,2 Miliar",
-    "priceNum": 3200000000,
-    "established": null,
-    "area": 203.0,
-    "floors": 4,
-    "description": "DIJUAL CEPAT! Dijual Ruko 4 Lantai di Malibu SHM Cengkareng - Jakarta Barat Lokasi: - Kecamatan: Cengkareng - Kota: Jakarta Barat Spesifikasi: - LT 68m2 - LB 203m2 Lokasi prime area. 2 menit ke Halte Dispenda Samsat Barat Arah Grogol, 2 menit ke Halte Pulo Nangka, 3 menit ke Halte Pabrik Glass Ha...",
-    "facilities": [
-      "토지 68m²",
-      "shm 증서",
-      "4층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-cengkareng-cp-1012539078",
-    "lat": -6.15072,
-    "lng": 106.744049,
-    "summaryKo": [
-      "업종/용도: 공장·제조 · 상가·점포",
       "권리 형태: SHM(소유권)",
-      "토지 면적 68m²",
-      "건물 면적 203m²",
-      "4층"
+      "건물 면적 96m²",
+      "가격 협의 가능"
     ],
     "foreignStatus": "조건부",
     "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
@@ -3500,25 +3213,26 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
-    "id": "live-1012399902",
+    "id": "live-1012591630",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Dijual Ruko 3,5 Lantai di Daan Mogot Cengkareng - Jakarta Barat",
+    "title": "Ruko di Jelambar Jakarta Barat",
     "category": "루코",
     "location": "Jakarta Barat",
     "locationKo": "자카르타 서부",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
-    "price": "Rp 3,5 Miliar",
-    "priceNum": 3500000000,
+    "price": "Rp 4 Miliar",
+    "priceNum": 4000000000,
     "established": null,
-    "area": 216.0,
-    "floors": 3,
-    "description": "Untuk Dijual Ruko di Cengkareng, Jakarta Barat Spesifikasi: LT 66m2, LB 216m2 Harga Rp 3,5 Miliar - 2 menit ke Halte Dispenda Samsat Barat Arah Grogol, 2 menit ke Halte Pulo Nangka, 3 menit ke Halte Pabrik Glass ------------------------------------------------------------ DIJUAL RUKO 3,5 Lantai d...",
+    "area": 692.0,
+    "floors": 4,
+    "description": "DIJUAL CEPAT Ruko di Jelambar Jakarta Barat Ruko bagus di Jelambar Jakarta Barat ini memiliki lokasi yang sangat strategis. 1 menit ke Halte Busway Latumeten St. Grogol, 1 menit ke Stasiun Grogol, 2 menit ke Halte Grogol Petamburan Jadi sangat memudahkan akses dan punya pasar yang besar. Memiliki...",
     "facilities": [
-      "토지 66m²",
-      "3층",
+      "토지 173m²",
+      "shm 증서",
+      "4층",
       "99.co 실시간"
     ],
     "whatsapp": null,
@@ -3526,125 +3240,13 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-cengkareng-cp-1012399902",
-    "lat": -6.15072,
-    "lng": 106.744049,
-    "summaryKo": [
-      "업종/용도: 공장·제조 · 상가·점포",
-      "토지 면적 66m²",
-      "건물 면적 216m²",
-      "3.5층"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
-    "foreignSteps": [
-      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
-      "SHM 이면 PT PMA + HGB 전환이 전제됨"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨"
-    ],
-    "operabilityTodos": [
-      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1013865300",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Dijual Ruko 3 LT Ruko 1000 Cengkareng - Jakarta Barat",
-    "category": "루코",
-    "location": "Jakarta Barat",
-    "locationKo": "자카르타 서부",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 1,9 Miliar",
-    "priceNum": 1900000000,
-    "established": null,
-    "area": 128.0,
-    "floors": 3,
-    "description": "Unit Ruko di Cengkareng, Jakarta Barat, DKI Jakarta dijual dengan harga Rp 1,9 Miliar. LT 64m2 / LB 128m2. Pastikan Anda memilih Ruko yang punya potensi bisnis besar. Harga jual Rp 1,9 Miliar ------------------------------------------------------------ DIJUAL RUKO 3 Lantai di Ruko 1000 Cengkareng...",
-    "facilities": [
-      "토지 64m²",
-      "3층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-1miliar-cengkareng-cp-1013865300",
-    "lat": -6.15224905,
-    "lng": 106.7362572,
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-4miliar-jelambar-cp-1012591630",
+    "lat": -6.15899,
+    "lng": 106.793312,
     "summaryKo": [
       "업종/용도: 상가·점포",
-      "토지 면적 64m²",
-      "건물 면적 128m²",
-      "3층"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
-    "foreignSteps": [
-      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
-      "SHM 이면 PT PMA + HGB 전환이 전제됨"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨"
-    ],
-    "operabilityTodos": [
-      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1014587803",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko 3 LT Mutiara Taman Palem SHM Hadap Barat Cengkareng Jakarta Barat",
-    "category": "루코",
-    "location": "Jakarta Barat",
-    "locationKo": "자카르타 서부",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 2,4 Miliar",
-    "priceNum": 2400000000,
-    "established": null,
-    "area": 200.0,
-    "floors": 3,
-    "description": "DIJUAL CEPAT! Ruko 3 LT Mutiara Taman Palem SHM Hadap Barat Cengkareng Jakarta Barat Lokasi: - Kecamatan: Cengkareng - Kota: Jakarta Barat Spesifikasi: - LT 67m2 - LB 200m2 Lokasi prime area. 1 menit ke Halte Pabrik Glass, 1 menit ke Halte Dispenda Samsat Barat Arah Grogol, 1 menit ke Halte Pulo ...",
-    "facilities": [
-      "토지 67m²",
-      "shm 증서",
-      "3층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-cengkareng-cp-1014587803",
-    "lat": -6.15224905,
-    "lng": 106.7362572,
-    "summaryKo": [
-      "업종/용도: 공장·제조 · 상가·점포",
       "권리 형태: SHM(소유권)",
-      "토지 면적 67m²",
-      "건물 면적 200m²"
+      "요지 입지(매도인 주장)"
     ],
     "foreignStatus": "조건부",
     "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
@@ -3667,138 +3269,25 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
-    "id": "live-1005003482",
+    "id": "live-1013188541",
     "type": "ruko",
     "subtype": "jual",
-    "title": "RUKO 2,5 LANTAI COCOK UNTUK USAHA DEKAT TSM CIBUBUR",
+    "title": "Ruko Cbd Taman Surya 5 Prio 00004/01/26",
     "category": "루코",
-    "location": "Depok",
-    "locationKo": "데포",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 1,5 Miliar",
-    "priceNum": 1500000000,
-    "established": null,
-    "area": 80.0,
-    "floors": null,
-    "description": "Ruko komersial dijual di kawasan Cimanggis, Depok. Spesifikasi: Luas tanah 50m2 dan bangunan 80m2. Area strategis! 3 menit ke Stasiun UI, 5 menit ke Stasiun Pondok Cina, 5 menit ke Stasiun Universitas Pancasila Harga Rp 1,5 Miliar ------------------------------------------------------------ DI JU...",
-    "facilities": [
-      "토지 50m²",
-      "shm 증서",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-1miliar-cimanggis-cp-1005003482",
-    "lat": -6.354936899999999,
-    "lng": 106.8428572,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 50m²",
-      "2.5층",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1005258244",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "RUKO HOOK SIAP HUNI 2,5 LT COCOK UNTUK KANTOR ATAU USAHA ",
-    "category": "루코",
-    "location": "Depok",
-    "locationKo": "데포",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 1,15 Miliar",
-    "priceNum": 1150000000,
-    "established": null,
-    "area": 120.0,
-    "floors": null,
-    "description": "Ruko komersial dijual di kawasan Tapos, Depok. Spesifikasi: Luas tanah 68m2 dan bangunan 120m2. Area strategis! Harga Rp 1,15 Miliar ------------------------------------------------------------ DIJUAL RUKO HOOK SIAP HUNI 2,5 LT COCOK UNTUK KANTOR ATAU USAHA Spesifikasi : Luas Tanah 68 m2 Luas Ban...",
-    "facilities": [
-      "토지 68m²",
-      "shm 증서",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-1miliar-tapos-cp-1005258244",
-    "lat": -6.40198,
-    "lng": -6.40198,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 68m²",
-      "즉시 입주 가능",
-      "요지 입지(매도인 주장)",
-      "코너 필지"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SOHO·사무실 분양 - 비주거용이라 외국인 개인 명의 불가, PT PMA 명의로 취득",
-    "foreignSteps": [
-      "PT PMA 설립 후 법인 명의 취득(건물 토지가 HGB 인지 확인)",
-      "사업장 주소로 쓰려면 건물 용도가 사무실(PBG/SLF)로 등록돼 있는지 확인"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1011107071",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko Brand New 3,5 Lantai Sawangan Depok di Bawah 2,5M",
-    "category": "루코",
-    "location": "Depok",
-    "locationKo": "데포",
+    "location": "Jakarta Barat",
+    "locationKo": "자카르타 서부",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
     "price": "Rp 2,5 Miliar",
     "priceNum": 2500000000,
     "established": null,
-    "area": 130.0,
-    "floors": 3,
-    "description": "Unit Ruko komersial dijual di Depok. LT 74m2 & LB 130m2 Harga penawaran Rp 2,5 Miliar Target pasar besar karena lokasinya strategis. ------------------------------------------------------------ TAWAR SAMPAI DEAL ! SATU LAGI DI LOKASI TERBAIIK DILALUI > 4000 KENDARAAN - RUKO 3,5 LANTAI - ON STREET...",
+    "area": 63.0,
+    "floors": 2,
+    "description": "FOR SALE! Ruko di Jakarta Barat, DKI Jakarta. Spesifikasi: LT 63m2, LB 63m2, cocok untuk berbagai jenis bisnis Area tak perlu diragukan lagi karena strategis. 7 menit ke Halte Kalideres, 7 menit ke Halte Terminal Kalideres Asli, 8 menit ke Halte Busway Sumur Bor (Gojek/grab Arah Palem Lestari) - ...",
     "facilities": [
-      "토지 74m²",
-      "shm 증서",
-      "3층",
+      "토지 63m²",
+      "2층",
       "99.co 실시간"
     ],
     "whatsapp": null,
@@ -3806,58 +3295,54 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-sawangan-cp-1011107071",
-    "lat": -6.408838,
-    "lng": 106.754013,
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-taman-surya-cp-1013188541",
+    "lat": -6.130904388008105,
+    "lng": 106.70437272078993,
     "summaryKo": [
       "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 74m²",
-      "건물 면적 130m²",
-      "3.5층",
+      "토지 면적 63m²",
+      "건물 면적 63m²",
       "요지 입지(매도인 주장)"
     ],
     "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
     "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
     ],
     "operability": "운영가능",
     "operabilityReasons": [
       "매매가가 명시됨",
       "면적이 명시됨",
       "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
+      "층수가 기재됨"
     ],
     "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
       "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
     ],
     "koreanEligible": true
   },
   {
-    "id": "live-1010395481",
+    "id": "live-1013188535",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Ruko Siap Huni, Jaminan Penyewa.",
+    "title": "Ruko Aerobliss Citra 8 Boulevard Prio 00001/01/26",
     "category": "루코",
-    "location": "Depok",
-    "locationKo": "데포",
+    "location": "Jakarta Barat",
+    "locationKo": "자카르타 서부",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
-    "price": "Rp 2,5 Miliar",
-    "priceNum": 2500000000,
+    "price": "Rp 2,8 Miliar",
+    "priceNum": 2800000000,
     "established": null,
-    "area": 130.0,
-    "floors": 3,
-    "description": "FOR SALE! Ruko di Depok, Jawa Barat. Spesifikasi: LT 74m2, LB 130m2, cocok untuk berbagai jenis bisnis Area tak perlu diragukan lagi karena strategis. SHM Parkir Mobil ------------------------------------------------------------ Ruko Baru Siap Pakai Grand Centro Depok (hadap jalan, parkiran luas)...",
+    "area": 48.0,
+    "floors": 2,
+    "description": "DIJUAL CEPAT Ruko Aerobliss Citra 8 Boulevard Prio 00001/01/26 Ruko bagus di Pegadungan Jakarta Barat ini memiliki lokasi yang sangat strategis. 9 menit ke Halte Kalideres, 9 menit ke Halte Terminal Kalideres Asli, 10 menit ke Halte Bis Lampu Merah Kalideres Jadi sangat memudahkan akses dan memil...",
     "facilities": [
-      "토지 74m²",
-      "shm 증서",
-      "3층",
+      "토지 48m²",
+      "2층",
       "99.co 실시간"
     ],
     "whatsapp": null,
@@ -3865,36 +3350,306 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-bojong-sari-cp-1010395481",
-    "lat": -6.405538425555022,
-    "lng": 106.74629889251719,
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-pegadungan-cp-1013188535",
+    "lat": -6.1277642250061035,
+    "lng": 106.69095611572266,
     "summaryKo": [
       "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 74m²",
-      "건물 면적 130m²",
-      "즉시 입주 가능",
-      "즉시 운영 가능",
-      "요지 입지(매도인 주장)",
-      "주차 공간 있음"
+      "요지 입지(매도인 주장)"
     ],
     "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
     "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
     ],
     "operability": "운영가능",
     "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
       "매매가가 명시됨",
       "면적이 명시됨",
       "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
+      "층수가 기재됨"
     ],
     "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1013188544",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko Aerolink Citra 8 Boulevard Prio 00008/01/26",
+    "category": "루코",
+    "location": "Jakarta Barat",
+    "locationKo": "자카르타 서부",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 2,9 Miliar",
+    "priceNum": 2900000000,
+    "established": null,
+    "area": 75.0,
+    "floors": 1,
+    "description": "Dijual Ruko di Jakarta Barat, DKI Jakarta Area paling strategis untuk bangun bisnis 7 menit ke Halte Busway Sumur Bor (Gojek/grab Arah Palem Lestari), 7 menit ke Halte Sumur Bor, 7 menit ke Halte Transjakarta Pesakih Ruko ini memiliki LT 75m2, LB 75m2. Harga Rp 2,9 Miliar ------------------------...",
+    "facilities": [
+      "토지 75m²",
+      "1층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-pegadungan-cp-1013188544",
+    "lat": -6.13075,
+    "lng": 106.711578,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "토지 면적 75m²",
+      "건물 면적 75m²",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1013188543",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko Aerolink Citra 8 Boulevard Hoek Prio 00007/01/26",
+    "category": "루코",
+    "location": "Jakarta Barat",
+    "locationKo": "자카르타 서부",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 3,1 Miliar",
+    "priceNum": 3100000000,
+    "established": null,
+    "area": 82.0,
+    "floors": 1,
+    "description": "FOR SALE! Ruko di Jakarta Barat, DKI Jakarta. Spesifikasi: LT 82m2, LB 82m2, cocok untuk berbagai jenis usaha Area tak perlu diragukan lagi karena strategis. 10 menit ke Halte Kalideres, 10 menit ke Halte Terminal Kalideres Asli, 9 menit ke Interchange PIK - --------------------------------------...",
+    "facilities": [
+      "토지 82m²",
+      "1층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-pegadungan-cp-1013188543",
+    "lat": -6.121476743496089,
+    "lng": 106.69790716429969,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "토지 면적 82m²",
+      "건물 면적 82m²",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1013188539",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko Aerobliss Citra 8 Posisi Hoek Prio 00002/01/26",
+    "category": "루코",
+    "location": "Jakarta Barat",
+    "locationKo": "자카르타 서부",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 4,5 Miliar",
+    "priceNum": 4500000000,
+    "established": null,
+    "area": 60.0,
+    "floors": 2,
+    "description": "Ruko untuk dijual di Pegadungan Jakarta Barat, DKI Jakarta. Potensi bisnis besar. Spesifikasi lengkap: LT 60m2, LB 60m2 Kawasan sangat strategis, cocok untuk kembangkan bisnis! Lokasi: 9 menit ke Halte Terminal Kalideres Asli, 9 menit ke Halte Kalideres, 9 menit ke Halte Bis Lampu Merah Kalideres...",
+    "facilities": [
+      "토지 60m²",
+      "2층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-4miliar-pegadungan-cp-1013188539",
+    "lat": -6.130783864738376,
+    "lng": 106.69002223018276,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "토지 면적 60m²",
+      "건물 면적 60m²",
+      "요지 입지(매도인 주장)",
+      "설비 일체 포함"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "설비·집기 인계 범위가 언급됨",
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1013188546",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko Sunset Avenue Citra 8 Prio 00009/01/26",
+    "category": "루코",
+    "location": "Jakarta Barat",
+    "locationKo": "자카르타 서부",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 3,7 Miliar",
+    "priceNum": 3700000000,
+    "established": null,
+    "area": 63.0,
+    "floors": 2,
+    "description": "Dijual Ruko di Pegadungan, Jakarta Barat, DKI Jakarta. Unit Ruko ini memiliki LT 63m2, LB 63m2. Cocok untuk berbagai jenis bisnis Harga jual mulai dari Rp 3,7 Miliar ------------------------------------------------------------ PRIO 00009/01/26 Kesempatan terbatas buat Anda dapatkan ruko nyaman de...",
+    "facilities": [
+      "토지 63m²",
+      "2층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-pegadungan-cp-1013188546",
+    "lat": -6.120930194854736,
+    "lng": 106.6981964111328,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "토지 면적 63m²",
+      "건물 면적 63m²"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1013188540",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko Aerolink Citra 8 Boulevard Prio 00003/01/26",
+    "category": "루코",
+    "location": "Jakarta Barat",
+    "locationKo": "자카르타 서부",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 3,8 Miliar",
+    "priceNum": 3800000000,
+    "established": null,
+    "area": 75.0,
+    "floors": 1,
+    "description": "Ruko untuk dijual di Pegadungan Jakarta Barat, DKI Jakarta. Potensi bisnis besar. Spesifikasi lengkap: LT 75m2, LB 75m2 Area sangat strategis, cocok untuk mengembangkan bisnis! Lokasi: 10 menit ke Halte Kalideres, 10 menit ke Halte Terminal Kalideres Asli, 9 menit ke Interchange PIK -------------...",
+    "facilities": [
+      "토지 75m²",
+      "1층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-pegadungan-cp-1013188540",
+    "lat": -6.121476743496089,
+    "lng": 106.69790716429969,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "토지 면적 75m²",
+      "건물 면적 75m²",
+      "요지 입지(매도인 주장)",
+      "설비 일체 포함"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "설비·집기 인계 범위가 언급됨",
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
       "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
     ],
     "koreanEligible": true
@@ -3962,6 +3717,62 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
+    "id": "live-1011950845",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Dijual 2 Ruko Pancoran Mas Depok, Jawa Barat",
+    "category": "루코",
+    "location": "Depok",
+    "locationKo": "데포",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 2 Miliar",
+    "priceNum": 2000000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Ruko untuk dijual, lokasi Cinere Depok. Cocok untuk bisnis Anda! Spesifikasi: LT 110m2, LB 0m2. Harga Rp 2 Miliar Ruko ini banyak dicari karena lokasinya yang amat strategis. ------------------------------------------------------------ Dijual 2 Ruko Pancoran Mas Depok, Jawa Barat 1 ruko salon 2 1...",
+    "facilities": [
+      "토지 110m²",
+      "shm 증서",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-cinere-cp-1011950845",
+    "lat": -6.33298,
+    "lng": -6.33298,
+    "summaryKo": [
+      "업종/용도: 미용실·이발소 · 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 110m²",
+      "건물 면적 0m²",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "면적 미표기 - 실측 면적과 증서상 면적 대조 필요",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
     "id": "live-1015421902",
     "type": "ruko",
     "subtype": "jual",
@@ -4010,65 +3821,6 @@ const LIVE_LISTINGS = [
     "operability": "운영가능",
     "operabilityReasons": [
       "현재 영업 중이라고 명시됨",
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1015306941",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Dijual Cepat Ruko 2 Lantai Dekat Samsat Cinere, Harga Menarik",
-    "category": "루코",
-    "location": "Depok",
-    "locationKo": "데포",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 1,65 Miliar",
-    "priceNum": 1650000000,
-    "established": null,
-    "area": 118.0,
-    "floors": 2,
-    "description": "Ruko untuk dijual, lokasi Cinere Depok. Cocok untuk investasi Anda! Spesifikasi: LT 129m2, LB 118m2. Harga Rp 1,65 Miliar Ruko ini banyak diincar karena areanya yang amat strategis. 6 menit ke Pintu Tol Desari, 11 menit ke Terminal Dewi Sri, 11 menit ke Stasiun Fatmawati -------------------------...",
-    "facilities": [
-      "토지 129m²",
-      "shm 증서",
-      "2층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-1miliar-cinere-cp-1015306941",
-    "lat": -6.33298,
-    "lng": 106.778412,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 129m²",
-      "건물 면적 118m²",
-      "2층",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
       "매매가가 명시됨",
       "면적이 명시됨",
       "좌표가 있어 실물 위치를 특정할 수 있음",
@@ -4319,6 +4071,66 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
+    "id": "live-1013199386",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Jual Cepat, Turun Harga 5.1 M Jadi 3,7 M, Murah Banget, Beji - Depok",
+    "category": "루코",
+    "location": "Depok",
+    "locationKo": "데포",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 3,7 Miliar",
+    "priceNum": 3700000000,
+    "established": null,
+    "area": 387.0,
+    "floors": 2,
+    "description": "Ruko untuk dijual di Depok, Jawa Barat. Memiliki luas tanah 379m2 dan luas bangunan 387m2. Harga Rp 3,7 Miliar Dijual cepat! Hubungi kami sekarang juga. ------------------------------------------------------------ Bismillah ... RUKO DIJUAL CEPAT (NEGO SAMPAI JADI). TURUN HARGA Sertipikat : Hak Mi...",
+    "facilities": [
+      "토지 379m²",
+      "shm 증서",
+      "2층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-beji-cp-1013199386",
+    "lat": -6.37041,
+    "lng": 106.817558,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 379m²",
+      "건물 면적 387m²",
+      "가격 협의 가능",
+      "가격 인하됨"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "상세 내용을 공개하지 않고 연락만 유도함",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
     "id": "live-28630462957",
     "type": "ruko",
     "subtype": "jual",
@@ -4354,64 +4166,6 @@ const LIVE_LISTINGS = [
       "권리 형태: SHM(소유권)",
       "토지 면적 144m²",
       "건물 면적 288m²",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1007346139",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko Bagus di Cinere",
-    "category": "루코",
-    "location": "Depok",
-    "locationKo": "데포",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 4,25 Miliar",
-    "priceNum": 4250000000,
-    "established": null,
-    "area": 228.0,
-    "floors": 2,
-    "description": "Dijual Ruko strategis di Cinere, Depok, Jawa Barat Spesifikasi: luas bangunan 228m2, luas tanah 175m2 Area strategis untuk bisnis. 6 menit ke Pintu Tol Desari, 11 menit ke Terminal Dewi Sri, 11 menit ke Stasiun Fatmawati Harga jual Rp 4,25 Miliar --------------------------------------------------...",
-    "facilities": [
-      "토지 175m²",
-      "shm 증서",
-      "2층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-4miliar-cinere-cp-1007346139",
-    "lat": -6.33298,
-    "lng": 106.77841,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 175m²",
-      "건물 면적 228m²",
       "요지 입지(매도인 주장)"
     ],
     "foreignStatus": "조건부",
@@ -4663,6 +4417,62 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
+    "id": "live-1009401350",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "TURUN HARGA DIJUAL  GEDUNG SHOWROOM 3½ LANTAI TERMASUK BENGKEL DAN BODY REPAIR",
+    "category": "루코",
+    "location": "Depok",
+    "locationKo": "데포",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 25 Miliar",
+    "priceNum": 25000000000,
+    "established": null,
+    "area": 3000.0,
+    "floors": 3,
+    "description": "FOR SALE! Ruko di Depok, Jawa Barat. Spesifikasi: LT 1354m2, LB 3000m2, cocok untuk berbagai jenis usaha Area tak perlu diragukan lagi karena strategis. 5 menit ke Stasiun Depok, 6 menit ke Stasiun Depok Baru, 11 menit ke Stasiun Pondok Cina - -----------------------------------------------------...",
+    "facilities": [
+      "토지 1354m²",
+      "3층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-25miliar-depok-ii-cp-1009401350",
+    "lat": -6.39184,
+    "lng": 106.806038,
+    "summaryKo": [
+      "업종/용도: 정비소 · 상가·점포",
+      "토지 면적 1354m²",
+      "건물 면적 3000m²",
+      "요지 입지(매도인 주장)",
+      "가격 인하됨"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
     "id": "live-1015354861",
     "type": "ruko",
     "subtype": "jual",
@@ -4845,6 +4655,180 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
+    "id": "live-1010490410",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "RUKO STRATEGIS DIJUAL MURAH",
+    "category": "루코",
+    "location": "Depok",
+    "locationKo": "데포",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 3,5 Miliar",
+    "priceNum": 3500000000,
+    "established": null,
+    "area": 360.0,
+    "floors": 1,
+    "description": "Ruko komersial di Cimanggis, Depok untuk dijual. Cocok untuk berbisnis. LT 116m2, LB 360m2, dan juga dilengkapi 3 KM. Lokasi emas. Harga jual: Rp 3,5 Miliar ------------------------------------------------------------ Ruko Dijual Depok Dijual murah di bawah harga pasar.2 ruko berdampingan. lokasi...",
+    "facilities": [
+      "토지 116m²",
+      "shm 증서",
+      "1층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-cimanggis-cp-1010490410",
+    "lat": -6.39199,
+    "lng": -6.39199,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 116m²",
+      "건물 면적 360m²",
+      "욕실 3개",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1013947681",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko Usaha Dijual di Cimanggis Depok LT 600m2 & LB 400m2",
+    "category": "루코",
+    "location": "Depok",
+    "locationKo": "데포",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 5,5 Miliar",
+    "priceNum": 5500000000,
+    "established": null,
+    "area": 400.0,
+    "floors": 1,
+    "description": "Rumah Toko dijual di Cimanggis, Depok, Jawa Barat. Spesifikasi Ruko: Luas tanah 600m2, luas bangunan 400m2 Harga Rp 5,5 Miliar. Lokasi Ruko strategis. 3 menit ke LRT Harjamukti, 10 menit ke Tol Cimanggis ------------------------------------------------------------ Dijual Ruko Strategis di jl Rada...",
+    "facilities": [
+      "토지 600m²",
+      "shm 증서",
+      "1층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-5miliar-cimanggis-cp-1013947681",
+    "lat": -6.369553,
+    "lng": 106.886739,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 600m²",
+      "건물 면적 400m²",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1006371482",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko 2 Lantai Siap Pakai Sudah Renovasi di Limo Dekat Samsat",
+    "category": "루코",
+    "location": "Depok",
+    "locationKo": "데포",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 2,3 Miliar",
+    "priceNum": 2300000000,
+    "established": null,
+    "area": 118.0,
+    "floors": 2,
+    "description": "Dijual Ruko di Limo, Depok, Jawa Barat. Luas tanah 129m2 dan bangunan 118m2. Harga jual Rp 2,3 Miliar Lokasi strategis & akses mudah. 7 menit ke Pintu Tol Desari, 13 menit ke Terminal Dewi Sri ------------------------------------------------------------ Dijual Cepat Ruko 2 Lantai Siap Pakai dan S...",
+    "facilities": [
+      "토지 129m²",
+      "2층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-limo-cp-1006371482",
+    "lat": -6.34925,
+    "lng": 106.77282,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "토지 면적 129m²",
+      "2층",
+      "즉시 운영 가능",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
     "id": "live-1009047138",
     "type": "ruko",
     "subtype": "jual",
@@ -5011,24 +4995,133 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
-    "id": "live-1013017888",
+    "id": "live-1010252554",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Dijual Ruko 2 Lantai di Harapan Mulya Regency Bekasi - Jawa Barat",
+    "title": "Ruko 3 Lantai Ruko Bekasi",
     "category": "루코",
     "location": "Bekasi",
     "locationKo": "브카시",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
-    "price": "Rp 800 Juta",
-    "priceNum": 800000000,
+    "price": "Rp 2,95 Miliar",
+    "priceNum": 2950000000,
     "established": null,
-    "area": 70.0,
-    "floors": 2,
-    "description": "Dijual Ruko di Bekasi. Memiliki luas tanah 80m2 dan bangunan 70m2, Ruko ini cocok dijadikan aset investasi Anda. Harga penawaran hanya Rp 800 Juta! ------------------------------------------------------------ Turun harga DIJUAL RUKO 2 Lantai di Harapan Mulya Regency Bekasi - Jawa Barat Luas Tanah...",
+    "area": 225.0,
+    "floors": 1,
+    "description": "Unit Ruko di Tambun Selatan, Bekasi, Jawa Barat dijual dengan harga Rp 2,95 Miliar. LT 74m2 / LB 225m2. Pastikan Anda memilih Ruko yang punya potensi bisnis besar. Harga jual Rp 2,95 Miliar ------------------------------------------------------------ Ruko di Grand Wisata. Spesifikasi Utama Proper...",
     "facilities": [
-      "토지 80m²",
+      "토지 74m²",
+      "1층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-tambun-selatan-cp-1010252554",
+    "lat": -6.24745,
+    "lng": 107.148453,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "토지 면적 74m²",
+      "건물 면적 225m²",
+      "3층"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1010377304",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Di Jual Ruko Grand Wisata ",
+    "category": "루코",
+    "location": "Bekasi",
+    "locationKo": "브카시",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 3,8 Miliar",
+    "priceNum": 3800000000,
+    "established": null,
+    "area": 161.0,
+    "floors": 3,
+    "description": "DIJUAL CEPAT! Di Jual Ruko Grand Wisata Lokasi: - Kecamatan: Tambun Selatan - Kota: Bekasi Spesifikasi: - LT 71m2 - LB 161m2 Lokasi prime area. 2 menit ke Stasiun Cikarang, 5 menit ke Terminal Cikarang Harga Rp 3,8 Miliar ------------------------------------------------------------ WTS / dijual R...",
+    "facilities": [
+      "토지 71m²",
+      "3층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-tambun-selatan-cp-1010377304",
+    "lat": -6.24745,
+    "lng": 107.148453,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "토지 면적 71m²",
+      "건물 면적 161m²"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1013173845",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "For Sale Ruko 2 Lantai Siap Huni",
+    "category": "루코",
+    "location": "Bekasi",
+    "locationKo": "브카시",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 2,15 Miliar",
+    "priceNum": 2150000000,
+    "established": null,
+    "area": 143.0,
+    "floors": 2,
+    "description": "Dijual Ruko lokasi Tambun Selatan, Bekasi, Jawa Barat. Spesifikasi luas: LT: 71m2, LB: 143m2 Harga penawaran spesial Rp 2,15 Miliar ------------------------------------------------------------ Ruko di Grand Wisata, Bekasi. For sale di wilayah yang nyaman. Dengan rinciannya adalah sebagai berikut:...",
+    "facilities": [
+      "토지 71m²",
       "2층",
       "99.co 실시간"
     ],
@@ -5037,14 +5130,127 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-800jt-bekasi-cp-1013017888",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-tambun-selatan-cp-1013173845",
+    "lat": -6.24745,
+    "lng": 107.148453,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "토지 면적 71m²",
+      "건물 면적 143m²",
+      "2층",
+      "즉시 입주 가능"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1013198096",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "For Sale Ruko 2 Gandeng Siap Huni",
+    "category": "루코",
+    "location": "Bekasi",
+    "locationKo": "브카시",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 2,75 Miliar",
+    "priceNum": 2750000000,
+    "established": null,
+    "area": 80.0,
+    "floors": 2,
+    "description": "DIJUAL CEPAT For Sale Ruko 2 Gandeng Siap Huni Ruko bagus di Bekasi Bekasi ini memiliki lokasi yang sangat strategis. Jadi sangat memudahkan akses dan memiliki pasar yang besar. Memiliki LT 54m2, LB 80m2 Harga Rp 2,75 Miliar Jangan sampai kelewatan! -----------------------------------------------...",
+    "facilities": [
+      "토지 54m²",
+      "2층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-bekasi-cp-1013198096",
     "lat": -6.19922,
     "lng": 107.107712,
     "summaryKo": [
       "업종/용도: 상가·점포",
-      "토지 면적 80m²",
-      "2층",
-      "가격 인하됨"
+      "토지 면적 54m²",
+      "건물 면적 80m²",
+      "즉시 입주 가능",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1013038143",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Dijual!! Ruko 4 Lantai yang Sangat Cocok untuk Buka Usaha",
+    "category": "루코",
+    "location": "Bekasi",
+    "locationKo": "브카시",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 3,5 Miliar",
+    "priceNum": 3500000000,
+    "established": null,
+    "area": 265.0,
+    "floors": 4,
+    "description": "Rumah Toko dijual di Tambun Selatan, Bekasi, Jawa Barat. Spesifikasi Ruko: Luas tanah 90m2, luas bangunan 265m2 Harga Rp 3,5 Miliar. Lokasi Ruko strategis. 2 menit ke Stasiun Cikarang, 5 menit ke Terminal Cikarang ------------------------------------------------------------ Miliki ruko 4 lantai s...",
+    "facilities": [
+      "토지 90m²",
+      "4층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-tambun-selatan-cp-1013038143",
+    "lat": -6.24745,
+    "lng": 107.148453,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "토지 면적 90m²",
+      "건물 면적 265m²",
+      "4층",
+      "요지 입지(매도인 주장)"
     ],
     "foreignStatus": "조건부",
     "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
@@ -5411,26 +5617,26 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
-    "id": "live-1014560229",
+    "id": "live-1015734163",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Ruko Siap Huni Dekat Fresh Market Grand Galaxy City Bekasi",
+    "title": "Ruko Siap Huni Murah Bagus Strategis Jatiasih Bekasi",
     "category": "루코",
     "location": "Bekasi",
     "locationKo": "브카시",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
-    "price": "Rp 1,5 Miliar",
-    "priceNum": 1500000000,
+    "price": "Rp 2,1 Miliar",
+    "priceNum": 2100000000,
     "established": null,
-    "area": 135.0,
-    "floors": 3,
-    "description": "DIJUAL CEPAT Ruko Siap Huni Dekat Fresh Market Grand Galaxy City Bekasi Ruko bagus di Galaxy Bekasi ini memiliki lokasi yang sangat strategis. 2 menit ke LRT Cikunir 2, 5 menit ke LRT Cikunir 1, 6 menit ke Stasiun LRT Bekasi Barat Jadi sangat memudahkan akses dan punya pasar yang besar. Memiliki ...",
+    "area": 300.0,
+    "floors": 2,
+    "description": "Ruko dijual di pusat bisnis Bekasi. Memiliki luas bangunan 300m2 dan tanah 141m2. Harga Rp 2,1 Miliar bisa nego Lokasi paling dicari. ------------------------------------------------------------ [ FOR SALE ] Ruko 2 Lantai SIAP HUNI Lokasi : Jatiasih, Bekasi Investasi SEKARANG langsung untung 500 ...",
     "facilities": [
-      "토지 54m²",
+      "토지 141m²",
       "shm 증서",
-      "3층",
+      "2층",
       "99.co 실시간"
     ],
     "whatsapp": null,
@@ -5438,13 +5644,74 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-1miliar-galaxy-cp-1014560229",
-    "lat": -6.25696,
-    "lng": 106.969078,
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-kalimalang-cp-1015734163",
+    "lat": -6.11417,
+    "lng": 107.088608,
     "summaryKo": [
       "업종/용도: 상가·점포",
       "권리 형태: SHM(소유권)",
+      "건물 면적 300m²",
+      "2층",
       "즉시 입주 가능",
+      "요지 입지(매도인 주장)",
+      "가격 협의 가능"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1010487810",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko Tambun Murah",
+    "category": "루코",
+    "location": "Bekasi",
+    "locationKo": "브카시",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 2,2 Miliar",
+    "priceNum": 2200000000,
+    "established": null,
+    "area": 122.0,
+    "floors": 2,
+    "description": "Dijual Ruko strategis di Tambun Selatan, Bekasi, Jawa Barat Spesifikasi: luas bangunan 122m2, luas tanah 64m2 Area strategis untuk bisnis. 7 menit ke Stasiun Tambun, 10 menit ke Stasiun Bekasi Timur, 11 menit ke Terminal Bekasi Kota Harga jual Rp 2,2 Miliar ---------------------------------------...",
+    "facilities": [
+      "토지 64m²",
+      "shm 증서",
+      "2층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-tambun-selatan-cp-1010487810",
+    "lat": -6.23741,
+    "lng": 107.04889,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 64m²",
+      "건물 면적 122m²",
       "요지 입지(매도인 주장)"
     ],
     "foreignStatus": "조건부",
@@ -5468,67 +5735,10 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
-    "id": "live-1014032394",
+    "id": "live-1014562701",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Paling Dicari! Ruko Dijual di Summarecon Bekasi Harga Kompetitif",
-    "category": "루코",
-    "location": "Bekasi",
-    "locationKo": "브카시",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 5,5 Miliar",
-    "priceNum": 5500000000,
-    "established": null,
-    "area": 315.0,
-    "floors": 3,
-    "description": "Ruko untuk dijual di Summarecon Bekasi Bekasi, Jawa Barat. Potensi bisnis besar. Spesifikasi lengkap: LT 105m2, LB 315m2 Area sangat strategis, sesuai untuk kembangkan bisnis! Lokasi: 3 menit ke Stasiun Bekasi, 6 menit ke Stasiun Kranji, 8 menit ke Terminal Bekasi Kota ---------------------------...",
-    "facilities": [
-      "토지 105m²",
-      "3층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-5miliar-summarecon-bekasi-cp-1014032394",
-    "lat": -6.226128,
-    "lng": 107.001076,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "토지 면적 105m²",
-      "건물 면적 315m²",
-      "요지 입지(매도인 주장)",
-      "설비 일체 포함"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
-    "foreignSteps": [
-      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
-      "SHM 이면 PT PMA + HGB 전환이 전제됨"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "설비·집기 인계 범위가 언급됨",
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨"
-    ],
-    "operabilityTodos": [
-      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1014031429",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko Dijual di Bekasi LT 81m2 & LB 102m2 Lokasi Terbaik!",
+    "title": "Ruko Siap Pakai Full Furnished di Tambun",
     "category": "루코",
     "location": "Bekasi",
     "locationKo": "브카시",
@@ -5538,414 +5748,11 @@ const LIVE_LISTINGS = [
     "price": "Rp 2,5 Miliar",
     "priceNum": 2500000000,
     "established": null,
-    "area": 102.0,
-    "floors": 3,
-    "description": "Dijual Ruko di Bekasi, Jawa Barat Area sangat strategis untuk bangun bisnis 4 menit ke Stasiun Cakung, 5 menit ke Stasiun Kranji, 7 menit ke Halte Busway Walikota Kota Administrasi Jakarta Timur Arah Terminal Pulo Gebang Ruko ini memiliki LT 81m2, LB 102m2. Harga Rp 2,5 Miliar -------------------...",
-    "facilities": [
-      "토지 81m²",
-      "shm 증서",
-      "3층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-bintara-cp-1014031429",
-    "lat": -6.22646,
-    "lng": 106.966179,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 81m²",
-      "건물 면적 102m²",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1015830378",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko Full Renovasi Cocok untuk Investasi di Bantar Gebang Bekasi",
-    "category": "루코",
-    "location": "Bekasi",
-    "locationKo": "브카시",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 1,7 Miliar",
-    "priceNum": 1700000000,
-    "established": null,
-    "area": 170.0,
-    "floors": 1,
-    "description": "DIJUAL CEPAT Ruko Full Renovasi Cocok untuk Investasi di Bantar Gebang Bekasi Ruko bagus di Bantar Gebang Bekasi ini memiliki lokasi yang sangat strategis. Jadi sangat memudahkan akses dan punya pasar yang besar. Memiliki LT 211m2, LB 170m2 Harga Rp 1,7 Miliar Jangan sampai kelewatan! -----------...",
-    "facilities": [
-      "토지 211m²",
-      "shm 증서",
-      "1층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-1miliar-bantar-gebang-cp-1015830378",
-    "lat": 0,
-    "lng": 0,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 211m²",
-      "건물 면적 170m²",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1014561046",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko 4 Lantai di Jalan Caman Raya Jatibening Bekasi",
-    "category": "루코",
-    "location": "Bekasi",
-    "locationKo": "브카시",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 3,75 Miliar",
-    "priceNum": 3750000000,
-    "established": null,
-    "area": 170.0,
-    "floors": 4,
-    "description": "FOR SALE! Ruko di Bekasi, Jawa Barat. Spesifikasi: LT 59m2, LB 170m2, cocok untuk berbagai jenis bisnis Area tidak perlu diragukan lagi karena strategis. 0 menit ke LRT Cikunir 1, 2 menit ke Pintu Tol Jatibening, 3 menit ke LRT Cikunir 2 - ---------------------------------------------------------...",
-    "facilities": [
-      "토지 59m²",
-      "4층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-jatibening-cp-1014561046",
-    "lat": -6.25596,
-    "lng": 106.952728,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "토지 면적 59m²",
-      "건물 면적 170m²",
-      "4층",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
-    "foreignSteps": [
-      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
-      "SHM 이면 PT PMA + HGB 전환이 전제됨"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨"
-    ],
-    "operabilityTodos": [
-      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1015830597",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko Hook Dekat Fresh Market dan Mall di Galaxy Bekasi",
-    "category": "루코",
-    "location": "Bekasi",
-    "locationKo": "브카시",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 2,25 Miliar",
-    "priceNum": 2250000000,
-    "established": null,
-    "area": 180.0,
-    "floors": 3,
-    "description": "FOR SALE! Ruko di Bekasi, Jawa Barat. Spesifikasi: LT 72m2, LB 180m2, cocok untuk berbagai jenis bisnis Area tak perlu diragukan lagi karena strategis. - ------------------------------------------------------------ LT. 6X12 HGB Hook Dekat Fresh Market Dekat mall GGP Dekat RS Hermina Dekat ke Tol ...",
-    "facilities": [
-      "토지 72m²",
-      "3층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-galaxy-cp-1015830597",
-    "lat": 0,
-    "lng": 0,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: HGB(건물사용권)",
-      "토지 면적 72m²",
-      "건물 면적 180m²",
-      "요지 입지(매도인 주장)",
-      "코너 필지",
-      "주변에 대학·학교·시장·몰·역·톨게이트 등 집객 시설"
-    ],
-    "foreignStatus": "가능",
-    "foreignReason": "HGB 매물 - PT PMA 명의로 직접 취득 가능",
-    "foreignSteps": [
-      "PT PMA 설립 및 KBLI 등록",
-      "HGB 잔여 기간과 연장 이력 확인"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1015750960",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko Dekat Fresh Market Dekat Mall dan Tol di Grand Galaxy City Bekasi",
-    "category": "루코",
-    "location": "Bekasi",
-    "locationKo": "브카시",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 2 Miliar",
-    "priceNum": 2000000000,
-    "established": null,
-    "area": 135.0,
-    "floors": 3,
-    "description": "Unit komersial di Bekasi dijual dengan LT 54m2, LB 135m2 Area sangat strategis, cocok untuk investasi Lokasi di area ramai. Harga Rp 2 Miliar ------------------------------------------------------------ LT. 4.5 X 12 HGB Listrik 5600 W - Dekat Freshmarket - Dekat Mall GGP - Dekat RS Hermina Galaxy...",
-    "facilities": [
-      "토지 54m²",
-      "3층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-galaxy-cp-1015750960",
-    "lat": 0,
-    "lng": 0,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: HGB(건물사용권)",
-      "토지 면적 54m²",
-      "건물 면적 135m²",
-      "요지 입지(매도인 주장)",
-      "주변에 대학·학교·시장·몰·역·톨게이트 등 집객 시설",
-      "유동인구·배후세대가 많은 곳(매도인 주장)"
-    ],
-    "foreignStatus": "가능",
-    "foreignReason": "HGB 매물 - PT PMA 명의로 직접 취득 가능",
-    "foreignSteps": [
-      "PT PMA 설립 및 KBLI 등록",
-      "HGB 잔여 기간과 연장 이력 확인"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1008170755",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Dijual Cepat Ruko 5 Pintu di Area Pondok Gede",
-    "category": "루코",
-    "location": "Bekasi",
-    "locationKo": "브카시",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 12 Juta",
-    "priceNum": 12000000,
-    "established": null,
-    "area": 400.0,
-    "floors": 1,
-    "description": "Unit komersial di Bekasi dijual dengan LT 500m2, LB 400m2 Area sangat strategis, cocok untuk investasi Lokasi di area ramai. Harga Rp 12 Juta ------------------------------------------------------------ Lokasi jl Hankam Pondok gede",
-    "facilities": [
-      "토지 500m²",
-      "shm 증서",
-      "1층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-12jt-pondok-gede-cp-1008170755",
-    "lat": -6.19922,
-    "lng": 107.10771,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 500m²",
-      "건물 면적 400m²",
-      "요지 입지(매도인 주장)",
-      "유동인구·배후세대가 많은 곳(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1014668761",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko 3 Lantai Ready di Kawasan Elit Grandwisata Bekasi",
-    "category": "루코",
-    "location": "Bekasi",
-    "locationKo": "브카시",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 3,8 Miliar",
-    "priceNum": 3800000000,
-    "established": null,
-    "area": 200.0,
-    "floors": 3,
-    "description": "Unit Ruko siap milik di Grand Wisata Bekasi Lokasi paling strategis. 2 menit ke Stasiun Cikarang, 5 menit ke Terminal Cikarang Luas tanah 81m2, luas bangunan 200m2, dengan fasilitas sekitar yang mumpuni. Harga jual Rp 3,8 Miliar ------------------------------------------------------------ Ruko 3 ...",
-    "facilities": [
-      "토지 81m²",
-      "shm 증서",
-      "3층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-grand-wisata-cp-1014668761",
-    "lat": -6.24745,
-    "lng": 107.148453,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 81m²",
-      "건물 면적 200m²",
-      "3층",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1015556238",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko Baru Siap Huni Strategis Dikodau, Jatimekar",
-    "category": "루코",
-    "location": "Bekasi",
-    "locationKo": "브카시",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 1,85 Miliar",
-    "priceNum": 1850000000,
-    "established": null,
-    "area": 140.0,
+    "area": 122.0,
     "floors": 2,
-    "description": "Tersedia Ruko di Bekasi, Bekasi, Jawa Barat. Unit Ruko ini memiliki LT 90m2, LB 140m2. Cocok untuk berbagai jenis bisnis Harga jual mulai dari Rp 1,85 Miliar ------------------------------------------------------------ Dijual Ruko Baru Di Kodau Jatimekar Kota Bekasi Lokasi Strategis Jalur Sirkula...",
+    "description": "Untuk Dijual Ruko di Tambun Selatan, Bekasi Spesifikasi: LT 64m2, LB 122m2 Harga Rp 2,5 Miliar SHM Internet, CCTV, AC, Parkir Mobil 7 menit ke Stasiun Tambun, 10 menit ke Stasiun Bekasi Timur, 11 menit ke Terminal Bekasi Kota ------------------------------------------------------------ Ruko di Ta...",
     "facilities": [
-      "토지 90m²",
+      "토지 64m²",
       "shm 증서",
       "2층",
       "99.co 실시간"
@@ -5955,75 +5762,16 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-1miliar-bekasi-cp-1015556238",
-    "lat": -6.19922,
-    "lng": 107.107712,
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-tambun-selatan-cp-1014562701",
+    "lat": -6.23741,
+    "lng": 107.048889,
     "summaryKo": [
       "업종/용도: 상가·점포",
       "권리 형태: SHM(소유권)",
-      "토지 면적 90m²",
-      "건물 면적 140m²",
-      "즉시 입주 가능",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1012949648",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko Dijual 2 Lantai di Telukpucung 61.0 M²Wisma Asri Bekasi",
-    "category": "루코",
-    "location": "Bekasi",
-    "locationKo": "브카시",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 1,6 Miliar",
-    "priceNum": 1600000000,
-    "established": null,
-    "area": 100.0,
-    "floors": 2,
-    "description": "FOR SALE! Ruko di Bekasi, Jawa Barat. Spesifikasi: LT 61m2, LB 100m2, cocok untuk berbagai jenis bisnis Area tak perlu diragukan lagi karena strategis. 13 menit ke Stasiun Bekasi, 14 menit ke Stasiun Bekasi Timur SHM Parkir Mobil, Internet ---------------------------------------------------------...",
-    "facilities": [
-      "토지 61m²",
-      "shm 증서",
-      "2층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-1miliar-telukpucung-cp-1012949648",
-    "lat": -6.20298,
-    "lng": 107.027367,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 61m²",
-      "건물 면적 100m²",
-      "2층",
-      "요지 입지(매도인 주장)",
+      "토지 면적 64m²",
+      "건물 면적 122m²",
+      "즉시 운영 가능",
+      "가구·집기 포함",
       "주차 공간 있음"
     ],
     "foreignStatus": "조건부",
@@ -6035,66 +5783,7 @@ const LIVE_LISTINGS = [
     ],
     "operability": "운영가능",
     "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1013283911",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Terusan Cibaduyut Bandung Dijual Ruko 2 Lantai Shm.kondisi Siap Digunakan",
-    "category": "루코",
-    "location": "Bandung",
-    "locationKo": "반둥",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 2,25 Miliar",
-    "priceNum": 2250000000,
-    "established": null,
-    "area": 140.0,
-    "floors": 2,
-    "description": "Ruko untuk dijual di Cibaduyut Bandung, Jawa Barat. Potensi bisnis besar. Spesifikasi lengkap: LT 95m2, LB 140m2 Kawasan sangat strategis, sesuai untuk mengembangkan bisnis! Lokasi: 3 menit ke Terminal Leuwipanjang, 10 menit ke Pintu Tol Buah Batu, 11 menit ke Stasiun Hall Bandung ---------------...",
-    "facilities": [
-      "토지 95m²",
-      "shm 증서",
-      "2층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-cibaduyut-cp-1013283911",
-    "lat": -6.95188,
-    "lng": 107.603279,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 95m²",
-      "건물 면적 140m²",
-      "2층",
-      "요지 입지(매도인 주장)",
-      "설비 일체 포함"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
       "설비·집기 인계 범위가 언급됨",
       "매매가가 명시됨",
       "면적이 명시됨",
@@ -6108,26 +5797,26 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
-    "id": "live-1012437965",
+    "id": "live-1012357809",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Ruko 3 Lantai Terawat Antapani",
+    "title": "Ruko 2 +franchise Indomaret Di Bekasi Tinggal Lanjut Usaha",
     "category": "루코",
-    "location": "Bandung",
-    "locationKo": "반둥",
+    "location": "Bekasi",
+    "locationKo": "브카시",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
-    "price": "Rp 2,25 Miliar",
-    "priceNum": 2250000000,
+    "price": "Rp 3,5 Miliar",
+    "priceNum": 3500000000,
     "established": null,
-    "area": 160.0,
-    "floors": 3,
-    "description": "Ruko untuk dijual di Bandung, Jawa Barat. Memiliki luas tanah 107m2 dan luas bangunan 160m2. Harga Rp 2,25 Miliar Dijual cepat! Hubungi kontak tersedia sekarang juga. ------------------------------------------------------------ Ruko 3 lantai, lokasi di Jl. Terusan Jakarta Antapani Kondisi ruko te...",
+    "area": 164.0,
+    "floors": 2,
+    "description": "Ruko dijual di Cibitung, Bekasi LT 136m2, LB 164m2. Harga dibuka di Rp 3,5 Miliar (negotiable) Area ramai, cocok untuk investasi Anda! ------------------------------------------------------------ *341 Dijual 2 Ruko di Perumahan Bekasi, Termasuk Franchise Indomaret. Harga Rp3.500.000.000 Detail Ju...",
     "facilities": [
-      "토지 107m²",
-      "shm 증서",
-      "3층",
+      "토지 136m²",
+      "ppjb 증서",
+      "2층",
       "99.co 실시간"
     ],
     "whatsapp": null,
@@ -6135,22 +5824,22 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-antapani-cp-1012437965",
-    "lat": -6.92309,
-    "lng": 107.666191,
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-cibitung-cp-1012357809",
+    "lat": -6.2424,
+    "lng": 107.113792,
     "summaryKo": [
       "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 107m²",
-      "건물 면적 160m²",
-      "3층"
+      "권리 형태: PPJB(매매예약증서)",
+      "토지 면적 136m²",
+      "건물 면적 164m²",
+      "가격 협의 가능",
+      "유동인구·배후세대가 많은 곳(매도인 주장)"
     ],
     "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
     "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
     ],
     "operability": "운영가능",
     "operabilityReasons": [
@@ -6161,32 +5850,30 @@ const LIVE_LISTINGS = [
       "권리 형태(증서)가 표기됨"
     ],
     "operabilityTodos": [
-      "상세 내용을 공개하지 않고 연락만 유도함",
       "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
     ],
     "koreanEligible": true
   },
   {
-    "id": "live-1009431373",
+    "id": "live-1013323231",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Ruko 2 Lantai Cocok Untuk Kantor dan Segala Usaha di Holis",
+    "title": "Ruko Harapan Indah Mega Office Park 5Lt 10X22 220Meter Ada Lift",
     "category": "루코",
-    "location": "Bandung",
-    "locationKo": "반둥",
+    "location": "Bekasi",
+    "locationKo": "브카시",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
-    "price": "Rp 2 Miliar",
-    "priceNum": 2000000000,
+    "price": "Rp 6 Miliar",
+    "priceNum": 6000000000,
     "established": null,
-    "area": 160.0,
-    "floors": 2,
-    "description": "FOR SALE! Ruko di Bandung, Jawa Barat. Spesifikasi: LT 109m2, LB 160m2, cocok untuk berbagai jenis bisnis Area tak perlu diragukan lagi karena strategis. 8 menit ke Terminal Leuwipanjang, 10 menit ke Bandara Husein Bandung, 11 menit ke Stasiun Bandung SHM -----------------------------------------...",
+    "area": 982.0,
+    "floors": 5,
+    "description": "FOR SALE! Ruko di Bekasi, Jawa Barat. Spesifikasi: LT 220m2, LB 982m2, cocok untuk berbagai jenis usaha Area tidak perlu diragukan lagi karena strategis. - Parkir Mobil ------------------------------------------------------------ Ruko Perkantoran brand new 5 lantai 10x22 MEGA OFFICE PARK HI Harap...",
     "facilities": [
-      "토지 109m²",
-      "shm 증서",
-      "2층",
+      "토지 220m²",
+      "5층",
       "99.co 실시간"
     ],
     "whatsapp": null,
@@ -6194,16 +5881,16 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-holis-cigondewah-cp-1009431373",
-    "lat": -6.93427,
-    "lng": 107.571503,
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-6miliar-harapan-indah-cp-1013323231",
+    "lat": -6.17569,
+    "lng": 106.987968,
     "summaryKo": [
       "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 109m²",
-      "건물 면적 160m²",
-      "2층",
-      "요지 입지(매도인 주장)"
+      "토지 면적 220m²",
+      "건물 면적 982m²",
+      "5층",
+      "요지 입지(매도인 주장)",
+      "주차 공간 있음"
     ],
     "foreignStatus": "조건부",
     "foreignReason": "SOHO·사무실 분양 - 비주거용이라 외국인 개인 명의 불가, PT PMA 명의로 취득",
@@ -6216,151 +5903,33 @@ const LIVE_LISTINGS = [
       "매매가가 명시됨",
       "면적이 명시됨",
       "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
+      "층수가 기재됨"
     ],
     "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
       "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
     ],
     "koreanEligible": true
   },
   {
-    "id": "live-1009431363",
+    "id": "live-1015525827",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Ruko 2,5 Lantai Cocok Untuk Usaha di Komplek Kurdi Bandung",
+    "title": "Limited Unit Ruko Gading Bulevar 3Lt 5X16 80Meter Hadap Jalan Utama Scg Summarecon Crown Gading Bekasi",
     "category": "루코",
-    "location": "Bandung",
-    "locationKo": "반둥",
+    "location": "Bekasi",
+    "locationKo": "브카시",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
-    "price": "Rp 3 Miliar",
-    "priceNum": 3000000000,
+    "price": "Rp 3,2 Miliar",
+    "priceNum": 3200000000,
     "established": null,
-    "area": 240.0,
-    "floors": 2,
-    "description": "Ruko dijual, lokasi strategis di Astanaanyar, Bandung Spesifikasi tanah 96m2, bangunan 240m2 Harga jual: Rp 3 Miliar Lokasi dan akses mudah. 5 menit ke Terminal Leuwipanjang, 7 menit ke Stasiun Hall Bandung, 7 menit ke Stasiun Bandung ------------------------------------------------------------ R...",
-    "facilities": [
-      "토지 96m²",
-      "shm 증서",
-      "2층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-astanaanyar-cp-1009431363",
-    "lat": -6.93708,
-    "lng": 107.60945,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "2.5층",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1009432813",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko Bagus 3 Lantai Lokasi Strategis di Gempol Sari",
-    "category": "루코",
-    "location": "Bandung",
-    "locationKo": "반둥",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 1,8 Miliar",
-    "priceNum": 1800000000,
-    "established": null,
-    "area": 171.0,
-    "floors": 1,
-    "description": "Unit Ruko di Bandung Kulon, Bandung, Jawa Barat dijual dengan harga Rp 1,8 Miliar. LT 74m2 / LB 171m2. Pastikan Anda memilih Ruko yang punya potensi keuntungan besar. Harga jual Rp 1,8 Miliar ------------------------------------------------------------ Ruko Bagus 3 Lantai, lokasi di Gempol Sari. ...",
-    "facilities": [
-      "토지 74m²",
-      "shm 증서",
-      "1층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-1miliar-bandung-kulon-cp-1009432813",
-    "lat": -6.9267005,
-    "lng": 107.5657164,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 74m²",
-      "건물 면적 171m²",
-      "3층",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매출·수익 수치가 제시됨",
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1009432281",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko 3 Lantai di Tengah Kota Bandung Lokasi Ramai Jl. Naripan",
-    "category": "루코",
-    "location": "Bandung",
-    "locationKo": "반둥",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 5,5 Miliar",
-    "priceNum": 5500000000,
-    "established": null,
-    "area": 250.0,
+    "area": 194.0,
     "floors": 3,
-    "description": "Unit Ruko siap milik di Braga Bandung Lokasi paling strategis. 4 menit ke Stasiun Hall Bandung, 5 menit ke Stasiun Bandung, 9 menit ke Terminal Sadang Serang Luas tanah 126m2, luas bangunan 250m2, dengan fasilitas sekitar yang lengkap. Harga jual Rp 5,5 Miliar ------------------------------------...",
+    "description": "FOR SALE! Ruko di Bekasi, Jawa Barat. Spesifikasi: LT 80m2, LB 194m2, cocok untuk berbagai jenis usaha Area tak perlu diragukan lagi karena strategis. - Parkir Mobil ------------------------------------------------------------ Limited Unit Ruko Gading Bulevar 3lt 5x16 80meter Hadap Jalan Utama SC...",
     "facilities": [
-      "토지 126m²",
-      "shm 증서",
+      "토지 80m²",
       "3층",
       "99.co 실시간"
     ],
@@ -6369,74 +5938,15 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-5miliar-braga-cp-1009432281",
-    "lat": -6.91874,
-    "lng": 107.61827,
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-summarecon-crown-gading-cp-1015525827",
+    "lat": 0,
+    "lng": 0,
     "summaryKo": [
       "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 126m²",
-      "건물 면적 250m²",
-      "3층",
+      "토지 면적 80m²",
+      "건물 면적 194m²",
       "요지 입지(매도인 주장)",
-      "설비 일체 포함",
-      "유동인구·배후세대가 많은 곳(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "설비·집기 인계 범위가 언급됨",
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1014267839",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko Dijual di Andir LT 301m2, LB 450m2 untuk Investasi",
-    "category": "루코",
-    "location": "Bandung",
-    "locationKo": "반둥",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 7 Miliar",
-    "priceNum": 7000000000,
-    "established": null,
-    "area": 450.0,
-    "floors": 2,
-    "description": "DIJUAL CEPAT! Peluang Usaha Ditengah Kota Bandung Lokasi: - Kecamatan: Andir - Kota: Bandung Spesifikasi: - LT 301m2 - LB 450m2 Lokasi prime area. 3 menit ke Bandara Husein Bandung, 7 menit ke Stasiun Cimindi, 7 menit ke Stasiun Bandung Harga Rp 7 Miliar ------------------------------------------...",
-    "facilities": [
-      "토지 301m²",
-      "2층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-7miliar-andir-cp-1014267839",
-    "lat": -6.913628,
-    "lng": 107.577606,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "토지 면적 301m²",
-      "건물 면적 450m²"
+      "주차 공간 있음"
     ],
     "foreignStatus": "조건부",
     "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
@@ -6448,7 +5958,6 @@ const LIVE_LISTINGS = [
     "operabilityReasons": [
       "매매가가 명시됨",
       "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
       "층수가 기재됨"
     ],
     "operabilityTodos": [
@@ -6458,24 +5967,24 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
-    "id": "live-1013200829",
+    "id": "live-1013385416",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Ruko Baru Kokoh 3 Lantai Kiaracondong",
+    "title": "Dijual Cepat Ruko 3 Lantai di Summarecon, Bekasi",
     "category": "루코",
-    "location": "Bandung",
-    "locationKo": "반둥",
+    "location": "Bekasi",
+    "locationKo": "브카시",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
-    "price": "Rp 3,7 Miliar",
-    "priceNum": 3700000000,
+    "price": "Rp 3,5 Miliar",
+    "priceNum": 3500000000,
     "established": null,
-    "area": 300.0,
+    "area": 254.0,
     "floors": 3,
-    "description": "Ruko komersial di Kiaracondong, Bandung untuk dijual. Cocok untuk berbisnis. LT 180m2, LB 300m2, dan juga dilengkapi 3 KM. Lokasi emas. 2 menit ke Stasiun Kiaracondong, 6 menit ke Terminal Antapani, 12 menit ke Pintu Tol Buah Batu Harga jual: Rp 3,7 Miliar ----------------------------------------...",
+    "description": "Ruko untuk dijual di Summarecon Bekasi Bekasi, Jawa Barat. Potensi usaha besar. Spesifikasi lengkap: LT 80m2, LB 254m2 Kawasan sangat strategis, cocok untuk kembangkan bisnis! Lokasi: 3 menit ke Stasiun Bekasi, 6 menit ke Stasiun Kranji, 8 menit ke Terminal Bekasi Kota ---------------------------...",
     "facilities": [
-      "토지 180m²",
+      "토지 80m²",
       "shm 증서",
       "3층",
       "99.co 실시간"
@@ -6485,195 +5994,17 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-kiaracondong-cp-1013200829",
-    "lat": -6.92686,
-    "lng": 107.653908,
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-summarecon-bekasi-cp-1013385416",
+    "lat": -6.226128,
+    "lng": 107.001076,
     "summaryKo": [
       "업종/용도: 상가·점포",
       "권리 형태: SHM(소유권)",
-      "토지 면적 180m²",
-      "건물 면적 300m²",
-      "욕실 3개",
-      "3층"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1009432263",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko 4,5 Lantai di Kawasan Niaga Strategis Cihampelas",
-    "category": "루코",
-    "location": "Bandung",
-    "locationKo": "반둥",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 5,9 Miliar",
-    "priceNum": 5900000000,
-    "established": null,
-    "area": 342.0,
-    "floors": 5,
-    "description": "Tersedia Ruko di Cihampelas, Bandung, Jawa Barat. Unit Ruko ini memiliki LT 109m2, LB 342m2. Cocok untuk berbagai jenis bisnis Harga jual mulai dari Rp 5,9 Miliar ------------------------------------------------------------ Ruko 4,5 Lantai di kawasan Niaga strategis Cihampelas Kawasan strategis d...",
-    "facilities": [
-      "토지 109m²",
-      "shm 증서",
-      "5층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-5miliar-cihampelas-cp-1009432263",
-    "lat": -6.91953,
-    "lng": 107.47715,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 109m²",
-      "건물 면적 342m²",
-      "4.5층",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1013652283",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko Baru 4 Lantai Siap Pakai dan Hasilkan Cuan di Sayap Jl. Riau Bandung",
-    "category": "루코",
-    "location": "Bandung",
-    "locationKo": "반둥",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 6,9 Miliar",
-    "priceNum": 6900000000,
-    "established": null,
-    "area": 400.0,
-    "floors": 4,
-    "description": "Ruko dijual di Bandung Wetan, Bandung, Jawa Barat. Spesifikasi Ruko: Luas tanah 169m2, luas bangunan 400m2 Harga Rp 6,9 Miliar. Lokasi Ruko strategis. 4 menit ke Terminal Sadang Serang, 8 menit ke Stasiun Hall Bandung, 8 menit ke Stasiun Bandung ---------------------------------------------------...",
-    "facilities": [
-      "토지 169m²",
-      "shm 증서",
-      "4층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-6miliar-bandung-wetan-cp-1013652283",
-    "lat": -6.90513,
-    "lng": 107.627808,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 169m²",
-      "건물 면적 400m²",
-      "4층",
-      "즉시 운영 가능",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1009431371",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko 3 Lantai Lokasi Strategis di Gempol Sari Bandung",
-    "category": "루코",
-    "location": "Bandung",
-    "locationKo": "반둥",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 2 Miliar",
-    "priceNum": 2000000000,
-    "established": null,
-    "area": 200.0,
-    "floors": 3,
-    "description": "Dijual Ruko strategis di Bandung Kulon, Bandung, Jawa Barat Spesifikasi: luas bangunan 200m2, luas tanah 86m2 Area strategis untuk bisnis. 7 menit ke Terminal Leuwipanjang, 9 menit ke Bandara Husein Bandung, 9 menit ke Stasiun Bandung Harga jual Rp 2 Miliar ---------------------------------------...",
-    "facilities": [
-      "토지 86m²",
-      "shm 증서",
+      "토지 면적 80m²",
+      "건물 면적 254m²",
       "3층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-bandung-kulon-cp-1009431371",
-    "lat": -6.93217,
-    "lng": 107.57649,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 86m²",
-      "건물 면적 200m²",
-      "3층",
-      "요지 입지(매도인 주장)"
+      "요지 입지(매도인 주장)",
+      "설비 일체 포함"
     ],
     "foreignStatus": "조건부",
     "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
@@ -6684,67 +6015,7 @@ const LIVE_LISTINGS = [
     ],
     "operability": "운영가능",
     "operabilityReasons": [
-      "매매가가 명시됨",
-      "면적이 명시됨",
-      "좌표가 있어 실물 위치를 특정할 수 있음",
-      "층수가 기재됨",
-      "권리 형태(증서)가 표기됨"
-    ],
-    "operabilityTodos": [
-      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
-    ],
-    "koreanEligible": true
-  },
-  {
-    "id": "live-1009430129",
-    "type": "ruko",
-    "subtype": "jual",
-    "title": "Ruko Baru 2.5 Lantai Siap Pakai & Strategis di Holis Raya ",
-    "category": "루코",
-    "location": "Bandung",
-    "locationKo": "반둥",
-    "monthlyRevenue": null,
-    "monthlyRevenueNum": null,
-    "profit": null,
-    "price": "Rp 3,3 Miliar",
-    "priceNum": 3300000000,
-    "established": null,
-    "area": 174.0,
-    "floors": 2,
-    "description": "Dijual Ruko di Bandung, Jawa Barat Area paling strategis untuk bangun bisnis 8 menit ke Terminal Leuwipanjang, 10 menit ke Bandara Husein Bandung, 11 menit ke Stasiun Bandung Ruko ini memiliki LT 135m2, LB 174m2. Harga Rp 3,3 Miliar ------------------------------------------------------------ Ruk...",
-    "facilities": [
-      "토지 135m²",
-      "shm 증서",
-      "2층",
-      "99.co 실시간"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "🛰️",
-    "badge": "매매",
-    "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-holis-cigondewah-cp-1009430129",
-    "lat": -6.93427,
-    "lng": 107.571503,
-    "summaryKo": [
-      "업종/용도: 상가·점포",
-      "권리 형태: SHM(소유권)",
-      "토지 면적 135m²",
-      "건물 면적 174m²",
-      "2,5층",
-      "즉시 운영 가능",
-      "요지 입지(매도인 주장)"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
-    "foreignSteps": [
-      "PT PMA 설립",
-      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
-      "전환 비용·기간을 매매 조건에 반영할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "현재 영업 중이라고 명시됨",
+      "설비·집기 인계 범위가 언급됨",
       "매매가가 명시됨",
       "면적이 명시됨",
       "좌표가 있어 실물 위치를 특정할 수 있음",
@@ -7101,6 +6372,64 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
+    "id": "live-1015117294",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Dijual Ruko 3 Lantai di Jl. Sukaraja Dekat Pasteur Bandung",
+    "category": "루코",
+    "location": "Bandung",
+    "locationKo": "반둥",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 3,7 Miliar",
+    "priceNum": 3700000000,
+    "established": null,
+    "area": 255.0,
+    "floors": 3,
+    "description": "Untuk dijual Ruko di Pasteur. Memiliki luas tanah 85m2 dan bangunan 255m2, Ruko ini cocok dijadikan aset investasi Anda. Harga penawaran hanya Rp 3,7 Miliar! ------------------------------------------------------------ Dijual Ruko 3 Lantai di Jl. Sukaraja Dekat Pasteur Bandung LT. 85 m² LB. 255 m...",
+    "facilities": [
+      "토지 85m²",
+      "shm 증서",
+      "3층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-pasteur-cp-1015117294",
+    "lat": -6.8922492,
+    "lng": 107.574969,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 85m²",
+      "건물 면적 255m²",
+      "3층"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
     "id": "live-1015195774",
     "type": "ruko",
     "subtype": "jual",
@@ -7162,24 +6491,24 @@ const LIVE_LISTINGS = [
     "koreanEligible": true
   },
   {
-    "id": "live-1015117294",
+    "id": "live-1014028826",
     "type": "ruko",
     "subtype": "jual",
-    "title": "Dijual Ruko 3 Lantai di Jl. Sukaraja Dekat Pasteur Bandung",
+    "title": "Dijual Ruko di Andir, Bandung Harga Penawaran Spesial",
     "category": "루코",
     "location": "Bandung",
     "locationKo": "반둥",
     "monthlyRevenue": null,
     "monthlyRevenueNum": null,
     "profit": null,
-    "price": "Rp 3,7 Miliar",
-    "priceNum": 3700000000,
+    "price": "Rp 1,6 Miliar",
+    "priceNum": 1600000000,
     "established": null,
-    "area": 255.0,
+    "area": 200.0,
     "floors": 3,
-    "description": "Untuk dijual Ruko di Pasteur. Memiliki luas tanah 85m2 dan bangunan 255m2, Ruko ini cocok dijadikan aset investasi Anda. Harga penawaran hanya Rp 3,7 Miliar! ------------------------------------------------------------ Dijual Ruko 3 Lantai di Jl. Sukaraja Dekat Pasteur Bandung LT. 85 m² LB. 255 m...",
+    "description": "Ruko untuk dijual di Bandung, Jawa Barat. Memiliki luas tanah 75m2 dan luas bangunan 200m2. Harga Rp 1,6 Miliar Dijual cepat! Hubungi kami sekarang juga. ------------------------------------------------------------ Dijual Cepat Ruko baru renov di mainroad rajawali Andir Spesifikasi : Luas Tanah 7...",
     "facilities": [
-      "토지 85m²",
+      "토지 75m²",
       "shm 증서",
       "3층",
       "99.co 실시간"
@@ -7189,15 +6518,14 @@ const LIVE_LISTINGS = [
     "images": "🛰️",
     "badge": "매매",
     "source": "99.co",
-    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-pasteur-cp-1015117294",
-    "lat": -6.8922492,
-    "lng": 107.574969,
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-1miliar-andir-cp-1014028826",
+    "lat": -6.913628,
+    "lng": 107.577606,
     "summaryKo": [
       "업종/용도: 상가·점포",
       "권리 형태: SHM(소유권)",
-      "토지 면적 85m²",
-      "건물 면적 255m²",
-      "3층"
+      "토지 면적 75m²",
+      "건물 면적 200m²"
     ],
     "foreignStatus": "조건부",
     "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
@@ -7215,6 +6543,662 @@ const LIVE_LISTINGS = [
       "권리 형태(증서)가 표기됨"
     ],
     "operabilityTodos": [
+      "상세 내용을 공개하지 않고 연락만 유도함",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1014599460",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko + Gudang di Kopo Permai Bandung Cocok untuk Usaha Otomotif",
+    "category": "루코",
+    "location": "Bandung",
+    "locationKo": "반둥",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 1,9 Miliar",
+    "priceNum": 1900000000,
+    "established": null,
+    "area": 165.0,
+    "floors": 2,
+    "description": "Ruko dijual di Kopo Permai, Bandung. Spesifikasi luas: LT 165m2, LB 165m2 Harga Rp 1,9 Miliar SHM ------------------------------------------------------------ Ruko di Kopo Permai, Bandung. For sale di wilayah yang nyaman. Dengan spesifikasinya adalah sebagai berikut: - Kamar Mandi: 2 - Sertifikat...",
+    "facilities": [
+      "토지 165m²",
+      "shm 증서",
+      "2층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-1miliar-kopo-permai-cp-1014599460",
+    "lat": -6.964,
+    "lng": 107.585442,
+    "summaryKo": [
+      "업종/용도: 창고 · 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 165m²",
+      "건물 면적 165m²",
+      "욕실 2개"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1014081463",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Paling Diincar! Ruko Dijual di Cikutra Harga Kompetitif",
+    "category": "루코",
+    "location": "Bandung",
+    "locationKo": "반둥",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 3 Miliar",
+    "priceNum": 3000000000,
+    "established": null,
+    "area": 120.0,
+    "floors": 2,
+    "description": "Dijual Ruko di Cikutra, Bandung, Jawa Barat. Unit Ruko ini memiliki LT 124m2, LB 120m2. Cocok untuk berbagai jenis usaha Harga jual mulai dari Rp 3 Miliar ------------------------------------------------------------ Ruko di Cikutra, Bandung. For sale di wilayah yang nyaman. Dengan kategorinya ada...",
+    "facilities": [
+      "토지 124m²",
+      "shm 증서",
+      "2층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-cikutra-cp-1014081463",
+    "lat": -6.89296,
+    "lng": 107.63465,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 124m²",
+      "건물 면적 120m²"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1013641599",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko Komersil Siap Huni di Pusat Kota Cocok untuk Perkantoran,Cafe Resto,Dan Ritel",
+    "category": "루코",
+    "location": "Bandung",
+    "locationKo": "반둥",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 2,48 Miliar",
+    "priceNum": 2480000000,
+    "established": null,
+    "area": 150.0,
+    "floors": 2,
+    "description": "Ruko dijual di Kiaracondong, Bandung! Memiliki LT 75m2, LB 150m2. Harga: Rp 2,48 Miliar. Potensi bisnis Ruko ini sangat besar. Lokasinya strategis. 2 menit ke Stasiun Kiaracondong, 6 menit ke Terminal Antapani, 12 menit ke Pintu Tol Buah Batu ------------------------------------------------------...",
+    "facilities": [
+      "토지 75m²",
+      "2층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-kiaracondong-cp-1013641599",
+    "lat": -6.92686,
+    "lng": 107.653908,
+    "summaryKo": [
+      "업종/용도: 카페 · 음식점 · 상가·점포",
+      "토지 면적 75m²",
+      "건물 면적 150m²",
+      "즉시 입주 가능",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1012653310",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Dijual Ruko 2 Lantai Nyaman Siap Pakai Lokasi di Kota Baru Parahyangan Bandung",
+    "category": "루코",
+    "location": "Bandung",
+    "locationKo": "반둥",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 4,8 Miliar",
+    "priceNum": 4800000000,
+    "established": null,
+    "area": 139.0,
+    "floors": 2,
+    "description": "Ruko untuk dijual di Kota Baru Parahyangan Bandung, Jawa Barat. Potensi usaha besar. Spesifikasi lengkap: LT 80m2, LB 139m2 Area sangat strategis, sesuai untuk mengembangkan bisnis! Lokasi: 3 menit ke Stasiun Padalarang ------------------------------------------------------------ Dijual - di sewa...",
+    "facilities": [
+      "토지 80m²",
+      "shm 증서",
+      "2층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-4miliar-kota-baru-parahyangan-cp-1012653310",
+    "lat": -6.8505853,
+    "lng": 107.4950799,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 80m²",
+      "건물 면적 139m²",
+      "2층",
+      "즉시 운영 가능",
+      "요지 입지(매도인 주장)",
+      "임차 조건 포함 - 계약 잔여기간 확인 필요",
+      "설비 일체 포함"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "설비·집기 인계 범위가 언급됨",
+      "임차 잔여 기간이 명시됨",
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "임차 점포 - 임대인 승계 동의와 잔여 기간 확인 전에는 운영 지속을 보장할 수 없음",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1013596163",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Dijual Ruko 4 Lantai Dekat Tol Kopo Bandung",
+    "category": "루코",
+    "location": "Bandung",
+    "locationKo": "반둥",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 1,95 Miliar",
+    "priceNum": 1950000000,
+    "established": null,
+    "area": 280.0,
+    "floors": 4,
+    "description": "Dijual Ruko di Bandung, Jawa Barat Area paling strategis untuk bangun bisnis 2 menit ke Terminal Leuwipanjang, 7 menit ke Stasiun Hall Bandung, 8 menit ke Stasiun Bandung Ruko ini memiliki LT 98m2, LB 280m2. Harga Rp 1,95 Miliar ------------------------------------------------------------ Ruko di...",
+    "facilities": [
+      "토지 98m²",
+      "shm 증서",
+      "4층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-1miliar-kopo-cp-1013596163",
+    "lat": -6.93884,
+    "lng": 107.598068,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 98m²",
+      "건물 면적 280m²",
+      "4층",
+      "요지 입지(매도인 주장)",
+      "주변에 대학·학교·시장·몰·역·톨게이트 등 집객 시설"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1012653311",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko 3 Lantai Nyaman Siap Pakai Lokasi Strategis di Karapitan Bandung",
+    "category": "루코",
+    "location": "Bandung",
+    "locationKo": "반둥",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 7 Miliar",
+    "priceNum": 7000000000,
+    "established": null,
+    "area": 280.0,
+    "floors": 3,
+    "description": "Tersedia Ruko di Lengkong, Bandung, Jawa Barat. Luas tanah 116m2 dan bangunan 280m2. Harga jual Rp 7 Miliar Lokasi strategis & akses mudah. 6 menit ke Stasiun Hall Bandung, 6 menit ke Stasiun Bandung, 8 menit ke Terminal Leuwipanjang ------------------------------------------------------------ Di...",
+    "facilities": [
+      "토지 116m²",
+      "shm 증서",
+      "3층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-7miliar-lengkong-cp-1012653311",
+    "lat": -6.9297016654093,
+    "lng": 107.61638970665,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 116m²",
+      "3층",
+      "즉시 운영 가능",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1013694695",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Dijual Ruko Sayap Dewi Sartika, Tengah Kota Bandung Furnished",
+    "category": "루코",
+    "location": "Bandung",
+    "locationKo": "반둥",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 2,6 Miliar",
+    "priceNum": 2600000000,
+    "established": null,
+    "area": 120.0,
+    "floors": 2,
+    "description": "Ruko dijual di Bandung Kota, Bandung. Spesifikasi luas: LT 62m2, LB 120m2 Harga Rp 2,6 Miliar SHM ------------------------------------------------------------ Ruko sayap Dewi Sartika LT: 62 m² LB: 120m² Lebar muka: 4,25 m 3 Lantai 1 KT+2 3 KM Listrik 5500watt Air PDAM (+ Filter 2 tabung) Hadap: B...",
+    "facilities": [
+      "토지 62m²",
+      "shm 증서",
+      "2층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-bandung-kota-cp-1013694695",
+    "lat": -6.917464,
+    "lng": 107.619125,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 62m²",
+      "건물 면적 120m²",
+      "침실 1개",
+      "욕실 3개",
+      "3층",
+      "전기 용량 5500W급",
+      "가구·집기 포함"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "설비·집기 인계 범위가 언급됨",
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1012653281",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko 3,5 Lantai Nyaman Siap Pakai Lokasi di Mainroad Peta Bandung",
+    "category": "루코",
+    "location": "Bandung",
+    "locationKo": "반둥",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 6,5 Miliar",
+    "priceNum": 6500000000,
+    "established": null,
+    "area": 550.0,
+    "floors": 3,
+    "description": "Siap Milik Ruko di Bandung, Jawa Barat Area paling strategis untuk bangun bisnis 5 menit ke Terminal Leuwipanjang, 7 menit ke Stasiun Bandung, 7 menit ke Stasiun Hall Bandung Ruko ini memiliki LT 257m2, LB 550m2. Harga Rp 6,5 Miliar ------------------------------------------------------------ Dij...",
+    "facilities": [
+      "토지 257m²",
+      "shm 증서",
+      "3층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-6miliar-peta-cp-1012653281",
+    "lat": -6.9317,
+    "lng": 107.58828,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 257m²",
+      "건물 면적 550m²",
+      "3.5층",
+      "즉시 운영 가능",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1012653280",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko 4 Lantai Lingkungan Bersih Siap Pakai Nyaman Lokasi di Mainroad Jalan Peta Bandung",
+    "category": "루코",
+    "location": "Bandung",
+    "locationKo": "반둥",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 17,5 Miliar",
+    "priceNum": 17500000000,
+    "established": null,
+    "area": 1700.0,
+    "floors": 4,
+    "description": "Ruko dijual di Peta, Bandung. Spesifikasi luas: LT 534m2, LB 1700m2 Harga Rp 17,5 Miliar SHM ------------------------------------------------------------ Dijual Ruko Di Jalan Peta Mainroad SHM LT: 534 m² LB: 1700 m² KT: 8+3 KM: 8+2 Hadap Utara Lebar Muka 5m dan 8m Memiliki 2 Muka Terdapat Lift hi...",
+    "facilities": [
+      "토지 534m²",
+      "shm 증서",
+      "4층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-17miliar-peta-cp-1012653280",
+    "lat": -6.9317,
+    "lng": 107.58828,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "권리 형태: SHM(소유권)",
+      "토지 면적 534m²",
+      "건물 면적 1700m²",
+      "침실 8개",
+      "욕실 8개",
+      "4층",
+      "즉시 운영 가능"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "SHM 매물 - 외국인 개인 명의 불가, PT PMA + HGB 전환 필요",
+    "foreignSteps": [
+      "PT PMA 설립",
+      "매도인의 권리 포기(pelepasan hak) 후 HGB 신규 발급 절차",
+      "전환 비용·기간을 매매 조건에 반영할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨",
+      "권리 형태(증서)가 표기됨"
+    ],
+    "operabilityTodos": [
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1011985698",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko Palasari Bandung Kota, Murah, Siap Pakai, Bisnis Area",
+    "category": "루코",
+    "location": "Bandung",
+    "locationKo": "반둥",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 3 Miliar",
+    "priceNum": 3000000000,
+    "established": null,
+    "area": 164.0,
+    "floors": 2,
+    "description": "Ruko komersial dijual di kawasan Lengkong, Bandung. Spesifikasi: Luas tanah 96m2 dan bangunan 164m2. Area strategis! 7 menit ke Stasiun Kiaracondong, 9 menit ke Stasiun Hall Bandung, 9 menit ke Pintu Tol Buah Batu Harga Rp 3 Miliar ------------------------------------------------------------ loka...",
+    "facilities": [
+      "토지 96m²",
+      "2층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-3miliar-lengkong-cp-1011985698",
+    "lat": -6.93291,
+    "lng": 107.6274,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "토지 면적 96m²",
+      "즉시 운영 가능",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "현재 영업 중이라고 명시됨",
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
+      "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
+    ],
+    "koreanEligible": true
+  },
+  {
+    "id": "live-1014542492",
+    "type": "ruko",
+    "subtype": "jual",
+    "title": "Ruko 3 Lantai Mainroad Bkr Bandung Kota, Strategis, Murah,Jarang Ada",
+    "category": "루코",
+    "location": "Bandung",
+    "locationKo": "반둥",
+    "monthlyRevenue": null,
+    "monthlyRevenueNum": null,
+    "profit": null,
+    "price": "Rp 2,75 Miliar",
+    "priceNum": 2750000000,
+    "established": null,
+    "area": 200.0,
+    "floors": 3,
+    "description": "Siap Milik Ruko di Bandung, Jawa Barat Area paling strategis untuk bangun bisnis 5 menit ke Terminal Leuwipanjang, 7 menit ke Stasiun Hall Bandung, 8 menit ke Stasiun Bandung Ruko ini memiliki LT 188m2, LB 200m2. Harga Rp 2,75 Miliar ------------------------------------------------------------ di...",
+    "facilities": [
+      "토지 188m²",
+      "3층",
+      "99.co 실시간"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "🛰️",
+    "badge": "매매",
+    "source": "99.co",
+    "sourceUrl": "https://www.99.co/id/properti/ruko-dijual-2miliar-bkr-cp-1014542492",
+    "lat": -6.937744,
+    "lng": 107.61274,
+    "summaryKo": [
+      "업종/용도: 상가·점포",
+      "토지 면적 188m²",
+      "건물 면적 200m²",
+      "3층",
+      "요지 입지(매도인 주장)"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "권리 형태(증서) 미표기 - 외국인 취득 가능 여부 확인 필요",
+    "foreignSteps": [
+      "매도인에게 sertifikat(SHM/HGB/Hak Pakai) 종류 확인",
+      "SHM 이면 PT PMA + HGB 전환이 전제됨"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매매가가 명시됨",
+      "면적이 명시됨",
+      "좌표가 있어 실물 위치를 특정할 수 있음",
+      "층수가 기재됨"
+    ],
+    "operabilityTodos": [
+      "증서 종류(SHM/HGB/Hak Pakai) 미표기 - 매도인에게 사본 요구",
       "BPN 등기부(sertifikat) 진위와 저당·압류 설정 여부 조회"
     ],
     "koreanEligible": true
