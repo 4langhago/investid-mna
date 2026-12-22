@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-21T04:39:08+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-21T04:39:08+00:00";
+// 갱신 시각: 2026-12-22T05:58:12+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-22T05:58:12+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-uhuh3",
@@ -5549,6 +5549,84 @@ const SMERGERS_LISTINGS = [
     "_tierIndex": 9,
     "_tierLabel": "구간 밖",
     "_tierNote5": "인수가 ≈₩30.8억 - ₩10억 초과",
+    "_dealStructure": "지분양수",
+    "_dealStructureNote": "법인 주식을 인수하면 NIB·업종허가·거래처 계약이 함께 넘어온다. 대신 과거 세무·노무 우발부채도 함께 인수하므로 3개년 재무·세무 실사가 필수"
+  },
+  {
+    "id": "smg-aru0v",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "ISP Equity Stake For Sale in Jakarta, Indonesia",
+    "category": "소매·유통",
+    "location": "Jakarta",
+    "locationKo": "자카르타",
+    "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
+    "monthlyRevenue": "IDR 485 jt/월",
+    "monthlyRevenueNum": 485333333,
+    "profit": null,
+    "price": "IDR 43.20 M",
+    "priceNum": 43200000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Growing ISP with over 4,000 active subscribers offers majority stake for strategic business expansion. • Jakarta-based Internet Service Provider specializing in Fiber to the Home (FTTH) for both individuals and businesses.\r\n• Client base & traction: Over 4,000 active subscribers across strategic regions in Indonesia—including Jakarta (61.01% network occupancy), West Java (43.26%), Surabaya, Bali (41.26%), and Lombok—generating a projected revenue of IDR 6 billion by EoY 2026 (with a 25% target net profit margin on expansion projects).\r\n• Revenue model: Recurring monthly subscription fees (30-day prepaid model for retail broadband starting at IDR 145K/month, plus B2B dedicated internet contracts), Digital TV (OTT) channel packages (79–108 channels), and recurring B2B ICT/SD-WAN managed service contracts.\r\n• Promoter & team experience: Founded in 2020 by 4 experienced telecom professionals with strong technical and commercial backgrounds in major Indonesian and regional telecom operators, tower infrastructure, optical transmission, and ICT network operations (including experience managing BTS networks, DKI Jakarta CCTV, and Ancol area ICT infrastructure).\r\n• Strategic business relationships: Official OTT digital TV partnership with Transvision Xstream, interconnection with APJII / IIX, and a ready-to-execute expansion pipeline across 37 Perumnas national housing projects and Karangasem Regency (targeting 71,103 new homepasses/units).\r\n• Approvals: Holds NIB (Business Identification Number) registration and the necessary approvals from the Ministry of Telecommunications to conduct operations. 매각 사유: Seeking a strategic investment of IDR 50 billion to expand the company&#x27;s established ISP business model across a ready-to-execute pipeline of 71,103 new fibre home passes in Karangasem, Bali, and 37 Perumnas housing projects. Of the total investment, IDR 30 billion will be allocated towards network capital expenditure, projected to generate an additional IDR 3.12 billion in monthly revenue at a 25% net profit margin, with an estimated break-even period of 40–42 months. The remaining IDR 20 billion will fund a partial founder buyout.A majority equity stake is being offered to attract strategic investors, while the four founders will collectively retain 40% ownership and continue leading business operations and expansion alongside the new majority partner.",
+    "facilities": [
+      "SMERGERS 지분양수",
+      "연매출 IDR 5.82B",
+      "EBITDA 마진 30 - 40 %",
+      "플랫폼 인증: Google·Phone",
+      "매도인 활동 Active"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "📊",
+    "badge": "M&A 플랫폼",
+    "source": "smergers.com",
+    "sourceUrl": "https://www.smergers.com/business/isp-equity-stake-for-sale-in-jakarta-indonesia/aru0v/",
+    "postedAt": null,
+    "listingActivity": "Active",
+    "platformRating": 7.5,
+    "platformRatingCount": 1,
+    "platformVerified": [
+      "Google",
+      "Phone"
+    ],
+    "dealStructure": "지분양수",
+    "dealLabel": "",
+    "stakePercent": 60.0,
+    "ebitdaMargin": "30 - 40 %",
+    "annualRevenueNum": 5824000000,
+    "sellReason": "Seeking a strategic investment of IDR 50 billion to expand the company&#x27;s established ISP business model across a ready-to-execute pipeline of 71,103 new fibre home passes in Karangasem, Bali, and 37 Perumnas housing projects. Of the total investment, IDR 30 billion will be allocated towards network capital expenditure, projected to generate an additional IDR 3.12 billion in monthly revenue at a 25% net profit margin, with an estimated break-even period of 40–42 months. The remaining IDR 20 billion will fund a partial founder buyout.A majority equity stake is being offered to attract strategic investors, while the four founders will collectively retain 40% ownership and continue leading business operations and expansion alongside the new majority partner.",
+    "regionPriority": 1,
+    "lat": null,
+    "lng": null,
+    "summaryKo": [
+      "업종/용도: 소매·유통",
+      "사업자 등록번호(NIB/SIUP/NPWP) 언급 있음"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "기존 법인 지분 인수 - 법인이 PMA 인지 미확인(PMDN 이면 PMA 전환 요건 재충족 필요)",
+    "foreignSteps": [
+      "AHU 법인 등기부로 현재 주주 구성과 PMA/PMDN 여부 확인",
+      "OSS 에서 법인의 KBLI 가 외국인 지분 100% 허용 업종인지 확인",
+      "PMDN 이면 외국인 지분이 1%만 들어와도 PMA 전환 의무 - 납입자본 Rp 25억(12개월 인출 불가)·투자계획 Rp 100억 요건 재충족 필요",
+      "세무(DJP)·임금·임차료 미납과 소송(SIPP) 등 법인에 딸린 채무 실사 필수"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매출·수익 수치가 제시됨",
+      "사업자 등록·인허가 관련 언급이 있음",
+      "매출·EBITDA 가 공개됨",
+      "고정 고객·거래처 기반이 언급됨",
+      "연매출·EBITDA 마진이 수치로 제시됨"
+    ],
+    "operabilityTodos": [
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true,
+    "_tierIndex": 9,
+    "_tierLabel": "구간 밖",
+    "_tierNote5": "인수가 ≈₩37.2억 - ₩10억 초과",
     "_dealStructure": "지분양수",
     "_dealStructureNote": "법인 주식을 인수하면 NIB·업종허가·거래처 계약이 함께 넘어온다. 대신 과거 세무·노무 우발부채도 함께 인수하므로 3개년 재무·세무 실사가 필수"
   },
