@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-22T05:58:12+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-22T05:58:12+00:00";
+// 갱신 시각: 2026-12-23T05:16:17+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-23T05:16:17+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-uhuh3",
@@ -2884,7 +2884,7 @@ const SMERGERS_LISTINGS = [
     "sourceUrl": "https://www.smergers.com/business/hr-consulting-business-equity-stake-for-sale-in-jakarta-indonesia/t56x5/",
     "postedAt": null,
     "listingActivity": "Active",
-    "platformRating": 6.8,
+    "platformRating": 6.7,
     "platformRatingCount": 3,
     "platformVerified": [
       "Google",
