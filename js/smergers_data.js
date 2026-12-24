@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-23T05:16:17+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-23T05:16:17+00:00";
+// 갱신 시각: 2026-12-24T05:22:31+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-24T05:22:31+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-uhuh3",
@@ -4613,7 +4613,7 @@ const SMERGERS_LISTINGS = [
     "postedAt": null,
     "listingActivity": "미표기",
     "platformRating": 6.6,
-    "platformRatingCount": 1,
+    "platformRatingCount": 2,
     "platformVerified": [
       "Email",
       "Google",
@@ -5026,6 +5026,79 @@ const SMERGERS_LISTINGS = [
     "_tierIndex": 9,
     "_tierLabel": "구간 밖",
     "_tierNote5": "인수가 ≈₩10.1억 - ₩10억 초과",
+    "_dealStructure": "소수지분",
+    "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
+  },
+  {
+    "id": "smg-lrdxu",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Web Hosting Company Equity Stake For Sale in Jakarta, Indonesia",
+    "category": "IT·소프트웨어",
+    "location": "Jakarta",
+    "locationKo": "자카르타",
+    "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
+    "monthlyRevenue": "IDR 2173 jt/월",
+    "monthlyRevenueNum": 2173333333,
+    "profit": null,
+    "price": "IDR 12.96 M",
+    "priceNum": 12960000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Explore a partial stake sale in managed AI services and GPU solutions for enterprise growth. Based in Jakarta, we specialize in enterprise software and database solutions, focusing on GPU cloud and private AI infrastructure.\r\n- Our main offerings include GPU Cloud, Private AI Cloud, Dedicated AI Servers, and AI Model Hosting tailored for enterprises, governments, and AI startups across Southeast Asia.\r\n- We operate on a recurring revenue model, ensuring steady income through subscriptions and usage-based GPU computing.\r\n- We are committed to providing reliable managed AI services that help our clients harness the power of artificial intelligence.\r\n- Currently, we have 36 recurring clients who rely on our services for their AI needs.\r\n- Our goal is to expand our footprint across Southeast Asian markets to reach more businesses and government entities. 매각 사유: To expand GPU infrastructure, accelerate AI platform development, acquire enterprise clients, and scale operations throughout Southeast Asia.",
+    "facilities": [
+      "SMERGERS 소수지분",
+      "연매출 IDR 26.08B",
+      "EBITDA 마진 20 - 30 %",
+      "플랫폼 인증: Phone",
+      "매도인 활동 Active"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "📊",
+    "badge": "M&A 플랫폼",
+    "source": "smergers.com",
+    "sourceUrl": "https://www.smergers.com/business/web-hosting-company-equity-stake-for-sale-in-jakarta-indonesia/lrdxu/",
+    "postedAt": null,
+    "listingActivity": "Active",
+    "platformRating": 8.7,
+    "platformRatingCount": 1,
+    "platformVerified": [
+      "Phone"
+    ],
+    "dealStructure": "소수지분",
+    "dealLabel": "",
+    "stakePercent": 30.0,
+    "ebitdaMargin": "20 - 30 %",
+    "annualRevenueNum": 26080000000,
+    "sellReason": "To expand GPU infrastructure, accelerate AI platform development, acquire enterprise clients, and scale operations throughout Southeast Asia.",
+    "regionPriority": 1,
+    "lat": null,
+    "lng": null,
+    "summaryKo": [
+      "업종/용도: IT·소프트웨어"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능 - 투자 규모는 최소 요건 충족",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매출·수익 수치가 제시됨",
+      "매출·EBITDA 가 공개됨",
+      "고정 고객·거래처 기반이 언급됨",
+      "연매출·EBITDA 마진이 수치로 제시됨"
+    ],
+    "operabilityTodos": [
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true,
+    "_tierIndex": 9,
+    "_tierLabel": "구간 밖",
+    "_tierNote5": "인수가 ≈₩11.2억 - ₩10억 초과",
     "_dealStructure": "소수지분",
     "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
   },
