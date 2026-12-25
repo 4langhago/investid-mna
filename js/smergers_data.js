@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-24T05:22:31+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-24T05:22:31+00:00";
+// 갱신 시각: 2026-12-25T05:04:42+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-25T05:04:42+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-uhuh3",
@@ -5658,7 +5658,7 @@ const SMERGERS_LISTINGS = [
     "sourceUrl": "https://www.smergers.com/business/isp-equity-stake-for-sale-in-jakarta-indonesia/aru0v/",
     "postedAt": null,
     "listingActivity": "Active",
-    "platformRating": 7.5,
+    "platformRating": 7.4,
     "platformRatingCount": 1,
     "platformVerified": [
       "Google",
