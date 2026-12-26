@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-25T05:04:42+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-25T05:04:42+00:00";
+// 갱신 시각: 2026-12-26T05:03:29+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-26T05:03:29+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-uhuh3",
@@ -1425,8 +1425,8 @@ const SMERGERS_LISTINGS = [
     "location": "Jakarta",
     "locationKo": "자카르타",
     "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
-    "monthlyRevenue": "IDR 261 jt/월",
-    "monthlyRevenueNum": 261333333,
+    "monthlyRevenue": "IDR 260 jt/월",
+    "monthlyRevenueNum": 260000000,
     "profit": null,
     "price": "IDR 1.30 M",
     "priceNum": 1296000000,
@@ -1436,7 +1436,7 @@ const SMERGERS_LISTINGS = [
     "description": "Seeking Investment: Tech-based company with a proprietary e-commerce platform for custom packaging and procurement. We are one of the firms with e-commerce websites dedicated to providing our users with printed packaging material that is 100 percent customisable by our users.\r\n- We cater to orders of multiple sizes which are delivered to the doorstep of our users.\r\n- Our customers use our proprietary and user-friendly platform for designing their own products. 매각 사유: - Build a team to generate more revenue.- Expand our digital design team for fast and efficient services.",
     "facilities": [
       "SMERGERS 소수지분",
-      "연매출 IDR 3.14B",
+      "연매출 IDR 3.12B",
       "EBITDA 마진 10 - 20 %",
       "플랫폼 인증: Google",
       "매도인 활동 Moderately Active"
@@ -1458,7 +1458,7 @@ const SMERGERS_LISTINGS = [
     "dealLabel": "",
     "stakePercent": 25.0,
     "ebitdaMargin": "10 - 20 %",
-    "annualRevenueNum": 3136000000,
+    "annualRevenueNum": 3120000000,
     "sellReason": "- Build a team to generate more revenue.- Expand our digital design team for fast and efficient services.",
     "regionPriority": 1,
     "lat": null,
@@ -1575,7 +1575,7 @@ const SMERGERS_LISTINGS = [
     "locationKo": "자카르타",
     "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
     "monthlyRevenue": "IDR 26 jt/월",
-    "monthlyRevenueNum": 26133333,
+    "monthlyRevenueNum": 26000000,
     "profit": null,
     "price": "IDR 1.57 M",
     "priceNum": 1568000000,
@@ -1607,7 +1607,7 @@ const SMERGERS_LISTINGS = [
     "dealLabel": "",
     "stakePercent": 15.0,
     "ebitdaMargin": "Nil",
-    "annualRevenueNum": 313600000,
+    "annualRevenueNum": 312000000,
     "sellReason": "- The project needs an investment and the funding will be used for:A. Speed up developing further product updates in the future. Some enhancement includes localization, 3rd party payment integration, a beauty filter, gameplay variety, new live-streaming product for gaming.B. Market the app by performance advertising, social media & local dating community, as well as another advertising network.",
     "regionPriority": 1,
     "lat": null,
@@ -2183,8 +2183,8 @@ const SMERGERS_LISTINGS = [
     "location": "Jakarta",
     "locationKo": "자카르타",
     "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
-    "monthlyRevenue": "IDR 261 jt/월",
-    "monthlyRevenueNum": 261333333,
+    "monthlyRevenue": "IDR 260 jt/월",
+    "monthlyRevenueNum": 260000000,
     "profit": null,
     "price": "IDR 2.00 M",
     "priceNum": 2000000000,
@@ -2194,7 +2194,7 @@ const SMERGERS_LISTINGS = [
     "description": "Full sale opportunity of a community-focused yoga studio with certified instructors and flexible memberships. Located in Jakarta, this yoga studio offers a serene environment for wellness and fitness enthusiasts looking to enhance their physical and mental health.\n- Catering to a diverse community, the studio has approximately 250 active members who engage in various yoga practices.\n- The team consists certified yoga instructors who guide classes and provide personalized attention to ensure member satisfaction.\n- The studio offers a range of classes, including Vinyasa, Hatha, and Ashtanga yoga, accommodating different skill levels from beginners to advanced practitioners.\n- Members can choose from flexible membership options, including monthly subscriptions and drop-in rates, creating a steady stream of revenue for the studio.\n- By hosting special workshops and wellness events, the studio attracts new customers while providing existing members with enhanced experiences.\n- The yoga studio emphasizes community engagement, creating a welcoming atmosphere that encourages member retention and word-of-mouth referrals.\n- The business operates with a valid registration certificate. 매각 사유: The owner is looking to exit the industry.",
     "facilities": [
       "SMERGERS 구조미확인",
-      "연매출 IDR 3.14B",
+      "연매출 IDR 3.12B",
       "EBITDA 마진 10 %",
       "플랫폼 인증: Phone",
       "매도인 활동 Moderately Active"
@@ -2216,7 +2216,7 @@ const SMERGERS_LISTINGS = [
     "dealLabel": "",
     "stakePercent": null,
     "ebitdaMargin": "10 %",
-    "annualRevenueNum": 3136000000,
+    "annualRevenueNum": 3120000000,
     "sellReason": "The owner is looking to exit the industry.",
     "regionPriority": 1,
     "lat": null,
@@ -2257,8 +2257,8 @@ const SMERGERS_LISTINGS = [
     "location": "Jakarta",
     "locationKo": "자카르타",
     "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
-    "monthlyRevenue": "IDR 261 jt/월",
-    "monthlyRevenueNum": 261333333,
+    "monthlyRevenue": "IDR 260 jt/월",
+    "monthlyRevenueNum": 260000000,
     "profit": null,
     "price": "IDR 2.61 M",
     "priceNum": 2608000000,
@@ -2268,7 +2268,7 @@ const SMERGERS_LISTINGS = [
     "description": "High-volume food services business handling 3,000 daily orders with catering operations and a diverse menu. Operates a high-volume food services business offering a diverse menu of rice-based meals, Japanese-inspired dishes, chicken and duck items, fried noodles, seblak variants, fried rice specialties, and beverages.\r\n- Menu includes customizable meals and popular side dishes such as fried tempeh, tofu, lumpia, and multiple sambal options, catering to both individual and group dining needs.\r\n- Serves a broad client base of over 3,000 customers across the catering and MSME segments.\r\n- Handles approximately 3,000 orders per day through regular food operations, translating to around 90,000 orders per month, excluding catering volumes.\r\n- Operates a separate catering division that contributes additional order volume beyond daily walk-in and delivery orders.\r\n- Runs a scalable, high-throughput food operation model with strong repeat demand.\r\n- Holds a valid NIB registration, ensuring compliant and legally structured operations. 매각 사유: Looking for funds to cover working capital.The value of the assets owned by the business exceeds the loan amount, but these assets are essential for operations.",
     "facilities": [
       "SMERGERS 구조미확인",
-      "연매출 IDR 3.14B",
+      "연매출 IDR 3.12B",
       "EBITDA 마진 10 - 20 %",
       "플랫폼 인증: Phone",
       "매도인 활동 Moderately Active"
@@ -2290,7 +2290,7 @@ const SMERGERS_LISTINGS = [
     "dealLabel": "",
     "stakePercent": null,
     "ebitdaMargin": "10 - 20 %",
-    "annualRevenueNum": 3136000000,
+    "annualRevenueNum": 3120000000,
     "sellReason": "Looking for funds to cover working capital.The value of the assets owned by the business exceeds the loan amount, but these assets are essential for operations.",
     "regionPriority": 1,
     "lat": null,
@@ -2564,8 +2564,8 @@ const SMERGERS_LISTINGS = [
     "location": "Jakarta",
     "locationKo": "자카르타",
     "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
-    "monthlyRevenue": "IDR 261 jt/월",
-    "monthlyRevenueNum": 261333333,
+    "monthlyRevenue": "IDR 260 jt/월",
+    "monthlyRevenueNum": 260000000,
     "profit": null,
     "price": "IDR 2.61 M",
     "priceNum": 2608000000,
@@ -2575,7 +2575,7 @@ const SMERGERS_LISTINGS = [
     "description": "B2B E-procurement platform with GMV of IDR 8 billion and sold over 500K products. An award-winning company with 15 prestigious awards from international and local entities.\r\n- We are an online B2B platform connecting B2B clients with micro-small medium businesses.\r\n- Have GMV of more than IDR 8 billion (SGD 800,000) and sold more than 500,000 pieces of procurement products to 12,000 B2B clients.\r\n- Have over 400 sellers on the platform and more registrations are in the pipeline.\r\n- Annually we receive 50 million product inquiries.\r\n- Majority of our products are related to corporate gifting items.\r\n- Despite pandemic, last year we still maintained up to 100% YoY growth quarterly.\r\n- We recently secured SGD 100,000 investment from Indonesia&#x27;s largest telco company and looking for an investor to join this round (prefer as convertible notes/equity/business loan).\r\n- Have developed a mobile app and will launch it in a few months.\r\n- Our revenue comes from procurement transactions fee, project financing, MSMEs incubation training. 매각 사유: 1. Market expansion (advertising and promotion)2. Hiring talent management.",
     "facilities": [
       "SMERGERS 구조미확인",
-      "연매출 IDR 3.14B",
+      "연매출 IDR 3.12B",
       "EBITDA 마진 11 %",
       "플랫폼 인증: Phone",
       "매도인 활동 Active"
@@ -2597,7 +2597,7 @@ const SMERGERS_LISTINGS = [
     "dealLabel": "",
     "stakePercent": null,
     "ebitdaMargin": "11 %",
-    "annualRevenueNum": 3136000000,
+    "annualRevenueNum": 3120000000,
     "sellReason": "1. Market expansion (advertising and promotion)2. Hiring talent management.",
     "regionPriority": 1,
     "lat": null,
@@ -2808,7 +2808,7 @@ const SMERGERS_LISTINGS = [
     "sourceUrl": "https://www.smergers.com/business/newly-established-waste-management-company-equity-stake-for-sale-in-jakarta-indonesia/t53yn/",
     "postedAt": null,
     "listingActivity": "Active",
-    "platformRating": 7.3,
+    "platformRating": 7.2,
     "platformRatingCount": 2,
     "platformVerified": [
       "LinkedIn",
@@ -3460,8 +3460,8 @@ const SMERGERS_LISTINGS = [
     "location": "Jakarta",
     "locationKo": "자카르타",
     "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
-    "monthlyRevenue": "IDR 261 jt/월",
-    "monthlyRevenueNum": 261333333,
+    "monthlyRevenue": "IDR 260 jt/월",
+    "monthlyRevenueNum": 260000000,
     "profit": null,
     "price": "IDR 4.32 M",
     "priceNum": 4320000000,
@@ -3471,7 +3471,7 @@ const SMERGERS_LISTINGS = [
     "description": "Telecom infrastructure and fiber optics company with 7-8 clients and completed 11 projects seeks funding. Telecommunication company involved in providing GSM solutions, telecom infrastructure installation, data center solutions, fiber optics and custom software/app development for private entities and the government.\r\n- For our GSM solutions, we have over 7-8 major telecom carriers as our customers that we assist by creating combo mobile phone network packages and provide network development services. Our major clients include Indosat and Hutchinson.\r\n- We have over 20-30 vendors for telecom and fiber optics related components.\r\n- We are also second vendors to Indosat.\r\n- Have completed 11 major fiber optics installation project till date with 2 ongoing projects. Have installed over 100+ MW of active peripheral connections.\r\n- Have also developed 4 customized applications for our private clients and are working on a major healthcare mobile application project for the Indonesian government. However, that is a very minor vertical of our business as we are majorly involved in fiber optics, GSM solutions and telecom infrastructure.\r\n- For our latest project, we hired over 160 sub contract workers.\r\n- Seeking funding for a major fiber optics cable project spanning 54,000 km across Sumatra, Java and Papua. We are assigned a portion of this project. Post-funding, we can start work on this project immediately. 매각 사유: Need funding to implement our fiber optics project. Our requested amount is huge but the business can generate guaranteed returns for the loan provider.",
     "facilities": [
       "SMERGERS 구조미확인",
-      "연매출 IDR 3.14B",
+      "연매출 IDR 3.12B",
       "EBITDA 마진 0 - 10 %",
       "플랫폼 인증: Google·Phone",
       "매도인 활동 Active"
@@ -3494,7 +3494,7 @@ const SMERGERS_LISTINGS = [
     "dealLabel": "",
     "stakePercent": null,
     "ebitdaMargin": "0 - 10 %",
-    "annualRevenueNum": 3136000000,
+    "annualRevenueNum": 3120000000,
     "sellReason": "Need funding to implement our fiber optics project. Our requested amount is huge but the business can generate guaranteed returns for the loan provider.",
     "regionPriority": 1,
     "lat": null,
@@ -3536,7 +3536,7 @@ const SMERGERS_LISTINGS = [
     "locationKo": "자카르타",
     "address": "Special Capital Region of Jakarta, Indonesia",
     "monthlyRevenue": "IDR 26 jt/월",
-    "monthlyRevenueNum": 26133333,
+    "monthlyRevenueNum": 26000000,
     "profit": null,
     "price": "IDR 4.32 M",
     "priceNum": 4320000000,
@@ -3569,7 +3569,7 @@ const SMERGERS_LISTINGS = [
     "dealLabel": "",
     "stakePercent": 10.0,
     "ebitdaMargin": "5 %",
-    "annualRevenueNum": 313600000,
+    "annualRevenueNum": 312000000,
     "sellReason": "I need additional funds for operational costs, product development, promotions.At present all costs come from personal funds.",
     "regionPriority": 1,
     "lat": null,
@@ -3913,8 +3913,8 @@ const SMERGERS_LISTINGS = [
     "monthlyRevenue": "IDR 867 jt/월",
     "monthlyRevenueNum": 866666666,
     "profit": null,
-    "price": "IDR 6.96 M",
-    "priceNum": 6960000000,
+    "price": "IDR 6.88 M",
+    "priceNum": 6880000000,
     "established": null,
     "area": null,
     "floors": null,
@@ -3958,7 +3958,7 @@ const SMERGERS_LISTINGS = [
     "foreignSteps": [
       "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
       "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
-      "인수가 Rp 7.0십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것"
+      "인수가 Rp 6.9십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것"
     ],
     "operability": "운영가능",
     "operabilityReasons": [
@@ -3975,7 +3975,7 @@ const SMERGERS_LISTINGS = [
     "koreanEligible": true,
     "_tierIndex": 4,
     "_tierLabel": "4단계 ₩5~7억",
-    "_tierNote5": "인수가 ≈₩6.00억 · PMA 투자계획 Rp 100억에 근접 - 운전자금 합산으로 요건 충족 여지 있음",
+    "_tierNote5": "인수가 ≈₩5.93억 · PMA 투자계획 Rp 100억에 근접 - 운전자금 합산으로 요건 충족 여지 있음",
     "_dealStructure": "자산양수",
     "_dealStructureNote": "인허가 비승계 - 인도네시아는 NIB·업종허가의 법인 간 이전 제도가 없어, 자산 양수 시 신설 PT PMA 가 전부 새로 발급받아야 한다(그 사이 영업 공백 발생). 매도인에게 '주식 양수 구조가 가능한지' 먼저 확인할 것"
   },
@@ -5063,7 +5063,7 @@ const SMERGERS_LISTINGS = [
     "postedAt": null,
     "listingActivity": "Active",
     "platformRating": 8.7,
-    "platformRatingCount": 1,
+    "platformRatingCount": 2,
     "platformVerified": [
       "Phone"
     ],
@@ -5634,8 +5634,8 @@ const SMERGERS_LISTINGS = [
     "location": "Jakarta",
     "locationKo": "자카르타",
     "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
-    "monthlyRevenue": "IDR 485 jt/월",
-    "monthlyRevenueNum": 485333333,
+    "monthlyRevenue": "IDR 480 jt/월",
+    "monthlyRevenueNum": 480000000,
     "profit": null,
     "price": "IDR 43.20 M",
     "priceNum": 43200000000,
@@ -5645,7 +5645,7 @@ const SMERGERS_LISTINGS = [
     "description": "Growing ISP with over 4,000 active subscribers offers majority stake for strategic business expansion. • Jakarta-based Internet Service Provider specializing in Fiber to the Home (FTTH) for both individuals and businesses.\r\n• Client base & traction: Over 4,000 active subscribers across strategic regions in Indonesia—including Jakarta (61.01% network occupancy), West Java (43.26%), Surabaya, Bali (41.26%), and Lombok—generating a projected revenue of IDR 6 billion by EoY 2026 (with a 25% target net profit margin on expansion projects).\r\n• Revenue model: Recurring monthly subscription fees (30-day prepaid model for retail broadband starting at IDR 145K/month, plus B2B dedicated internet contracts), Digital TV (OTT) channel packages (79–108 channels), and recurring B2B ICT/SD-WAN managed service contracts.\r\n• Promoter & team experience: Founded in 2020 by 4 experienced telecom professionals with strong technical and commercial backgrounds in major Indonesian and regional telecom operators, tower infrastructure, optical transmission, and ICT network operations (including experience managing BTS networks, DKI Jakarta CCTV, and Ancol area ICT infrastructure).\r\n• Strategic business relationships: Official OTT digital TV partnership with Transvision Xstream, interconnection with APJII / IIX, and a ready-to-execute expansion pipeline across 37 Perumnas national housing projects and Karangasem Regency (targeting 71,103 new homepasses/units).\r\n• Approvals: Holds NIB (Business Identification Number) registration and the necessary approvals from the Ministry of Telecommunications to conduct operations. 매각 사유: Seeking a strategic investment of IDR 50 billion to expand the company&#x27;s established ISP business model across a ready-to-execute pipeline of 71,103 new fibre home passes in Karangasem, Bali, and 37 Perumnas housing projects. Of the total investment, IDR 30 billion will be allocated towards network capital expenditure, projected to generate an additional IDR 3.12 billion in monthly revenue at a 25% net profit margin, with an estimated break-even period of 40–42 months. The remaining IDR 20 billion will fund a partial founder buyout.A majority equity stake is being offered to attract strategic investors, while the four founders will collectively retain 40% ownership and continue leading business operations and expansion alongside the new majority partner.",
     "facilities": [
       "SMERGERS 지분양수",
-      "연매출 IDR 5.82B",
+      "연매출 IDR 5.76B",
       "EBITDA 마진 30 - 40 %",
       "플랫폼 인증: Google·Phone",
       "매도인 활동 Active"
@@ -5668,7 +5668,7 @@ const SMERGERS_LISTINGS = [
     "dealLabel": "",
     "stakePercent": 60.0,
     "ebitdaMargin": "30 - 40 %",
-    "annualRevenueNum": 5824000000,
+    "annualRevenueNum": 5760000000,
     "sellReason": "Seeking a strategic investment of IDR 50 billion to expand the company&#x27;s established ISP business model across a ready-to-execute pipeline of 71,103 new fibre home passes in Karangasem, Bali, and 37 Perumnas housing projects. Of the total investment, IDR 30 billion will be allocated towards network capital expenditure, projected to generate an additional IDR 3.12 billion in monthly revenue at a 25% net profit margin, with an estimated break-even period of 40–42 months. The remaining IDR 20 billion will fund a partial founder buyout.A majority equity stake is being offered to attract strategic investors, while the four founders will collectively retain 40% ownership and continue leading business operations and expansion alongside the new majority partner.",
     "regionPriority": 1,
     "lat": null,
@@ -6009,8 +6009,8 @@ const SMERGERS_LISTINGS = [
     "monthlyRevenue": "IDR 2080 jt/월",
     "monthlyRevenueNum": 2080000000,
     "profit": null,
-    "price": "IDR 121.60 M",
-    "priceNum": 121600000000,
+    "price": "IDR 120.00 M",
+    "priceNum": 120000000000,
     "established": null,
     "area": null,
     "floors": null,
@@ -6069,7 +6069,7 @@ const SMERGERS_LISTINGS = [
     "koreanEligible": true,
     "_tierIndex": 9,
     "_tierLabel": "구간 밖",
-    "_tierNote5": "인수가 ≈₩104.8억 - ₩10억 초과",
+    "_tierNote5": "인수가 ≈₩103.4억 - ₩10억 초과",
     "_dealStructure": "자산양수",
     "_dealStructureNote": "인허가 비승계 - 인도네시아는 NIB·업종허가의 법인 간 이전 제도가 없어, 자산 양수 시 신설 PT PMA 가 전부 새로 발급받아야 한다(그 사이 영업 공백 발생). 매도인에게 '주식 양수 구조가 가능한지' 먼저 확인할 것"
   },
@@ -6156,8 +6156,8 @@ const SMERGERS_LISTINGS = [
     "location": "Jakarta",
     "locationKo": "자카르타",
     "address": "Jakarta, Special Capital Region of Jakarta, Indonesia",
-    "monthlyRevenue": "IDR 261 jt/월",
-    "monthlyRevenueNum": 261333333,
+    "monthlyRevenue": "IDR 260 jt/월",
+    "monthlyRevenueNum": 260000000,
     "profit": null,
     "price": "IDR 347.20 M",
     "priceNum": 347200000000,
@@ -6167,7 +6167,7 @@ const SMERGERS_LISTINGS = [
     "description": "Company specializing in project management & services seeks funds for new projects. Company was established 8 years back and started with retail business and consultancy. We also offer small infrastructure development and construction services.\r\nWe have grown into connecting the investors/lenders with the project owners/buyers.\r\nWe serve our clients for funding solutions and we advise them in growing their projects.\r\nOur infrastructures, oil & gas, gold mine and property resort projects are located all over Indonesia: Java, Bali, East Nusa Tenggara, Borneo/Kalimantan, Celebes/Sulawesi, Mollucas/Maluku.\r\nCompleted many small projects including residential and commercial projects.\r\nMajority of the revenue is generated from consultation services and we charge a fee or commission for the same.\r\nEmployees include 3 directors and 2 working full time working staff.\r\nWe have taken on a new project which is the result for our growth in sales.\r\nThe company is registered under the financial regulator of the country. 매각 사유: Plan to expand the business in Indonesia & South East Asia. We also plan on building a job search online system. Also need funds for marketing and improving services.We are open to investment options too and the stake details can be discussed after the connection.",
     "facilities": [
       "SMERGERS 구조미확인",
-      "연매출 IDR 3.14B",
+      "연매출 IDR 3.12B",
       "EBITDA 마진 20 %",
       "플랫폼 인증: Google·LinkedIn·Phone",
       "매도인 활동 Active"
@@ -6191,7 +6191,7 @@ const SMERGERS_LISTINGS = [
     "dealLabel": "",
     "stakePercent": null,
     "ebitdaMargin": "20 %",
-    "annualRevenueNum": 3136000000,
+    "annualRevenueNum": 3120000000,
     "sellReason": "Plan to expand the business in Indonesia & South East Asia. We also plan on building a job search online system. Also need funds for marketing and improving services.We are open to investment options too and the stake details can be discussed after the connection.",
     "regionPriority": 1,
     "lat": null,
