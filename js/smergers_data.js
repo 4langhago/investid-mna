@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-26T05:03:29+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-26T05:03:29+00:00";
+// 갱신 시각: 2026-12-27T04:52:33+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-27T04:52:33+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-uhuh3",
@@ -4162,7 +4162,7 @@ const SMERGERS_LISTINGS = [
     "sourceUrl": "https://www.smergers.com/business/cosmetics-company-for-sale-in-jakarta-indonesia/ivn5r/",
     "postedAt": null,
     "listingActivity": "Active",
-    "platformRating": 7.3,
+    "platformRating": 7.2,
     "platformRatingCount": 3,
     "platformVerified": [
       "Google",
@@ -4602,7 +4602,8 @@ const SMERGERS_LISTINGS = [
       "SMERGERS 소수지분",
       "연매출 IDR 2.08B",
       "EBITDA 마진 10 - 20 %",
-      "플랫폼 인증: Email·Google·Phone"
+      "플랫폼 인증: Email·Google·Phone",
+      "매도인 활동 Active"
     ],
     "whatsapp": null,
     "c2c": false,
@@ -4611,8 +4612,8 @@ const SMERGERS_LISTINGS = [
     "source": "smergers.com",
     "sourceUrl": "https://www.smergers.com/business/personal-care-products-company-equity-stake-for-sale-in-south-jakarta-indonesia/3ri3n/",
     "postedAt": null,
-    "listingActivity": "미표기",
-    "platformRating": 6.6,
+    "listingActivity": "Active",
+    "platformRating": 6.9,
     "platformRatingCount": 2,
     "platformVerified": [
       "Email",
@@ -5062,7 +5063,7 @@ const SMERGERS_LISTINGS = [
     "sourceUrl": "https://www.smergers.com/business/web-hosting-company-equity-stake-for-sale-in-jakarta-indonesia/lrdxu/",
     "postedAt": null,
     "listingActivity": "Active",
-    "platformRating": 8.7,
+    "platformRating": 8.6,
     "platformRatingCount": 2,
     "platformVerified": [
       "Phone"
