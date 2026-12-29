@@ -1,6 +1,6 @@
 // 자동 생성 파일 — scraper/scrape_smergers.py 가 갱신합니다. 직접 수정 금지.
-// 갱신 시각: 2026-12-28T05:19:18+00:00
-const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-28T05:19:18+00:00";
+// 갱신 시각: 2026-12-29T06:25:12+00:00
+const SMERGERS_LISTINGS_UPDATED_AT = "2026-12-29T06:25:12+00:00";
 const SMERGERS_LISTINGS = [
   {
     "id": "smg-uhuh3",
@@ -4581,83 +4581,6 @@ const SMERGERS_LISTINGS = [
     "_dealStructureNote": "법인(PT) 실체는 언급되나 주식 양도 여부가 불분명 - 인허가 비승계 - 인도네시아는 NIB·업종허가의 법인 간 이전 제도가 없어, 자산 양수 시 신설 PT PMA 가 전부 새로 발급받아야 한다(그 사이 영업 공백 발생). 매도인에게 '주식 양수 구조가 가능한지' 먼저 확인할 것"
   },
   {
-    "id": "smg-3ri3n",
-    "type": "bisnis",
-    "subtype": "akuisisi",
-    "title": "Personal Care Products Company Equity Stake For Sale in South Jakarta, Indonesia",
-    "category": "광고·마케팅",
-    "location": "South Jakarta",
-    "locationKo": "자카르타 남부",
-    "address": "South Jakarta, Special Capital Region of Jakarta, Indonesia",
-    "monthlyRevenue": "IDR 173 jt/월",
-    "monthlyRevenueNum": 173333333,
-    "profit": null,
-    "price": "IDR 8.64 M",
-    "priceNum": 8640000000,
-    "established": null,
-    "area": null,
-    "floors": null,
-    "description": "Indonesian skincare brand offering proprietary formulations, with multichannel distribution and strong growth potential, seeks investment. Indonesian skincare and body care company aiming to scale operations and capture a larger share of the growing skincare market in Indonesia.\r\n- Last year, the business generated sales of IDR 2 billion, reflecting market demand and growth potential.\r\n- We own our brand identity and product formulations, while manufacturing is outsourced to contract manufacturers.\r\n- Our products are distributed through partners in West Sumatra, supplying modern retail markets and establishing an offline presence.\r\n- We also sell through social media platforms, particularly TikTok, to reach a wider customer base.\r\n- We currently sell approximately 100 units per day, with the potential to scale up to 10,000 units daily with adequate funding.\r\n- We plan to leverage influencer partnerships to expand brand visibility, reach more customers, and drive sales growth.\r\n- The business holds a valid NIB (Business Identification Number) registration. 매각 사유: Seeking investment to expand distribution, strengthen marketing, and increase sales through influencer partnerships and digital channels.The valuation expectations are based on the potential to increase daily sales from 100 to 10,000 units, representing a 100-fold growth opportunity.",
-    "facilities": [
-      "SMERGERS 소수지분",
-      "연매출 IDR 2.08B",
-      "EBITDA 마진 10 - 20 %",
-      "플랫폼 인증: Email·Google·Phone",
-      "매도인 활동 Active"
-    ],
-    "whatsapp": null,
-    "c2c": false,
-    "images": "📊",
-    "badge": "M&A 플랫폼",
-    "source": "smergers.com",
-    "sourceUrl": "https://www.smergers.com/business/personal-care-products-company-equity-stake-for-sale-in-south-jakarta-indonesia/3ri3n/",
-    "postedAt": null,
-    "listingActivity": "Active",
-    "platformRating": 6.9,
-    "platformRatingCount": 2,
-    "platformVerified": [
-      "Email",
-      "Google",
-      "Phone"
-    ],
-    "dealStructure": "소수지분",
-    "dealLabel": "",
-    "stakePercent": 50.0,
-    "ebitdaMargin": "10 - 20 %",
-    "annualRevenueNum": 2080000000,
-    "sellReason": "Seeking investment to expand distribution, strengthen marketing, and increase sales through influencer partnerships and digital channels.The valuation expectations are based on the potential to increase daily sales from 100 to 10,000 units, representing a 100-fold growth opportunity.",
-    "regionPriority": 1,
-    "lat": null,
-    "lng": null,
-    "summaryKo": [
-      "업종/용도: 광고·마케팅",
-      "사업자 등록번호(NIB/SIUP/NPWP) 언급 있음"
-    ],
-    "foreignStatus": "조건부",
-    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
-    "foreignSteps": [
-      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
-      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
-      "인수가 Rp 8.6십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것"
-    ],
-    "operability": "운영가능",
-    "operabilityReasons": [
-      "매출·수익 수치가 제시됨",
-      "사업자 등록·인허가 관련 언급이 있음",
-      "매출·EBITDA 가 공개됨",
-      "연매출·EBITDA 마진이 수치로 제시됨"
-    ],
-    "operabilityTodos": [
-      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
-    ],
-    "koreanEligible": true,
-    "_tierIndex": 5,
-    "_tierLabel": "5단계 ₩7~10억",
-    "_tierNote5": "인수가 ≈₩7.45억 · PMA 투자계획 Rp 100억을 단독으로 충족할 수 있는 구간",
-    "_dealStructure": "소수지분",
-    "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
-  },
-  {
     "id": "smg-uzu6a",
     "type": "bisnis",
     "subtype": "akuisisi",
@@ -6372,5 +6295,80 @@ const SMERGERS_LISTINGS = [
     "_tierNote5": "인수가 ≈₩689.7억 - ₩10억 초과",
     "_dealStructure": "자산양수",
     "_dealStructureNote": "인허가 비승계 - 인도네시아는 NIB·업종허가의 법인 간 이전 제도가 없어, 자산 양수 시 신설 PT PMA 가 전부 새로 발급받아야 한다(그 사이 영업 공백 발생). 매도인에게 '주식 양수 구조가 가능한지' 먼저 확인할 것"
+  },
+  {
+    "id": "smg-t5yuf",
+    "type": "bisnis",
+    "subtype": "akuisisi",
+    "title": "Agriculture Wholesale Company Equity Stake For Sale in South Tangerang, Indonesia",
+    "category": "카페 & 레스토랑",
+    "location": "South Tangerang",
+    "locationKo": "땅그랑",
+    "address": "South Tangerang, Banten, Indonesia",
+    "monthlyRevenue": "IDR 520 jt/월",
+    "monthlyRevenueNum": 520000000,
+    "profit": null,
+    "price": "IDR 2.61 M",
+    "priceNum": 2608000000,
+    "established": null,
+    "area": null,
+    "floors": null,
+    "description": "Profitable coconut processing and distribution company, seeking investment to develop integrated circular agriculture and processing. Coconut processing and distribution business based in South Tangerang, with over 400 happy customers including hotels, restaurants, and cafés.\r\n- Our monthly sales hit more than 60,000 young coconuts, and we’re only running at 50% capacity, so there’s room to grow!\r\n- We’ve built a strong B2B network, partnering with five regional distributors using a deposit-based model, which keeps our operations smooth and efficient.\r\n- Our customer base spans across various sectors, including catering companies, wholesalers, and international buyers, giving us solid market reach.\r\n- We’re not just about fresh coconuts; we offer bottled coconut water, bulk supply for food and beverage manufacturers, and even customized products for corporate events.\r\n- Our founder has hands-on expertise in sourcing, processing, and exporting coconuts, giving us an edge in the industry.\r\n- Planning to expand into integrated farming practices, which include coconut plantations and eco-friendly processes, aiming to create a zero-waste agricultural system.\r\n- With established relationships with farmers and logistics partners, we’re poised to support future production while tapping into existing market demand effortlessly.\r\n- The business holds an NIB (Business Identification Number), trade licence, and tax registration. 매각 사유: Seeking an initial strategic investment as part of a long-term capital-raising program for the circular farm & food industry.Currently operates an established coconut processing and distribution business, selling over 60,000 young coconuts monthly, supported by five active regional distributors, established HORECA customer relationships, and international export experience.The initial investment is intended to support:- Business expansion and production capacity improvement.- Agricultural land identification and project feasibility studies.- Coconut farmer partnership development.- Processing machinery and cold-chain infrastructure.- Working capital and export market expansion.- Pilot development of integrated circular agriculture and value-added food products.Our long-term vision is to develop a 50-hectare integrated circular agriculture and food processing ecosystem, with a future expansion roadmap covering a 400-hectare agricultural network.The total estimated investment requirement for the initial 50-hectare development is IDR 47–70 billion.Under the current base-case financial projections, the 50-hectare project is expected to generate annual revenue of approximately IDR 13.07 billion at maturity, with an estimated annual operating surplus of IDR 2.76–3.43 billion, excluding potential additional revenue from new circular economy business units.We are open to strategic equity investment, joint ventures, institutional partnerships, and phased capital deployment.A comprehensive 113-page investment proposal and a 16-slide investor pitch deck are available for qualified investors.Final investment terms, equity participation, and project structure are subject to negotiation and due diligence.",
+    "facilities": [
+      "SMERGERS 소수지분",
+      "연매출 IDR 6.24B",
+      "EBITDA 마진 10 - 20 %",
+      "플랫폼 인증: Phone",
+      "매도인 활동 Active"
+    ],
+    "whatsapp": null,
+    "c2c": false,
+    "images": "📊",
+    "badge": "M&A 플랫폼",
+    "source": "smergers.com",
+    "sourceUrl": "https://www.smergers.com/business/agriculture-wholesale-company-equity-stake-for-sale-in-south-tangerang-indonesia/t5yuf/",
+    "postedAt": null,
+    "listingActivity": "Active",
+    "platformRating": 7.5,
+    "platformRatingCount": 1,
+    "platformVerified": [
+      "Phone"
+    ],
+    "dealStructure": "소수지분",
+    "dealLabel": "",
+    "stakePercent": 30.0,
+    "ebitdaMargin": "10 - 20 %",
+    "annualRevenueNum": 6240000000,
+    "sellReason": "Seeking an initial strategic investment as part of a long-term capital-raising program for the circular farm & food industry.Currently operates an established coconut processing and distribution business, selling over 60,000 young coconuts monthly, supported by five active regional distributors, established HORECA customer relationships, and international export experience.The initial investment is intended to support:- Business expansion and production capacity improvement.- Agricultural land identification and project feasibility studies.- Coconut farmer partnership development.- Processing machinery and cold-chain infrastructure.- Working capital and export market expansion.- Pilot development of integrated circular agriculture and value-added food products.Our long-term vision is to develop a 50-hectare integrated circular agriculture and food processing ecosystem, with a future expansion roadmap covering a 400-hectare agricultural network.The total estimated investment requirement for the initial 50-hectare development is IDR 47–70 billion.Under the current base-case financial projections, the 50-hectare project is expected to generate annual revenue of approximately IDR 13.07 billion at maturity, with an estimated annual operating surplus of IDR 2.76–3.43 billion, excluding potential additional revenue from new circular economy business units.We are open to strategic equity investment, joint ventures, institutional partnerships, and phased capital deployment.A comprehensive 113-page investment proposal and a 16-slide investor pitch deck are available for qualified investors.Final investment terms, equity participation, and project structure are subject to negotiation and due diligence.",
+    "regionPriority": 3,
+    "lat": null,
+    "lng": null,
+    "summaryKo": [
+      "업종/용도: 카페 · 음식점",
+      "사업자 등록번호(NIB/SIUP/NPWP) 언급 있음"
+    ],
+    "foreignStatus": "조건부",
+    "foreignReason": "PT PMA 설립 시 인수 가능하나 최소 투자 요건(Rp 100억) 미달",
+    "foreignSteps": [
+      "PT PMA(외국인투자법인) 설립 후 법인 명의로 인수 - 개인 명의 인수 불가",
+      "해당 업종 KBLI 의 외국인 지분 상한을 OSS 에서 먼저 확인",
+      "인수가 Rp 2.6십억 < PT PMA 최소 투자 요건 Rp 100억 - 최소 투자액은 인수 대금이 아니라 3년 투자 계획 총액(설비·운전자금 포함, 토지·건물 제외) 기준이므로, 증설·운전자금 계획으로 요건을 설계할 것"
+    ],
+    "operability": "운영가능",
+    "operabilityReasons": [
+      "매출·수익 수치가 제시됨",
+      "사업자 등록·인허가 관련 언급이 있음",
+      "매출·EBITDA 가 공개됨",
+      "연매출·EBITDA 마진이 수치로 제시됨"
+    ],
+    "operabilityTodos": [
+      "영업 인허가(NIB/OSS) 명의 이전 가능 여부와 임대인 승계 동의 확인"
+    ],
+    "koreanEligible": true,
+    "_tierIndex": 2,
+    "_tierLabel": "2단계 ₩1~3억",
+    "_tierNote5": "인수가 ≈₩2.25억 · PMA 투자계획 미달 + 납입자본 Rp 25억(≈₩2.2억)이 인수가를 넘거나 비슷함 - 총 소요 현금이 인수가보다 커진다",
+    "_dealStructure": "소수지분",
+    "_dealStructureNote": "50% 이하 지분은 경영권이 없다 - 인수가 아니라 증자 참여다. 경영권 있는 구조로 재협상하지 못하면 검토 가치 없음"
   }
 ];
